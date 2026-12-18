@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# 네이버 서치어드바이저 / 다음 / 구글 공통
+User-agent: Yeti
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://minbyunghun6912-png.github.io/sitemap.xml
