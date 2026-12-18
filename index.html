@@ -661,6 +661,30 @@ html[lang="en"] .poem-feel p[lang="en"]{font-family:var(--serif); font-size:clam
 .poem-item{display:flex; flex-direction:column; gap:.22rem; min-width:0; padding:1.05rem .15rem 1.25rem}
 .poem-item.is-shared .pc-top{opacity:.9}
 
+
+/* ---------------------------------------------------------------- 하이라이트 (대표 영상) */
+.hl-grid{display:grid; gap:clamp(1.2rem,3vw,2rem); margin:clamp(1.2rem,3vw,1.8rem) 0 0; padding:0; list-style:none}
+@media (min-width:760px){ .hl-grid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+.hl-card{display:block; text-decoration:none; color:inherit; border:1px solid var(--rule); border-radius:2px; background:var(--panel); overflow:hidden; transition:border-color .18s ease}
+.hl-card:hover,.hl-card:focus-visible{border-color:var(--tung)}
+.hl-card:focus-visible{outline:1px solid var(--tung); outline-offset:3px}
+.hl-thumb{position:relative; display:block; aspect-ratio:16/9; background:#0d0e10; overflow:hidden}
+.hl-thumb img{width:100%; height:100%; object-fit:cover; display:block}
+.hl-play{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none}
+.hl-play::before{content:""; width:clamp(48px,7vw,62px); height:clamp(48px,7vw,62px); border-radius:50%; border:1px solid rgba(236,233,225,.85); background:rgba(13,14,16,.55)}
+.hl-play::after{content:""; position:absolute; margin-left:4px; border-style:solid; border-width:9px 0 9px 15px; border-color:transparent transparent transparent #ece9e1}
+.hl-dur{position:absolute; right:.6rem; bottom:.55rem; padding:.1rem .45rem; border-radius:2px; background:rgba(13,14,16,.78); font-family:var(--sans); font-size:.68rem; letter-spacing:.04em; color:#ece9e1}
+.hl-body{display:block; padding:clamp(.9rem,2vw,1.2rem) clamp(.95rem,2.2vw,1.3rem) clamp(1rem,2.2vw,1.3rem)}
+.hl-kick{display:block; font-family:var(--sans); font-size:.64rem; letter-spacing:.16em; text-transform:uppercase; color:var(--tung-dim)}
+.hl-title{display:block; margin-top:.35rem; font-family:var(--serif); font-weight:600; font-size:clamp(1.15rem,2.4vw,1.45rem); line-height:1.4; color:var(--ink)}
+.hl-desc{display:block; margin-top:.45rem; font-size:.9rem; line-height:1.75; color:var(--ink-2)}
+.hl-cta{display:block; margin-top:.8rem; font-family:var(--sans); font-size:.74rem; letter-spacing:.04em; color:var(--tung)}
+
+/* ---------------------------------------------------------------- 작가론 — 여운 문단 · PDF 내려받기 */
+.reader .r-coda{margin-top:1.9rem !important; padding-left:.95rem; border-left:1px solid var(--tung-dim); color:var(--ink-2) !important}
+.reader .r-dl{margin:1.6rem 0 0 !important; padding-top:1rem; border-top:1px solid var(--rule-soft); font-family:var(--sans); font-size:.78rem; line-height:1.8; letter-spacing:.02em; color:var(--ink-3)}
+.reader .r-dl a{color:var(--tung); text-decoration:underline; text-underline-offset:.2em}
+
 ::selection{background:var(--tung); color:#0d0e10}
 </style>
 </head>
@@ -673,6 +697,7 @@ html[lang="en"] .poem-feel p[lang="en"]{font-family:var(--serif); font-size:clam
     </a>
     <nav class="nav" aria-label="주요 메뉴 / Main">
       <a href="#top"><span class="t" lang="ko">홈</span><span class="t" lang="en">Home</span></a>
+      <a href="#highlights"><span class="t" lang="ko">하이라이트</span><span class="t" lang="en">Highlights</span></a>
       <a href="#films"><span class="t" lang="ko">영화</span><span class="t" lang="en">Films</span></a>
       <a href="#exhibitions"><span class="t" lang="ko">전시</span><span class="t" lang="en">Exhibitions</span></a>
       <a href="#journal"><span class="t" lang="ko">블로그</span><span class="t" lang="en">Blog</span></a>
@@ -717,6 +742,56 @@ html[lang="en"] .poem-feel p[lang="en"]{font-family:var(--serif); font-size:clam
       <span class="t" lang="ko">〈소멸〉, 2026. 단채널 비디오, 6분 29초. 중앙일보 보도 사진.</span>
       <span class="t" lang="en">Dissolution, 2026. Single-channel video, 6 min 29 sec. Press photograph, JoongAng Ilbo.</span>
     </p>
+  </div>
+</section>
+
+<section class="sec" id="highlights">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span class="t" lang="ko">하이라이트</span><span class="t" lang="en">Highlights</span></p>
+      <h2><span class="t" lang="ko">영화와 전시, 두 편의 하이라이트</span><span class="t en" lang="en">Two highlight reels — film and exhibition</span></h2>
+      <p class="lead t" lang="ko">영화감독의 25년과 전시·미디어아트의 세계를 두 편의 짧은 영상으로 먼저 만나보실 수 있습니다. 두 편 모두 유튜브 ‘민병훈 TV’에 올렸습니다.</p>
+      <p class="lead t" lang="en">Twenty-five years of film and the world of exhibition and media art, in two short highlight reels — both on the YouTube channel Min Byunghun TV.</p>
+    </div>
+
+    <ul class="hl-grid">
+      <li>
+        <a class="hl-card" href="https://www.youtube.com/watch?v=Ht72kc80504" target="_blank" rel="noopener">
+          <span class="hl-thumb">
+            <img src="./assets/highlight-film.jpg" width="1920" height="1080" alt="영화감독 민병훈 하이라이트 — 〈벌이 날다〉부터 〈약속〉까지, 1998—2023" loading="lazy">
+            <span class="hl-play" aria-hidden="true"></span>
+            <span class="hl-dur">3:06</span>
+          </span>
+          <span class="hl-body">
+            <span class="hl-kick"><span class="t" lang="ko">영화 · 1998—2023</span><span class="t" lang="en">Film · 1998—2023</span></span>
+            <span class="hl-title t" lang="ko">영화감독 민병훈 하이라이트</span>
+            <span class="hl-title t" lang="en">Byunghun Min — Film Director Highlight</span>
+            <span class="hl-desc t" lang="ko">〈벌이 날다〉(1998)에서 〈약속〉(2023)까지, 그리고 메이킹 필름과 〈소멸〉 15초. 영화감독 민병훈의 25년.</span>
+            <span class="hl-desc t" lang="en">From The Flight of the Bee (1998) to Promise (2023), with a making-of reel and fifteen seconds of Dissolution.</span>
+            <span class="hl-cta t" lang="ko">유튜브에서 보기 →</span>
+            <span class="hl-cta t" lang="en">Watch on YouTube →</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="hl-card" href="https://www.youtube.com/watch?v=qbOLthsJ73s" target="_blank" rel="noopener">
+          <span class="hl-thumb">
+            <img src="./assets/highlight-exhibition.jpg" width="1280" height="720" alt="전시·미디어아트 하이라이트 — 〈소멸〉과 열세 편의 영상, 전시 《소멸》 현장" loading="lazy">
+            <span class="hl-play" aria-hidden="true"></span>
+            <span class="hl-dur">1:54</span>
+          </span>
+          <span class="hl-body">
+            <span class="hl-kick"><span class="t" lang="ko">전시 · 미디어아트</span><span class="t" lang="en">Exhibition · Media art</span></span>
+            <span class="hl-title t" lang="ko">전시 · 미디어아트 하이라이트</span>
+            <span class="hl-title t" lang="en">Exhibition &amp; Media Art Highlights</span>
+            <span class="hl-desc t" lang="ko">〈소멸〉의 파도에서 《파멸》 연작까지, 13편의 영상과 아라리오뮤지엄 《소멸》 전시장 현장.</span>
+            <span class="hl-desc t" lang="en">From Dissolution to the Ruin cycle — thirteen videos and the rooms of the Dissolution exhibition.</span>
+            <span class="hl-cta t" lang="ko">유튜브에서 보기 →</span>
+            <span class="hl-cta t" lang="en">Watch on YouTube →</span>
+          </span>
+        </a>
+      </li>
+    </ul>
   </div>
 </section>
 
@@ -1356,8 +1431,12 @@ html[lang="en"] .poem-feel p[lang="en"]{font-family:var(--serif); font-size:clam
       <p class="t" lang="en">An artist&rsquo;s life has time that is not converted into works: the time of preparing, the time of not being able to show, the time of failure and breakdown, the time of starting again, the time of holding on to a world one believes in. So I think I must be looked at for my persistence and independence as much as for the achievement of any single work. Persistence is not merely having worked for a long time. It is holding to the direction one believes while ceaselessly looking for new ways to say it.</p>
       <p class="t" lang="en">I am not a person with two jobs. I am an artist who has kept asking one question through two different media, cinema and media art. In film I spoke of life and relation, pain and love; in the documentary, of personal memory and a life actually lived; in media art, of nature and time, light and life. The earlier films did not disappear and a new artist was not born. One artist changed the way he expresses his question. Media art is not a beginning cut off from film but the result of an accumulated cinematic experience extending into another form.</p>
       <p class="t" lang="en">To acknowledge persistence is not to say that every work is good. Rather, because I know the weight of the road, each work should be read more deeply and more exactly. My art is still in progress. Not a completed past tense but a present continuous. I think the going on itself is an artistic value.</p>
+      <p class="r-coda t" lang="ko">이 글에 담긴 작품들은 제주에서 오래 기다려 온 화면들입니다. 그 화면들이 어느 방에서, 어느 화면에서, 어느 하늘 아래에서 다시 만나게 되기를 조용히 바랍니다.</p>
+      <p class="r-coda t" lang="en">The works gathered here are images waited for long on Jeju. May those images meet you again quietly — in some room, on some screen, beneath some sky.</p>
       <p class="r-sign t" lang="ko">— 민병훈</p>
       <p class="r-sign t" lang="en">— Min Byung-hun</p>
+      <p class="r-dl t" lang="ko">〈민병훈 작가론〉 최종본 (5쪽, 여운 문단 포함) — <a href="./assets/MinByunghun_Artist_Monograph_2026_KO.pdf" download>국문 PDF 내려받기</a> · <a href="./assets/ByunghunMin_Artist_Monograph_2026_EN.pdf" download>English PDF</a></p>
+      <p class="r-dl t" lang="en">Artist Monograph, final edition (5 pages) — <a href="./assets/ByunghunMin_Artist_Monograph_2026_EN.pdf" download>English PDF</a> · <a href="./assets/MinByunghun_Artist_Monograph_2026_KO.pdf" download>Korean PDF</a></p>
     </div>
   </article>
   </div>
@@ -1459,6 +1538,8 @@ html[lang="en"] .poem-feel p[lang="en"]{font-family:var(--serif); font-size:clam
         <p class="t" lang="en">Open to invitations for screenings, retrospectives, exhibitions and lectures. Viewing links with subtitles, installation specifications and the exhibition portfolio are sent on request. The studio answers in Korean or English.</p>
         <p class="t" lang="ko" style="margin-top:1em">언론 인터뷰와 지면·방송 보도 자료 요청도 같은 주소로 받습니다.</p>
         <p class="t" lang="en" style="margin-top:1em">Press interviews and requests for stills or information go to the same address.</p>
+        <p class="t" lang="ko" style="margin-top:1em">〈민병훈 작가론〉 최종본(국문·영문, 각 5쪽)은 여기에서 바로 내려받으실 수 있습니다 — <a href="./assets/MinByunghun_Artist_Monograph_2026_KO.pdf" download style="color:var(--tung); text-decoration:underline; text-underline-offset:.2em">국문 PDF</a> · <a href="./assets/ByunghunMin_Artist_Monograph_2026_EN.pdf" download style="color:var(--tung); text-decoration:underline; text-underline-offset:.2em">English PDF</a></p>
+        <p class="t" lang="en" style="margin-top:1em">The artist monograph, final edition (Korean and English, five pages each), can be downloaded here — <a href="./assets/ByunghunMin_Artist_Monograph_2026_EN.pdf" download style="color:var(--tung); text-decoration:underline; text-underline-offset:.2em">English PDF</a> · <a href="./assets/MinByunghun_Artist_Monograph_2026_KO.pdf" download style="color:var(--tung); text-decoration:underline; text-underline-offset:.2em">Korean PDF</a></p>
         <a class="mail" href="mailto:minbyunghun6912@gmail.com">minbyunghun6912@gmail.com</a>
       </div>
       <dl>
