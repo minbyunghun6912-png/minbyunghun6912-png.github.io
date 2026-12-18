@@ -1047,7 +1047,7 @@ html[lang="en"] .pf-ko{display:none}
       <p class="lead t" lang="en">Poems written in notebooks by his son, set beside photographs his father took in Jeju. Here are Vol. 1, <em>Somewhere Deep in the Heart</em>, Vol. 2, <em>The Direction the Light Comes From</em>, and a third volume still being written. Tap a poem to read it whole.</p>
       <ul class="stats">
         <li><b>76</b> <span class="t" lang="ko">편 (중복 정리 후 고유 시)</span><span class="t" lang="en">distinct poems</span></li>
-        <li><b>1권 39 · 2권 33 · 3권 7</b> <span class="t" lang="ko">(3권은 집필 중)</span><span class="t" lang="en">(Vol. 3 in progress)</span></li>
+        <li><b><span class="t" lang="ko">1권 39 · 2권 33 · 3권 7</span><span class="t" lang="en">Vol. 1 · 39 · Vol. 2 · 33 · Vol. 3 · 7</span></b> <span class="t" lang="ko">(3권은 집필 중)</span><span class="t" lang="en">(Vol. 3 in progress)</span></li>
         <li><b>KR · EN</b> <span class="t" lang="ko">한국어 · English</span><span class="t" lang="en">every poem in both languages</span></li>
       </ul>
       <div class="poem-tools">
@@ -1280,8 +1280,8 @@ html[lang="en"] .pf-ko{display:none}
   function volsLabel(vols) {
     return tt(vols.map(function (v) { return v + '권'; }).join(' · '), vols.map(function (v) { return 'Vol. ' + v; }).join(' · '));
   }
-  function cardHtml(p) {
-    var part = p.homePart;
+  function cardHtml(p, viewVol) {
+    var part = (viewVol && p.parts[String(viewVol)]) ? p.parts[String(viewVol)] : p.homePart;
     var pko = part.no ? part.no + ' ' + part.ko : part.ko;
     var pen = part.en;
     return '<li><button type="button" class="poem-card" data-poem="' + p.id + '">' +
@@ -1316,7 +1316,7 @@ html[lang="en"] .pf-ko{display:none}
     }
     groups.forEach(function (g) {
       if (bookVol !== 3 && g.no) h += '<p class="poem-parthead">' + tt(g.no + ' ' + g.ko, g.no.replace('부', '') + ' · ' + g.en) + '</p>';
-      h += '<ol class="poem-grid">' + g.items.map(cardHtml).join('') + '</ol>';
+      h += '<ol class="poem-grid">' + g.items.map(function (p) { return cardHtml(p, bookVol); }).join('') + '</ol>';
     });
     return h + '</div>';
   }
