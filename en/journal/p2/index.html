@@ -811,6 +811,12 @@ html[lang="en"] .poem-feel p[lang="en"]{font-family:var(--serif); font-size:clam
 .reader .r-dl a{color:var(--tung); text-decoration:underline; text-underline-offset:.2em}
 
 ::selection{background:var(--tung); color:#0d0e10}
+
+/* ---------------------------------------------------------------- 한글 줄바꿈 (2026-12-19) */
+html{word-break:keep-all; overflow-wrap:break-word}
+body, :lang(ko), h1, h2, h3, h4, blockquote, figcaption, .lead, .desc, .meta, .hero-quote, .chr-p, .chr-h4, .rec dt, .rec dd, .pe-blurb, .pe-quote, .pn-desc, .pb-sub{word-break:keep-all; overflow-wrap:break-word}
+h1, h2, h3, h4, .lead, .hero-quote{text-wrap:balance}
+p, blockquote, figcaption{text-wrap:pretty}
 </style>
 <style>
 /* ---- 언어별 URL 링크 (2026-12-19) ---- */
