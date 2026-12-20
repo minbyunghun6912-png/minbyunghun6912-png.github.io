@@ -822,6 +822,19 @@ p, blockquote, figcaption{text-wrap:pretty}
 @media (max-width:560px){
   .film-body{grid-template-columns:minmax(0,1fr); padding-right:.3rem}
 }
+
+/* ================================================================ 문단 나누기 (2026-12-20) */
+blockquote > p{margin:0}
+blockquote > p:not(.t) + p:not(.t){margin-top:.55em}
+blockquote > p.t[lang="ko"] + p.t[lang="ko"],
+blockquote > p.t[lang="en"] + p.t[lang="en"]{margin-top:.55em}
+p.t[lang="ko"] + p.t[lang="ko"],
+p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
+.chr-epi p.chr-cont::before{content:none}
+.chr-epi p:not(.chr-last)::after{content:none}
+.chr-epi p.t[lang="ko"] + p.t[lang="ko"],
+.chr-epi p.t[lang="en"] + p.t[lang="en"]{margin-top:.35em}
+.ruin blockquote p{margin:0; font-size:inherit; color:inherit}
 </style>
 <style>
 /* ---- 언어별 URL 링크 (2026-12-19) ---- */
@@ -883,27 +896,27 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
 <article data-post="p6">
     <p class="r-meta">2023. 10. 18 · <span class="t" lang="ko">영화</span><span class="t" lang="en">Film</span></p>
     <h1><span class="t" lang="ko">《약속》 — 제주와 아들에게 건네는 기록</span><span class="t en" lang="en">Promise: a record handed to Jeju and to my son</span></h1>
-    <figure class="r-lead"><img src="/assets/yaksok-05.jpg" width="1200" height="675" alt="연필을 쥔 손, 그리고 이어지는 문장." loading="lazy"><figcaption><span class="t" lang="ko">《약속》 — 연필을 쥔 손, 그리고 이어지는 문장.</span><span class="t" lang="en">Promise — a hand holding a pencil, and the sentence continuing.</span><span class="cr"><span class="t" lang="ko">한국영상자료원 KMDb 소장</span><span class="t" lang="en">Korean Film Archive (KMDb)</span></span></figcaption></figure>
+    <figure class="r-lead"><img src="/assets/yaksok-05.jpg" width="1200" height="675" alt="연필을 쥔 손, 그리고 이어지는 문장." loading="lazy"><figcaption><span class="t" lang="ko">《약속》 — 연필을 쥔 손, 그리고 이어지는 문장.</span><span class="t" lang="en">Promise — a hand holding a pencil, and the sentence continuing.</span><span class="cr"><span class="t" lang="ko">한국영상자료원 KMDb 소장</span><span class="t" lang="en">Korean Film Archive (KMDb)</span></span></figcaption></figure>
     <div class="r-body">
-      <p class="t" lang="ko">10월, 제28회 부산국제영화제 와이드앵글에서 《약속》이 처음 상영됐다. 11월 1일 개봉했다. 83분.</p>
-      <p class="t" lang="ko">아내를 잃고 아들과 제주에 남았다. 아들이 쓴 시가 영화의 뼈대가 되었다. 나는 그 시 옆에 바다와 눈과 안개를 놓았다.</p>
-      <div class="r-gallery t" lang="ko"><figure><img src="/assets/yaksok-07.jpg" width="421" height="600" alt="포스터. 노란 꽃밭에 선 시우." loading="lazy"><figcaption><span class="t" lang="ko">《약속》 포스터 — 노란 꽃밭에 선 시우.</span><span class="t" lang="en">Promise poster: Si-woo in a field of yellow flowers.</span><span class="cr"><span class="t" lang="ko">한국영상자료원 KMDb 소장</span><span class="t" lang="en">Korean Film Archive (KMDb)</span></span></figcaption></figure><figure><img src="/assets/yaksok-09.jpg" width="1000" height="1400" alt="제28회 부산국제영화제 레드카펫. 2023년 10월, 시우와 함께." loading="lazy"><figcaption><span class="t" lang="ko">제28회 부산국제영화제 레드카펫. 2023년 10월, 시우와 함께.</span><span class="t" lang="en">Red carpet of the 28th Busan IFF, October 2023, with Si-woo.</span><span class="cr"><span class="t" lang="ko">감독 본인 소장 · 제공</span><span class="t" lang="en">Director’s own collection</span></span></figcaption></figure></div>
-      <p class="t" lang="ko">잊으려 하면서도 잊을까 봐 두려운 마음을, 아들은 연필로 나는 카메라로 눌러썼다. 《약속》은 나에게 첫 번째 애도이자, 마지막까지 남을 숙제다. 아내와의 약속, 아들과의 약속. 두 약속은 아직 지켜지는 중이다.</p>
-      <p class="t" lang="ko">시우와 저의 이야기가 특별할 수 있지만, 모든 사람은 죽음과 이별을 겪는다는 점에서 보편적인 이야기다. 그래서 이 영화는 우리 가족의 기록으로만 남지 않았다.</p>
-      <p class="t" lang="ko">이 작품은 개봉했지만 OTT와 온라인에는 올리지 않았다. 상영을 원하는 곳이 있으면 아래 문의로 요청해 주시면 스크리너를 보낸다.</p>
+      <p class="t" lang="ko">10월, 제28회 부산국제영화제 와이드앵글에서 《약속》이 처음 상영됐다.</p><p class="t" lang="ko">11월 1일 개봉했다.</p><p class="t" lang="ko">83분.</p>
+      <p class="t" lang="ko">아내를 잃고 아들과 제주에 남았다.</p><p class="t" lang="ko">아들이 쓴 시가 영화의 뼈대가 되었다.</p><p class="t" lang="ko">나는 그 시 옆에 바다와 눈과 안개를 놓았다.</p>
+      <div class="r-gallery t" lang="ko"><figure><img src="/assets/yaksok-07.jpg" width="421" height="600" alt="포스터. 노란 꽃밭에 선 시우." loading="lazy"><figcaption><span class="t" lang="ko">《약속》 포스터 — 노란 꽃밭에 선 시우.</span><span class="t" lang="en">Promise poster: Si-woo in a field of yellow flowers.</span><span class="cr"><span class="t" lang="ko">한국영상자료원 KMDb 소장</span><span class="t" lang="en">Korean Film Archive (KMDb)</span></span></figcaption></figure><figure><img src="/assets/yaksok-09.jpg" width="1000" height="1400" alt="제28회 부산국제영화제 레드카펫. 2023년 10월, 시우와 함께." loading="lazy"><figcaption><span class="t" lang="ko">제28회 부산국제영화제 레드카펫. 2023년 10월, 시우와 함께.</span><span class="t" lang="en">Red carpet of the 28th Busan IFF, October 2023, with Si-woo.</span><span class="cr"><span class="t" lang="ko">감독 본인 소장 · 제공</span><span class="t" lang="en">Director’s own collection</span></span></figcaption></figure></div>
+      <p class="t" lang="ko">잊으려 하면서도 잊을까 봐 두려운 마음을, 아들은 연필로 나는 카메라로 눌러썼다.</p><p class="t" lang="ko">《약속》은 나에게 첫 번째 애도이자, 마지막까지 남을 숙제다.</p><p class="t" lang="ko">아내와의 약속, 아들과의 약속.</p><p class="t" lang="ko">두 약속은 아직 지켜지는 중이다.</p>
+      <p class="t" lang="ko">시우와 저의 이야기가 특별할 수 있지만, 모든 사람은 죽음과 이별을 겪는다는 점에서 보편적인 이야기다.</p><p class="t" lang="ko">그래서 이 영화는 우리 가족의 기록으로만 남지 않았다.</p>
+      <p class="t" lang="ko">이 작품은 개봉했지만 OTT와 온라인에는 올리지 않았다.</p><p class="t" lang="ko">상영을 원하는 곳이 있으면 아래 문의로 요청해 주시면 스크리너를 보낸다.</p>
 
-      <p class="t" lang="en">In October Promise was shown for the first time, in Wide Angle at the 28th Busan International Film Festival. It opened on 1 November. 83 minutes.</p>
-      <p class="t" lang="en">After losing my wife I stayed on Jeju with my son. The poems he wrote became the spine of the film; beside them I set the sea, the snow, the fog.</p>
-      <div class="r-gallery t" lang="en"><figure><img src="/assets/yaksok-07.jpg" width="421" height="600" alt="포스터. 노란 꽃밭에 선 시우." loading="lazy"><figcaption><span class="t" lang="ko">《약속》 포스터 — 노란 꽃밭에 선 시우.</span><span class="t" lang="en">Promise poster: Si-woo in a field of yellow flowers.</span><span class="cr"><span class="t" lang="ko">한국영상자료원 KMDb 소장</span><span class="t" lang="en">Korean Film Archive (KMDb)</span></span></figcaption></figure><figure><img src="/assets/yaksok-09.jpg" width="1000" height="1400" alt="제28회 부산국제영화제 레드카펫. 2023년 10월, 시우와 함께." loading="lazy"><figcaption><span class="t" lang="ko">제28회 부산국제영화제 레드카펫. 2023년 10월, 시우와 함께.</span><span class="t" lang="en">Red carpet of the 28th Busan IFF, October 2023, with Si-woo.</span><span class="cr"><span class="t" lang="ko">감독 본인 소장 · 제공</span><span class="t" lang="en">Director’s own collection</span></span></figcaption></figure></div>
-      <p class="t" lang="en">The fear of forgetting, and of being forgotten, was pressed down hard — with a pencil by my son, with a camera by me. Promise is my first mourning and a task that will stay with me to the end: a promise to my wife, and a promise to my son. Both are still being kept.</p>
-      <p class="t" lang="en">Our story may be particular, but it is a universal one in that everyone meets death and parting. That is why the film did not remain only a record of one family.</p>
-      <p class="t" lang="en">The film was released in cinemas but has never been put online. If you would like to screen it, write to the address below and a screener will be sent.</p>
+      <p class="t" lang="en">In October Promise was shown for the first time, in Wide Angle at the 28th Busan International Film Festival.</p><p class="t" lang="en">It opened on 1 November.</p><p class="t" lang="en">83 minutes.</p>
+      <p class="t" lang="en">After losing my wife I stayed on Jeju with my son.</p><p class="t" lang="en">The poems he wrote became the spine of the film; beside them I set the sea, the snow, the fog.</p>
+      <div class="r-gallery t" lang="en"><figure><img src="/assets/yaksok-07.jpg" width="421" height="600" alt="포스터. 노란 꽃밭에 선 시우." loading="lazy"><figcaption><span class="t" lang="ko">《약속》 포스터 — 노란 꽃밭에 선 시우.</span><span class="t" lang="en">Promise poster: Si-woo in a field of yellow flowers.</span><span class="cr"><span class="t" lang="ko">한국영상자료원 KMDb 소장</span><span class="t" lang="en">Korean Film Archive (KMDb)</span></span></figcaption></figure><figure><img src="/assets/yaksok-09.jpg" width="1000" height="1400" alt="제28회 부산국제영화제 레드카펫. 2023년 10월, 시우와 함께." loading="lazy"><figcaption><span class="t" lang="ko">제28회 부산국제영화제 레드카펫. 2023년 10월, 시우와 함께.</span><span class="t" lang="en">Red carpet of the 28th Busan IFF, October 2023, with Si-woo.</span><span class="cr"><span class="t" lang="ko">감독 본인 소장 · 제공</span><span class="t" lang="en">Director’s own collection</span></span></figcaption></figure></div>
+      <p class="t" lang="en">The fear of forgetting, and of being forgotten, was pressed down hard — with a pencil by my son, with a camera by me.</p><p class="t" lang="en">Promise is my first mourning and a task that will stay with me to the end: a promise to my wife, and a promise to my son.</p><p class="t" lang="en">Both are still being kept.</p>
+      <p class="t" lang="en">Our story may be particular, but it is a universal one in that everyone meets death and parting.</p><p class="t" lang="en">That is why the film did not remain only a record of one family.</p>
+      <p class="t" lang="en">The film was released in cinemas but has never been put online.</p><p class="t" lang="en">If you would like to screen it, write to the address below and a screener will be sent.</p>
       <p class="r-sign t" lang="ko">— 민병훈</p>
       <p class="r-sign t" lang="en">— Min Byung-hun</p>
     </div>
   </article>
 </div>
-<nav class="post-nav" aria-label="이전·다음 글"><a href="/journal/p5/" rel="prev">← 《소멸》을 열며 — 아라리오뮤지엄 인 스페이스</a><span class="pn-empty">—</span></nav>
+<nav class="post-nav" aria-label="이전·다음 글"><a href="/journal/p5/" rel="prev">← 《소멸》을 열며 — 아라리오뮤지엄 인 스페이스</a><span class="pn-empty">—</span></nav>
 </div>
 </main>
 <footer>
@@ -912,8 +925,8 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
       <span>© 2026 민병훈 · Min Byung-hun</span>
       <span><span class="t" lang="ko">제주, 대한민국</span><span class="t" lang="en">Jeju, Republic of Korea</span></span>
     </div>
-    <p class="t" lang="ko">영상과 사진 © 민병훈. 보도 사진은 각 캡션에 출처를 적었다. 이 페이지는 2026년 12월 기준으로 정리했다.</p>
-    <p class="t" lang="en">Films and photographs © Min Byung-hun. Press photographs are credited in each caption. This page was compiled in December 2026.</p>
+    <p class="t" lang="ko">영상과 사진 © 민병훈.</p><p class="t" lang="ko">보도 사진은 각 캡션에 출처를 적었다.</p><p class="t" lang="ko">이 페이지는 2026년 12월 기준으로 정리했다.</p>
+    <p class="t" lang="en">Films and photographs © Min Byung-hun.</p><p class="t" lang="en">Press photographs are credited in each caption.</p><p class="t" lang="en">This page was compiled in December 2026.</p>
   </div>
 </footer>
 </body>

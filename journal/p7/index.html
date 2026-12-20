@@ -822,6 +822,19 @@ p, blockquote, figcaption{text-wrap:pretty}
 @media (max-width:560px){
   .film-body{grid-template-columns:minmax(0,1fr); padding-right:.3rem}
 }
+
+/* ================================================================ 문단 나누기 (2026-12-20) */
+blockquote > p{margin:0}
+blockquote > p:not(.t) + p:not(.t){margin-top:.55em}
+blockquote > p.t[lang="ko"] + p.t[lang="ko"],
+blockquote > p.t[lang="en"] + p.t[lang="en"]{margin-top:.55em}
+p.t[lang="ko"] + p.t[lang="ko"],
+p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
+.chr-epi p.chr-cont::before{content:none}
+.chr-epi p:not(.chr-last)::after{content:none}
+.chr-epi p.t[lang="ko"] + p.t[lang="ko"],
+.chr-epi p.t[lang="en"] + p.t[lang="en"]{margin-top:.35em}
+.ruin blockquote p{margin:0; font-size:inherit; color:inherit}
 </style>
 <style>
 /* ---- 언어별 URL 링크 (2026-12-19) ---- */
@@ -876,34 +889,34 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
   </div>
 </header>
 <main id="main">
-<nav class="crumbs" aria-label="위치"><ol><li><a href="/"><span class="t" lang="ko">홈</span><span class="t" lang="en">Home</span></a></li><li><a href="/#journal"><span class="t" lang="ko">블로그</span><span class="t" lang="en">Blog</span></a></li><li aria-current="page">《IMPRESSIVE》와 《FOREVER》 — 바다가 부딪히는 두 가지 방식</li></ol></nav>
+<nav class="crumbs" aria-label="위치"><ol><li><a href="/"><span class="t" lang="ko">홈</span><span class="t" lang="en">Home</span></a></li><li><a href="/#journal"><span class="t" lang="ko">블로그</span><span class="t" lang="en">Blog</span></a></li><li aria-current="page">《IMPRESSIVE》와 《FOREVER》 — 바다가 부딪히는 두 가지 방식</li></ol></nav>
 <div class="reader">
 <div class="reader-bar"><span class="rb-meta">2026. 12. 18</span><span class="rb-links"><a class="reader-close" href="/en/journal/p7/" hreflang="en" lang="en">EN</a><a class="reader-close" href="/#journal"><span class="t" lang="ko">← 블로그</span><span class="t" lang="en">← Blog</span></a></span></div>
 <div id="reader-body">
 <article data-post="p7">
     <p class="r-meta">2026. 12. 18 · <span class="t" lang="ko">작업 노트</span><span class="t" lang="en">Work notes</span></p>
-    <h1><span class="t" lang="ko">《IMPRESSIVE》와 《FOREVER》 — 바다가 부딪히는 두 가지 방식</span><span class="t en" lang="en">IMPRESSIVE and FOREVER: two ways the sea breaks</span></h1>
-    <figure class="r-lead"><img src="/assets/impressive-01.jpg" width="1400" height="788" alt="푸른 바다 위를 가로지르는 갈매기 한 마리." loading="lazy"><figcaption><span class="t" lang="ko">《IMPRESSIVE》 — 푸른 바다 위를 가로지르는 갈매기 한 마리.</span><span class="t" lang="en">IMPRESSIVE — a gull crossing the deep blue sea.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure>
+    <h1><span class="t" lang="ko">《IMPRESSIVE》와 《FOREVER》 — 바다가 부딪히는 두 가지 방식</span><span class="t en" lang="en">IMPRESSIVE and FOREVER: two ways the sea breaks</span></h1>
+    <figure class="r-lead"><img src="/assets/impressive-01.jpg" width="1400" height="788" alt="푸른 바다 위를 가로지르는 갈매기 한 마리." loading="lazy"><figcaption><span class="t" lang="ko">《IMPRESSIVE》 — 푸른 바다 위를 가로지르는 갈매기 한 마리.</span><span class="t" lang="en">IMPRESSIVE — a gull crossing the deep blue sea.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure>
     <div class="r-body">
-      <p class="t" lang="ko">오늘 새 영상 두 편을 마쳤다. 《IMPRESSIVE》는 1분 36초, 《FOREVER》는 2분 5초. 둘 다 바다를 찍었지만, 바다를 맞이하는 방식은 정반대다.</p>
-      <p class="t" lang="ko">《IMPRESSIVE》는 넓은 바다에서 시작한다. 짙은 쪽빛 물결, 하얀 구름, 화면을 가로질러 날아가는 갈매기 한 마리. 그러다 화면은 방파제 위로 옮겨진다. 붉은 등대가 선 끝에서 파도가 벽을 넘어 터지고, 흩어진 물은 바람에 가루가 되어 눈처럼 화면을 가로지른다. 인상(印象)은 마음 위에 찍히는 자국이다. 부딪히는 힘이 그대로 화면에 새겨지는 영상이다.</p>
+      <p class="t" lang="ko">오늘 새 영상 두 편을 마쳤다.</p><p class="t" lang="ko">《IMPRESSIVE》는 1분 36초, 《FOREVER》는 2분 5초.</p><p class="t" lang="ko">둘 다 바다를 찍었지만, 바다를 맞이하는 방식은 정반대다.</p>
+      <p class="t" lang="ko">《IMPRESSIVE》는 넓은 바다에서 시작한다.</p><p class="t" lang="ko">짙은 쪽빛 물결, 하얀 구름, 화면을 가로질러 날아가는 갈매기 한 마리.</p><p class="t" lang="ko">그러다 화면은 방파제 위로 옮겨진다.</p><p class="t" lang="ko">붉은 등대가 선 끝에서 파도가 벽을 넘어 터지고, 흩어진 물은 바람에 가루가 되어 눈처럼 화면을 가로지른다.</p><p class="t" lang="ko">인상(印象)은 마음 위에 찍히는 자국이다.</p><p class="t" lang="ko">부딪히는 힘이 그대로 화면에 새겨지는 영상이다.</p>
       <figure class="r-lead t" lang="ko"><img src="/assets/impressive-03.jpg" width="1400" height="788" alt="붉은 등대 곁으로 솟구치는 물보라." loading="lazy"><figcaption><span class="t" lang="ko">《IMPRESSIVE》 — 붉은 등대 곁으로 솟구치는 물보라.</span><span class="t" lang="en">IMPRESSIVE — spray surging beside the red lighthouse.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure>
-      <p class="t" lang="ko">《FOREVER》는 그 반대다. 카메라는 바다를 위에서 내려다본 채 거의 움직이지 않는다. 검은 현무암이 놓인 자리로 파도가 밀려와 하얗게 부서지고, 거품이 되어 흘러내린다. 화면이 온통 물안개로 표백되어 아무것도 보이지 않을 때도 카메라는 그 자리에 있다. 영원은 변하지 않는 것이 아니라, 부서지고 또 부서지는 일이 끝나지 않는 것이다.</p>
+      <p class="t" lang="ko">《FOREVER》는 그 반대다.</p><p class="t" lang="ko">카메라는 바다를 위에서 내려다본 채 거의 움직이지 않는다.</p><p class="t" lang="ko">검은 현무암이 놓인 자리로 파도가 밀려와 하얗게 부서지고, 거품이 되어 흘러내린다.</p><p class="t" lang="ko">화면이 온통 물안개로 표백되어 아무것도 보이지 않을 때도 카메라는 그 자리에 있다.</p><p class="t" lang="ko">영원은 변하지 않는 것이 아니라, 부서지고 또 부서지는 일이 끝나지 않는 것이다.</p>
       <div class="r-gallery t" lang="ko"><figure><img src="/assets/forever-02.jpg" width="1400" height="788" alt="검은 현무암 능선과 하얗게 부서지는 파도." loading="lazy"><figcaption><span class="t" lang="ko">《FOREVER》 — 검은 현무암 능선과 하얗게 부서지는 파도.</span><span class="t" lang="en">FOREVER — a black basalt ridge and a wave breaking white.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure><figure><img src="/assets/forever-04.jpg" width="1400" height="788" alt="화면 전체를 표백하는 물안개." loading="lazy"><figcaption><span class="t" lang="ko">《FOREVER》 — 화면 전체를 표백하는 물안개.</span><span class="t" lang="en">FOREVER — mist bleaching the whole frame.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure></div>
-      <p class="t" lang="ko">파도는 한 번도 같은 얼굴로 오지 않는다. 그래서 나는 오늘도 그 앞에 선다.</p>
+      <p class="t" lang="ko">파도는 한 번도 같은 얼굴로 오지 않는다.</p><p class="t" lang="ko">그래서 나는 오늘도 그 앞에 선다.</p>
 
-      <p class="t" lang="en">Today I finished two new videos: IMPRESSIVE at one minute thirty-six seconds and FOREVER at two minutes five seconds. Both were shot at the sea, but they meet it from opposite directions.</p>
-      <p class="t" lang="en">IMPRESSIVE begins on open water: deep blue swell, white cloud, a single gull crossing the frame. Then the image moves onto the breakwater. Past the red lighthouse at its end a wave climbs the wall and bursts, and the scattered water turns to powder in the wind and crosses the frame like snow. An impression is a mark pressed on the mind. Here the force of the collision is stamped directly onto the image.</p>
+      <p class="t" lang="en">Today I finished two new videos: IMPRESSIVE at one minute thirty-six seconds and FOREVER at two minutes five seconds.</p><p class="t" lang="en">Both were shot at the sea, but they meet it from opposite directions.</p>
+      <p class="t" lang="en">IMPRESSIVE begins on open water: deep blue swell, white cloud, a single gull crossing the frame.</p><p class="t" lang="en">Then the image moves onto the breakwater.</p><p class="t" lang="en">Past the red lighthouse at its end a wave climbs the wall and bursts, and the scattered water turns to powder in the wind and crosses the frame like snow.</p><p class="t" lang="en">An impression is a mark pressed on the mind.</p><p class="t" lang="en">Here the force of the collision is stamped directly onto the image.</p>
       <figure class="r-lead t" lang="en"><img src="/assets/impressive-03.jpg" width="1400" height="788" alt="붉은 등대 곁으로 솟구치는 물보라." loading="lazy"><figcaption><span class="t" lang="ko">《IMPRESSIVE》 — 붉은 등대 곁으로 솟구치는 물보라.</span><span class="t" lang="en">IMPRESSIVE — spray surging beside the red lighthouse.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure>
-      <p class="t" lang="en">FOREVER is the reverse. The camera looks down on the sea and hardly moves. A wave drives into the place where the black basalt lies, breaks white, and runs down as foam. Even when the whole frame is bleached to mist and nothing can be seen, the camera stays where it is. Forever is not what stays unchanged but what never stops breaking and breaking again.</p>
+      <p class="t" lang="en">FOREVER is the reverse.</p><p class="t" lang="en">The camera looks down on the sea and hardly moves.</p><p class="t" lang="en">A wave drives into the place where the black basalt lies, breaks white, and runs down as foam.</p><p class="t" lang="en">Even when the whole frame is bleached to mist and nothing can be seen, the camera stays where it is.</p><p class="t" lang="en">Forever is not what stays unchanged but what never stops breaking and breaking again.</p>
       <div class="r-gallery t" lang="en"><figure><img src="/assets/forever-02.jpg" width="1400" height="788" alt="검은 현무암 능선과 하얗게 부서지는 파도." loading="lazy"><figcaption><span class="t" lang="ko">《FOREVER》 — 검은 현무암 능선과 하얗게 부서지는 파도.</span><span class="t" lang="en">FOREVER — a black basalt ridge and a wave breaking white.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure><figure><img src="/assets/forever-04.jpg" width="1400" height="788" alt="화면 전체를 표백하는 물안개." loading="lazy"><figcaption><span class="t" lang="ko">《FOREVER》 — 화면 전체를 표백하는 물안개.</span><span class="t" lang="en">FOREVER — mist bleaching the whole frame.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure></div>
-      <p class="t" lang="en">A wave never arrives with the same face twice. So today, once more, I stand before it.</p>
+      <p class="t" lang="en">A wave never arrives with the same face twice.</p><p class="t" lang="en">So today, once more, I stand before it.</p>
       <p class="r-sign t" lang="ko">— 민병훈</p>
       <p class="r-sign t" lang="en">— Min Byung-hun</p>
     </div>
   </article>
 </div>
-<nav class="post-nav" aria-label="이전·다음 글"><a href="/journal/p8/" rel="prev">← 《하나뿐인 삶》과 《내 안의 빛》 — 사라지는 골목과 빈 건…</a><a href="/journal/p1/" rel="next">《파멸(破滅)》 작업 노트 — 제주에서 사라져 가는 것들을 … →</a></nav>
+<nav class="post-nav" aria-label="이전·다음 글"><a href="/journal/p8/" rel="prev">← 《하나뿐인 삶》과 《내 안의 빛》 — 사라지는 골목과 빈 건…</a><a href="/journal/p1/" rel="next">《파멸(破滅)》 작업 노트 — 제주에서 사라져 가는 것들을 … →</a></nav>
 </div>
 </main>
 <footer>
@@ -912,8 +925,8 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
       <span>© 2026 민병훈 · Min Byung-hun</span>
       <span><span class="t" lang="ko">제주, 대한민국</span><span class="t" lang="en">Jeju, Republic of Korea</span></span>
     </div>
-    <p class="t" lang="ko">영상과 사진 © 민병훈. 보도 사진은 각 캡션에 출처를 적었다. 이 페이지는 2026년 12월 기준으로 정리했다.</p>
-    <p class="t" lang="en">Films and photographs © Min Byung-hun. Press photographs are credited in each caption. This page was compiled in December 2026.</p>
+    <p class="t" lang="ko">영상과 사진 © 민병훈.</p><p class="t" lang="ko">보도 사진은 각 캡션에 출처를 적었다.</p><p class="t" lang="ko">이 페이지는 2026년 12월 기준으로 정리했다.</p>
+    <p class="t" lang="en">Films and photographs © Min Byung-hun.</p><p class="t" lang="en">Press photographs are credited in each caption.</p><p class="t" lang="en">This page was compiled in December 2026.</p>
   </div>
 </footer>
 </body>

@@ -822,6 +822,19 @@ p, blockquote, figcaption{text-wrap:pretty}
 @media (max-width:560px){
   .film-body{grid-template-columns:minmax(0,1fr); padding-right:.3rem}
 }
+
+/* ================================================================ 문단 나누기 (2026-12-20) */
+blockquote > p{margin:0}
+blockquote > p:not(.t) + p:not(.t){margin-top:.55em}
+blockquote > p.t[lang="ko"] + p.t[lang="ko"],
+blockquote > p.t[lang="en"] + p.t[lang="en"]{margin-top:.55em}
+p.t[lang="ko"] + p.t[lang="ko"],
+p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
+.chr-epi p.chr-cont::before{content:none}
+.chr-epi p:not(.chr-last)::after{content:none}
+.chr-epi p.t[lang="ko"] + p.t[lang="ko"],
+.chr-epi p.t[lang="en"] + p.t[lang="en"]{margin-top:.35em}
+.ruin blockquote p{margin:0; font-size:inherit; color:inherit}
 </style>
 <style>
 /* ---- 언어별 URL 링크 (2026-12-19) ---- */
@@ -886,24 +899,24 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
     <figure class="r-lead"><img src="/assets/ungno-crowd-2026.jpg" width="1600" height="739" alt="이응노 〈군상〉 — 흰 바탕에 검은 먹의 사람들이 빽빽하게 늘어서 있다." loading="lazy"><figcaption><span class="t" lang="ko">제주 김창열미술관 《이응노·김창열》 공동기획전 — 이응노 〈군상〉. 2026년 12월. 사진 민병훈.</span><span class="t" lang="en">Lee Ungno, Crowd, at the Lee Ungno – Kim Tschang-Yeul exhibition, Kim Tschang-Yeul Museum, Jeju, December 2026. Photograph by Min Byung-hun.</span></figcaption></figure>
     <div class="r-body">
       <p class="t" lang="ko">제주 김창열미술관에서 《이응노·김창열》 공동기획전을 보고 왔다.</p>
-      <p class="t" lang="ko">〈군상〉 앞에서 오래 서 있었다. 흰 바탕에 검은 먹의 사람들이 빽빽하게 늘어서 있다. 한 사람 한 사람이 얼굴을 가진 것이 아니라, 사람이라는 것의 덩어리로 서로에게 기대어 있다. 한참을 봤고, 한참을 봤고, 또 한참을 봤다.</p>
-      <p class="t" lang="ko">그 앞의 문자추상은 다른 방식으로 나를 세웠다. 서예의 획이 글자를 떠나 그림이 되는 자리. 글자를 읽을 수 없게 만드는 순간, 획은 갑자기 안쪽의 것이 된다. 서예를 내면의 추상으로 밀어붙인 사람이 여기 서 있다고 생각했다.</p>
-      <div class="r-gallery t" lang="ko"><figure class="wide"><img src="/assets/ungno-blue-2026.jpg" width="1600" height="739" alt="이응노 — 푸른 바탕 위에 흰 테두리의 검은 획이 얽혀 문자추상을 이룬 작품." loading="lazy"><figcaption><span class="t" lang="ko">이응노 — 푸른 바탕 위의 문자추상. 제주 김창열미술관 《이응노·김창열》 공동기획전, 2026년 12월. 사진 민병훈.</span><span class="t" lang="en">Lee Ungno — abstract letter painting on a blue ground. Lee Ungno – Kim Tschang-Yeul exhibition, Kim Tschang-Yeul Museum, Jeju, December 2026. Photograph by Min Byung-hun.</span></figcaption></figure><figure class="wide"><img src="/assets/ungno-grid-2026.jpg" width="1600" height="739" alt="이응노 — 여러 폭의 문자추상이 격자로 걸린 연작 앞에서." loading="lazy"><figcaption><span class="t" lang="ko">이응노 — 여러 폭으로 나뉜 문자추상 연작. 제주 김창열미술관 《이응노·김창열》 공동기획전, 2026년 12월. 사진 민병훈.</span><span class="t" lang="en">Lee Ungno — a series of abstract letter paintings across many panels. Lee Ungno – Kim Tschang-Yeul exhibition, Kim Tschang-Yeul Museum, Jeju, December 2026. Photograph by Min Byung-hun.</span></figcaption></figure><figure class="tall"><img src="/assets/ungno-crowd-1988.jpg" width="739" height="1600" alt="이응노 〈군상〉 1988 — 흰 바탕에 검은 먹의 사람들이 모여 흐르고, 오른쪽 아래에 서명이 있다." loading="lazy"><figcaption><span class="t" lang="ko">이응노 〈군상〉, 1988. 오른쪽 아래 ‘1988 Ungno Lee’ 서명. 제주 김창열미술관 《이응노·김창열》 공동기획전, 2026년 12월. 사진 민병훈.</span><span class="t" lang="en">Lee Ungno, Crowd, 1988, signed ‘1988 Ungno Lee’ at the lower right. Lee Ungno – Kim Tschang-Yeul exhibition, Kim Tschang-Yeul Museum, Jeju, December 2026. Photograph by Min Byung-hun.</span></figcaption></figure></div>
-      <p class="t" lang="ko">나는 영화를 하면서 늘 같은 일을 해 왔다고 생각한다. 풍경을 읽히지 않게 만드는 일. 안개를 걸고, 소리를 걷어 내고, 사람을 지운다. 뜻을 지우면 그 자리에 시간이 남는다.</p>
-      <p class="t" lang="ko">미술관을 나와서도 한동안 말이 없었다. 좋은 그림은 설명을 남기지 않는다. 설명을 지우고 남는다.</p>
+      <p class="t" lang="ko">〈군상〉 앞에서 오래 서 있었다.</p><p class="t" lang="ko">흰 바탕에 검은 먹의 사람들이 빽빽하게 늘어서 있다.</p><p class="t" lang="ko">한 사람 한 사람이 얼굴을 가진 것이 아니라, 사람이라는 것의 덩어리로 서로에게 기대어 있다.</p><p class="t" lang="ko">한참을 봤고, 한참을 봤고, 또 한참을 봤다.</p>
+      <p class="t" lang="ko">그 앞의 문자추상은 다른 방식으로 나를 세웠다.</p><p class="t" lang="ko">서예의 획이 글자를 떠나 그림이 되는 자리.</p><p class="t" lang="ko">글자를 읽을 수 없게 만드는 순간, 획은 갑자기 안쪽의 것이 된다.</p><p class="t" lang="ko">서예를 내면의 추상으로 밀어붙인 사람이 여기 서 있다고 생각했다.</p>
+      <div class="r-gallery t" lang="ko"><figure class="wide"><img src="/assets/ungno-blue-2026.jpg" width="1600" height="739" alt="이응노 — 푸른 바탕 위에 흰 테두리의 검은 획이 얽혀 문자추상을 이룬 작품." loading="lazy"><figcaption><span class="t" lang="ko">이응노 — 푸른 바탕 위의 문자추상. 제주 김창열미술관 《이응노·김창열》 공동기획전, 2026년 12월. 사진 민병훈.</span><span class="t" lang="en">Lee Ungno — abstract letter painting on a blue ground. Lee Ungno – Kim Tschang-Yeul exhibition, Kim Tschang-Yeul Museum, Jeju, December 2026. Photograph by Min Byung-hun.</span></figcaption></figure><figure class="wide"><img src="/assets/ungno-grid-2026.jpg" width="1600" height="739" alt="이응노 — 여러 폭의 문자추상이 격자로 걸린 연작 앞에서." loading="lazy"><figcaption><span class="t" lang="ko">이응노 — 여러 폭으로 나뉜 문자추상 연작. 제주 김창열미술관 《이응노·김창열》 공동기획전, 2026년 12월. 사진 민병훈.</span><span class="t" lang="en">Lee Ungno — a series of abstract letter paintings across many panels. Lee Ungno – Kim Tschang-Yeul exhibition, Kim Tschang-Yeul Museum, Jeju, December 2026. Photograph by Min Byung-hun.</span></figcaption></figure><figure class="tall"><img src="/assets/ungno-crowd-1988.jpg" width="739" height="1600" alt="이응노 〈군상〉 1988 — 흰 바탕에 검은 먹의 사람들이 모여 흐르고, 오른쪽 아래에 서명이 있다." loading="lazy"><figcaption><span class="t" lang="ko">이응노 〈군상〉, 1988. 오른쪽 아래 ‘1988 Ungno Lee’ 서명. 제주 김창열미술관 《이응노·김창열》 공동기획전, 2026년 12월. 사진 민병훈.</span><span class="t" lang="en">Lee Ungno, Crowd, 1988, signed ‘1988 Ungno Lee’ at the lower right. Lee Ungno – Kim Tschang-Yeul exhibition, Kim Tschang-Yeul Museum, Jeju, December 2026. Photograph by Min Byung-hun.</span></figcaption></figure></div>
+      <p class="t" lang="ko">나는 영화를 하면서 늘 같은 일을 해 왔다고 생각한다.</p><p class="t" lang="ko">풍경을 읽히지 않게 만드는 일.</p><p class="t" lang="ko">안개를 걸고, 소리를 걷어 내고, 사람을 지운다.</p><p class="t" lang="ko">뜻을 지우면 그 자리에 시간이 남는다.</p>
+      <p class="t" lang="ko">미술관을 나와서도 한동안 말이 없었다.</p><p class="t" lang="ko">좋은 그림은 설명을 남기지 않는다.</p><p class="t" lang="ko">설명을 지우고 남는다.</p>
 
       <p class="t" lang="en">I went to see the Lee Ungno — Kim Tschang-Yeul exhibition at the Kim Tschang-Yeul Museum on Jeju.</p>
-      <p class="t" lang="en">I stood a long time in front of Crowd. Black ink figures on white, packed together. Not one of them has a face; they lean on each other as a mass of the human. I looked and looked and looked again.</p>
-      <p class="t" lang="en">The abstract letter paintings before them held me differently. This is the place where the stroke of calligraphy leaves the character and becomes a picture. At the moment the writing can no longer be read, the stroke turns inward. Here, I thought, is someone who pushed calligraphy into inner abstraction.</p>
-      <div class="r-gallery t" lang="en"><figure class="wide"><img src="/assets/ungno-blue-2026.jpg" width="1600" height="739" alt="이응노 — 푸른 바탕 위에 흰 테두리의 검은 획이 얽혀 문자추상을 이룬 작품." loading="lazy"><figcaption><span class="t" lang="ko">이응노 — 푸른 바탕 위의 문자추상. 제주 김창열미술관 《이응노·김창열》 공동기획전, 2026년 12월. 사진 민병훈.</span><span class="t" lang="en">Lee Ungno — abstract letter painting on a blue ground. Lee Ungno – Kim Tschang-Yeul exhibition, Kim Tschang-Yeul Museum, Jeju, December 2026. Photograph by Min Byung-hun.</span></figcaption></figure><figure class="wide"><img src="/assets/ungno-grid-2026.jpg" width="1600" height="739" alt="이응노 — 여러 폭의 문자추상이 격자로 걸린 연작 앞에서." loading="lazy"><figcaption><span class="t" lang="ko">이응노 — 여러 폭으로 나뉜 문자추상 연작. 제주 김창열미술관 《이응노·김창열》 공동기획전, 2026년 12월. 사진 민병훈.</span><span class="t" lang="en">Lee Ungno — a series of abstract letter paintings across many panels. Lee Ungno – Kim Tschang-Yeul exhibition, Kim Tschang-Yeul Museum, Jeju, December 2026. Photograph by Min Byung-hun.</span></figcaption></figure><figure class="tall"><img src="/assets/ungno-crowd-1988.jpg" width="739" height="1600" alt="이응노 〈군상〉 1988 — 흰 바탕에 검은 먹의 사람들이 모여 흐르고, 오른쪽 아래에 서명이 있다." loading="lazy"><figcaption><span class="t" lang="ko">이응노 〈군상〉, 1988. 오른쪽 아래 ‘1988 Ungno Lee’ 서명. 제주 김창열미술관 《이응노·김창열》 공동기획전, 2026년 12월. 사진 민병훈.</span><span class="t" lang="en">Lee Ungno, Crowd, 1988, signed ‘1988 Ungno Lee’ at the lower right. Lee Ungno – Kim Tschang-Yeul exhibition, Kim Tschang-Yeul Museum, Jeju, December 2026. Photograph by Min Byung-hun.</span></figcaption></figure></div>
-      <p class="t" lang="en">Filming, I think I have been doing the same work all along: making a landscape unreadable. I hang fog over it, take the sound away, erase the people. When the meaning is erased, time is left in its place.</p>
-      <p class="t" lang="en">I said nothing for a while after leaving the museum. A good painting does not leave an explanation behind. It erases the explanation and remains.</p>
+      <p class="t" lang="en">I stood a long time in front of Crowd.</p><p class="t" lang="en">Black ink figures on white, packed together.</p><p class="t" lang="en">Not one of them has a face; they lean on each other as a mass of the human.</p><p class="t" lang="en">I looked and looked and looked again.</p>
+      <p class="t" lang="en">The abstract letter paintings before them held me differently.</p><p class="t" lang="en">This is the place where the stroke of calligraphy leaves the character and becomes a picture.</p><p class="t" lang="en">At the moment the writing can no longer be read, the stroke turns inward.</p><p class="t" lang="en">Here, I thought, is someone who pushed calligraphy into inner abstraction.</p>
+      <div class="r-gallery t" lang="en"><figure class="wide"><img src="/assets/ungno-blue-2026.jpg" width="1600" height="739" alt="이응노 — 푸른 바탕 위에 흰 테두리의 검은 획이 얽혀 문자추상을 이룬 작품." loading="lazy"><figcaption><span class="t" lang="ko">이응노 — 푸른 바탕 위의 문자추상. 제주 김창열미술관 《이응노·김창열》 공동기획전, 2026년 12월. 사진 민병훈.</span><span class="t" lang="en">Lee Ungno — abstract letter painting on a blue ground. Lee Ungno – Kim Tschang-Yeul exhibition, Kim Tschang-Yeul Museum, Jeju, December 2026. Photograph by Min Byung-hun.</span></figcaption></figure><figure class="wide"><img src="/assets/ungno-grid-2026.jpg" width="1600" height="739" alt="이응노 — 여러 폭의 문자추상이 격자로 걸린 연작 앞에서." loading="lazy"><figcaption><span class="t" lang="ko">이응노 — 여러 폭으로 나뉜 문자추상 연작. 제주 김창열미술관 《이응노·김창열》 공동기획전, 2026년 12월. 사진 민병훈.</span><span class="t" lang="en">Lee Ungno — a series of abstract letter paintings across many panels. Lee Ungno – Kim Tschang-Yeul exhibition, Kim Tschang-Yeul Museum, Jeju, December 2026. Photograph by Min Byung-hun.</span></figcaption></figure><figure class="tall"><img src="/assets/ungno-crowd-1988.jpg" width="739" height="1600" alt="이응노 〈군상〉 1988 — 흰 바탕에 검은 먹의 사람들이 모여 흐르고, 오른쪽 아래에 서명이 있다." loading="lazy"><figcaption><span class="t" lang="ko">이응노 〈군상〉, 1988. 오른쪽 아래 ‘1988 Ungno Lee’ 서명. 제주 김창열미술관 《이응노·김창열》 공동기획전, 2026년 12월. 사진 민병훈.</span><span class="t" lang="en">Lee Ungno, Crowd, 1988, signed ‘1988 Ungno Lee’ at the lower right. Lee Ungno – Kim Tschang-Yeul exhibition, Kim Tschang-Yeul Museum, Jeju, December 2026. Photograph by Min Byung-hun.</span></figcaption></figure></div>
+      <p class="t" lang="en">Filming, I think I have been doing the same work all along: making a landscape unreadable.</p><p class="t" lang="en">I hang fog over it, take the sound away, erase the people.</p><p class="t" lang="en">When the meaning is erased, time is left in its place.</p>
+      <p class="t" lang="en">I said nothing for a while after leaving the museum.</p><p class="t" lang="en">A good painting does not leave an explanation behind.</p><p class="t" lang="en">It erases the explanation and remains.</p>
       <p class="r-sign t" lang="ko">— 민병훈</p>
       <p class="r-sign t" lang="en">— Min Byung-hun</p>
     </div>
   </article>
 </div>
-<nav class="post-nav" aria-label="이전·다음 글"><a href="/journal/p2/" rel="prev">← 오스트리아에서 온 편지 — 스무 해를 한 권으로 묶고</a><a href="/journal/p4/" rel="next">한라산 안개 숲 — 「안개 숲」과 〈Aubade for No… →</a></nav>
+<nav class="post-nav" aria-label="이전·다음 글"><a href="/journal/p2/" rel="prev">← 오스트리아에서 온 편지 — 스무 해를 한 권으로 묶고</a><a href="/journal/p4/" rel="next">한라산 안개 숲 — 「안개 숲」과 〈Aubade for No… →</a></nav>
 </div>
 </main>
 <footer>
@@ -912,8 +925,8 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
       <span>© 2026 민병훈 · Min Byung-hun</span>
       <span><span class="t" lang="ko">제주, 대한민국</span><span class="t" lang="en">Jeju, Republic of Korea</span></span>
     </div>
-    <p class="t" lang="ko">영상과 사진 © 민병훈. 보도 사진은 각 캡션에 출처를 적었다. 이 페이지는 2026년 12월 기준으로 정리했다.</p>
-    <p class="t" lang="en">Films and photographs © Min Byung-hun. Press photographs are credited in each caption. This page was compiled in December 2026.</p>
+    <p class="t" lang="ko">영상과 사진 © 민병훈.</p><p class="t" lang="ko">보도 사진은 각 캡션에 출처를 적었다.</p><p class="t" lang="ko">이 페이지는 2026년 12월 기준으로 정리했다.</p>
+    <p class="t" lang="en">Films and photographs © Min Byung-hun.</p><p class="t" lang="en">Press photographs are credited in each caption.</p><p class="t" lang="en">This page was compiled in December 2026.</p>
   </div>
 </footer>
 </body>

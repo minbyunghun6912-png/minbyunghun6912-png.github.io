@@ -736,6 +736,19 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
 .duo figure.is-wide{grid-column:1/-1}
 .duo figure.is-wide img{aspect-ratio:2/1; object-position:50% 46%}
 
+
+/* ================================================================ 문단 나누기 (2026-12-20) */
+blockquote > p{margin:0}
+blockquote > p:not(.t) + p:not(.t){margin-top:.55em}
+blockquote > p.t[lang="ko"] + p.t[lang="ko"],
+blockquote > p.t[lang="en"] + p.t[lang="en"]{margin-top:.55em}
+p.t[lang="ko"] + p.t[lang="ko"],
+p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
+.chr-epi p.chr-cont::before{content:none}
+.chr-epi p:not(.chr-last)::after{content:none}
+.chr-epi p.t[lang="ko"] + p.t[lang="ko"],
+.chr-epi p.t[lang="en"] + p.t[lang="en"]{margin-top:.35em}
+.ruin blockquote p{margin:0; font-size:inherit; color:inherit}
 </style>
 </head>
 <body id="top">
@@ -799,8 +812,8 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
     </div>
     <div class="intro-grid">
       <div class="prose">
-        <p>Min Byung-hun is a film director and media artist. Since his debut feature The Flight of the Bee in 1998 he has moved between cinema and video installation, and since 2002 he has been Professor in the Department of Film and Video at Hanseo University. In 2026 he gave lectures, screenings and conversations at Sunway University in Kuala Lumpur, AAFT University of Media and Arts in India, Taylor’s University, HELP University and Monash University Malaysia.</p>
-        <p>On 17 August 2026, at Monash University Malaysia in Kuala Lumpur, a screening of Promise and the lecture Art Will Set You Free were held in one sitting. On 30 September he gave the first Residential College lecture of the second semester at Yonsei University’s International Campus, Art Will Set You Free. Its thirty-three slides and three films move from What is art? and What is cinema? — and the documentary Promise — to exhibition, healing and 100 films. It is now invited again by universities, institutions, companies and communities.</p>
+        <p>Min Byung-hun is a film director and media artist.</p><p>Since his debut feature The Flight of the Bee in 1998 he has moved between cinema and video installation, and since 2002 he has been Professor in the Department of Film and Video at Hanseo University.</p><p>In 2026 he gave lectures, screenings and conversations at Sunway University in Kuala Lumpur, AAFT University of Media and Arts in India, Taylor’s University, HELP University and Monash University Malaysia.</p>
+        <p>On 17 August 2026, at Monash University Malaysia in Kuala Lumpur, a screening of Promise and the lecture Art Will Set You Free were held in one sitting.</p><p>On 30 September he gave the first Residential College lecture of the second semester at Yonsei University’s International Campus, Art Will Set You Free.</p><p>Its thirty-three slides and three films move from What is art?</p><p>and What is cinema?</p><p>— and the documentary Promise — to exhibition, healing and 100 films.</p><p>It is now invited again by universities, institutions, companies and communities.</p>
         <p>A solo lecture, a conversation after a screening, a lecture beside a screening, an artist talk linked to an exhibition, a small salon: the shape of the talk changes with the place and the audience.</p>
       </div>
       <aside class="dlcard" aria-label="At a glance">
@@ -821,7 +834,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <p class="kicker">Signature lecture</p>
       <h2 id="sig-h">Art Will Set You Free</h2>
       <p class="sub-en" lang="ko">〈예술이 너희를 자유케 하리라〉</p>
-      <p class="lead">What is art? What is cinema? And why do we watch? This was the title of the first Residential College lecture of the autumn semester 2026 at Yonsei University’s International Campus, and of the lecture given beside a screening of Promise at Monash University Malaysia in Kuala Lumpur on 17 August 2026. It is the lecture Byunghun Min is invited to give most often.</p>
+      <p class="lead">What is art?</p><p class="lead">What is cinema?</p><p class="lead">And why do we watch?</p><p class="lead">This was the title of the first Residential College lecture of the autumn semester 2026 at Yonsei University’s International Campus, and of the lecture given beside a screening of Promise at Monash University Malaysia in Kuala Lumpur on 17 August 2026.</p><p class="lead">It is the lecture Byunghun Min is invited to give most often.</p>
     </div>
     <div class="sig-grid">
       <figure class="sig-poster">
@@ -829,8 +842,8 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
         <figcaption>Yonsei University Residential College lecture poster.</figcaption>
       </figure>
       <div class="sig-body">
-        <p>It begins by turning the words of John 8:31, “the truth will set you free,” into “art will set you free.” In an age of stress and AI, art is the act of drawing out something that is already inside you; only by drawing it out do you learn who you are and how to live together with this society.</p>
-        <p>The lecture unfolds in thirty-three slides and three films. Part One asks about art and the self; Part Two asks what cinema is, beside the documentary Promise; Part Three closes with exhibition, healing, and the 100 films the director has chosen himself.</p>
+        <p>It begins by turning the words of John 8:31, “the truth will set you free,” into “art will set you free.”</p><p>In an age of stress and AI, art is the act of drawing out something that is already inside you; only by drawing it out do you learn who you are and how to live together with this society.</p>
+        <p>The lecture unfolds in thirty-three slides and three films.</p><p>Part One asks about art and the self; Part Two asks what cinema is, beside the documentary Promise; Part Three closes with exhibition, healing, and the 100 films the director has chosen himself.</p>
         <p>The lecture can also be given beside a screening of the film: on 17 August 2026 it followed a screening of Promise at Monash University Malaysia in Kuala Lumpur.</p>
         <dl class="rec sig-rec">
           <div><dt>Date</dt><dd>30 September 2026, 19:00</dd></div>
@@ -848,7 +861,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <p class="part-no">Part I</p>
           <h3>What Is Art</h3>
           <p class="part-en" lang="ko">예술이란 무엇인가</p>
-          <p class="part-d">In an age of stress and AI, the talk begins with the question “Who are you?” and with the thought that art is the act of drawing out something from within.</p>
+          <p class="part-d">In an age of stress and AI, the talk begins with the question “Who are you?”</p><p class="part-d">and with the thought that art is the act of drawing out something from within.</p>
           <ul class="part-list">
             <li>Stress and the arrival of AI</li>
             <li>Who are you? — And why do you do what you ( )?</li>
@@ -863,7 +876,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <p class="part-no">Part II</p>
           <h3>What Is Cinema · Promise</h3>
           <p class="part-en" lang="ko">영화란 무엇인가 · 〈약속〉</p>
-          <p class="part-d">“Cinema, save the world.” Why was the documentary Promise made — death, loss, mourning, and Si-woo’s poem “Promise”? What makes a good film, and how do we free ourselves from AI?</p>
+          <p class="part-d">“Cinema, save the world.”</p><p class="part-d">Why was the documentary Promise made — death, loss, mourning, and Si-woo’s poem “Promise”?</p><p class="part-d">What makes a good film, and how do we free ourselves from AI?</p>
           <ul class="part-list">
             <li>Why was the film Promise made?</li>
             <li>What is a good film — image, contemplation, action</li>
@@ -877,7 +890,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <p class="part-no">Part III</p>
           <h3>Exhibition, Healing, 100 Films</h3>
           <p class="part-en" lang="ko">전시 · 치유 · 추천 영화 100선</p>
-          <p class="part-d">After a breath with the exhibition film: primal healing and the example of atopy, where to watch good films, and how to make a film. The lecture closes with the 100 films the director has chosen.</p>
+          <p class="part-d">After a breath with the exhibition film: primal healing and the example of atopy, where to watch good films, and how to make a film.</p><p class="part-d">The lecture closes with the 100 films the director has chosen.</p>
           <ul class="part-list">
             <li>Exhibition making-of (5 min)</li>
             <li>Primal healing — a mother’s labour and the example of atopy</li>
@@ -944,14 +957,14 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
         <li>
           <span class="fno">04</span>
           <div class="fbody">
-            <blockquote><p>Change your space.</p><p>Two great events shaped my life: Russia and Jeju. I went to Russia because I loved Russian cinema, and there I found my vocation as a director. Then I changed my space again, to Jeju, and opened my eyes as a media artist. Every one of them was a change of space.</p></blockquote>
+            <blockquote><p>Change your space.</p><p>Two great events shaped my life: Russia and Jeju.</p><p>I went to Russia because I loved Russian cinema, and there I found my vocation as a director.</p><p>Then I changed my space again, to Jeju, and opened my eyes as a media artist.</p><p>Every one of them was a change of space.</p></blockquote>
             <cite>Slide 14</cite>
           </div>
         </li>
         <li>
           <span class="fno">05</span>
           <div class="fbody">
-            <blockquote><p>We must free ourselves from AI.</p><p>Turn off the navigation. The map is drawn. Sensation returns.</p></blockquote>
+            <blockquote><p>We must free ourselves from AI.</p><p>Turn off the navigation.</p><p>The map is drawn.</p><p>Sensation returns.</p></blockquote>
             <cite>Slides 3 and 21</cite>
           </div>
         </li>
@@ -963,7 +976,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
     <div class="sec-head">
       <p class="kicker">Lectures to invite</p>
       <h2 id="rep-h">Four lectures</h2>
-      <p class="lead">Choose by the place and the audience — a university or institution, a company or a community. Every lecture leaves room for questions; schedule and details are agreed on enquiry.</p>
+      <p class="lead">Choose by the place and the audience — a university or institution, a company or a community.</p><p class="lead">Every lecture leaves room for questions; schedule and details are agreed on enquiry.</p>
     </div>
     <ol class="lec-list">
       <li class="lec">
@@ -972,7 +985,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <h3>Art Will Set You Free</h3>
           <p class="lec-en" lang="ko">〈예술이 너희를 자유케 하리라〉</p>
           <ul class="lec-tags"><li>Universities</li><li>Institutions</li><li>Young audiences</li><li>General public</li></ul>
-          <p class="lec-desc">In an age of AI, stress and the expectations of others, it asks: “Who are you?” Art is the act of drawing out something from within; only by drawing it out do you learn who you are and how to live together with this society. The signature lecture, moving through the film Promise, exhibition and healing, to 100 films.</p>
+          <p class="lec-desc">In an age of AI, stress and the expectations of others, it asks: “Who are you?”</p><p class="lec-desc">Art is the act of drawing out something from within; only by drawing it out do you learn who you are and how to live together with this society.</p><p class="lec-desc">The signature lecture, moving through the film Promise, exhibition and healing, to 100 films.</p>
           <dl class="rec">
             <div><dt>Audience</dt><dd>Universities · institutions · young audiences · general public</dd></div>
             <div><dt>Basis</dt><dd>First RC lecture, Residential College, Yonsei University, 2026 · Monash University Malaysia screening, 2026</dd></div>
@@ -987,7 +1000,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <h3>Film Wins — Poetic Realism and the Attitude of Creation</h3>
           <p class="lec-en" lang="ko">〈영화가 이긴다 — 시적 리얼리즘과 창작의 태도〉</p>
           <ul class="lec-tags"><li>Film students</li><li>Film clubs</li><li>Youth</li><li>General public</li></ul>
-          <p class="lec-desc">Drawing on his books Film Wins (2014) and The Road to Becoming a Film Director, for Young People (2018), it speaks of the director’s gaze and of time, of silence and mise-en-scène, of life and death, and of an attitude to cinema that passes through loss. From one who watches to one who discovers — a lecture for young people and makers.</p>
+          <p class="lec-desc">Drawing on his books Film Wins (2014) and The Road to Becoming a Film Director, for Young People (2018), it speaks of the director’s gaze and of time, of silence and mise-en-scène, of life and death, and of an attitude to cinema that passes through loss.</p><p class="lec-desc">From one who watches to one who discovers — a lecture for young people and makers.</p>
           <dl class="rec">
             <div><dt>Audience</dt><dd>Film students · film clubs · young people · general public</dd></div>
             <div><dt>Basis</dt><dd>Film Wins (2014) · The Road to Becoming a Film Director, for Young People (2018)</dd></div>
@@ -1002,7 +1015,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <h3>Promise — Cinema Talk &amp; Conversation with the Director (GV)</h3>
           <p class="lec-en" lang="ko">〈약속〉 시네마 토크 &amp; 감독과의 대화</p>
           <ul class="lec-tags"><li>Companies</li><li>Communities</li><li>Parishes</li><li>Schools</li><li>Cultural institutions</li></ul>
-          <p class="lec-desc">Built on his son’s poems, the documentary Promise (2023, 83 min) holds the time a father and son spent in Jeju after the loss of a wife and mother. It had its world premiere in the Wide Angle Documentary Showcase of the 28th Busan International Film Festival in 2023 and opened in Korean cinemas on 1 November that year. It has never been put on streaming or online; a screener is sent to anyone who asks to screen it. After the screening the director takes the stage for a conversation with the audience. It can also be invited as a screening followed by the lecture Art Will Set You Free — the form taken at Monash University Malaysia in Kuala Lumpur on 17 August 2026. Earlier, on 13 February 2026, Sunway University in Kuala Lumpur, Malaysia, held The World of Min Byung-Hun, a double-feature screening of Miracle (2020) and Promise (2023), followed by a conversation with the audience.</p>
+          <p class="lec-desc">Built on his son’s poems, the documentary Promise (2023, 83 min) holds the time a father and son spent in Jeju after the loss of a wife and mother.</p><p class="lec-desc">It had its world premiere in the Wide Angle Documentary Showcase of the 28th Busan International Film Festival in 2023 and opened in Korean cinemas on 1 November that year.</p><p class="lec-desc">It has never been put on streaming or online; a screener is sent to anyone who asks to screen it.</p><p class="lec-desc">After the screening the director takes the stage for a conversation with the audience.</p><p class="lec-desc">It can also be invited as a screening followed by the lecture Art Will Set You Free — the form taken at Monash University Malaysia in Kuala Lumpur on 17 August 2026.</p><p class="lec-desc">Earlier, on 13 February 2026, Sunway University in Kuala Lumpur, Malaysia, held The World of Min Byung-Hun, a double-feature screening of Miracle (2020) and Promise (2023), followed by a conversation with the audience.</p>
           <dl class="rec">
             <div><dt>Audience</dt><dd>Companies · communities · parishes · schools · cultural institutions</dd></div>
             <div><dt>Format</dt><dd>Screening + lecture · conversation with the director (GV)</dd></div>
@@ -1018,7 +1031,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <h3>Nature, Life, and the Language of Pure Media Art</h3>
           <p class="lec-en" lang="ko">〈자연·생명·순수 미디어아트의 언어〉</p>
           <ul class="lec-tags"><li>Museums</li><li>Companies</li><li>Exhibition programmes</li><li>Cultural institutions</li></ul>
-          <p class="lec-desc">No CG, no AI, no staging: a camera waiting on nature. From The Wind Will Carry Us (Jeju Stone Park, 2022), Invisible Moments (Sansok Lighthouse Museum, 2024) and Dissolution (Arario Museum in SPACE, 2026) to the Ruin cycle — an artist’s talk on how images and landscapes in a gallery leave the eyes and the heart open and questions behind.</p>
+          <p class="lec-desc">No CG, no AI, no staging: a camera waiting on nature.</p><p class="lec-desc">From The Wind Will Carry Us (Jeju Stone Park, 2022), Invisible Moments (Sansok Lighthouse Museum, 2024) and Dissolution (Arario Museum in SPACE, 2026) to the Ruin cycle — an artist’s talk on how images and landscapes in a gallery leave the eyes and the heart open and questions behind.</p>
           <dl class="rec">
             <div><dt>Audience</dt><dd>Museums · companies · exhibition programmes · cultural institutions</dd></div>
             <div><dt>Format</dt><dd>Artist talk · small salon</dd></div>
@@ -1035,7 +1048,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
     <div class="sec-head">
       <p class="kicker">Formats</p>
       <h2 id="fmt-h">Three formats</h2>
-      <p class="lead">The form is chosen to fit the place and its audience. The lecture can also be given beside a screening of the film, in one sitting.</p>
+      <p class="lead">The form is chosen to fit the place and its audience.</p><p class="lead">The lecture can also be given beside a screening of the film, in one sitting.</p>
     </div>
     <ol class="fmt-grid" style="list-style:none; padding:0; margin:0">
         <li class="fmt">
@@ -1044,7 +1057,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
             <p class="fmt-k">①</p>
             <h3>Solo lecture</h3>
             <p class="fmt-time">60–90 min · slides and films</p>
-            <p class="fmt-d">A lecture with slides and films. Both Art Will Set You Free and Film Wins run 60–90 minutes and are adapted to an auditorium, a library, a seminar room or a school event.</p>
+            <p class="fmt-d">A lecture with slides and films.</p><p class="fmt-d">Both Art Will Set You Free and Film Wins run 60–90 minutes and are adapted to an auditorium, a library, a seminar room or a school event.</p>
           </div>
           <p class="fmt-cap">First RC lecture of autumn 2026, Yonsei University — pointing at the screen. 30 September 2026. Photo Min Byung-hun.</p>
         </li>
@@ -1054,7 +1067,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
             <p class="fmt-k">②</p>
             <h3>Screening + lecture · conversation with the director (GV)</h3>
             <p class="fmt-time">Screening 83 min + lecture and conversation 40–60 min</p>
-            <p class="fmt-d">After a screening of Promise (83 min), the director takes the stage — to continue with the lecture Art Will Set You Free, or to talk with the audience. A cinema, an auditorium, a parish or a community room; a screener is sent to anyone who asks to screen the film.</p>
+            <p class="fmt-d">After a screening of Promise (83 min), the director takes the stage — to continue with the lecture Art Will Set You Free, or to talk with the audience.</p><p class="fmt-d">A cinema, an auditorium, a parish or a community room; a screener is sent to anyone who asks to screen the film.</p>
             <p class="fmt-case">Example — Monash University Malaysia, Kuala Lumpur, 17 August 2026: Promise + Art Will Set You Free · <a href="https://youtu.be/D6X_RNku05s" target="_blank" rel="noopener">watch →</a></p>
           </div>
           <p class="fmt-cap">Post-screening conversation — Min Byung-hun with the microphone. Photo Min Byung-hun.</p>
@@ -1065,7 +1078,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
             <p class="fmt-k">③</p>
             <h3>Artist talk / small salon</h3>
             <p class="fmt-time">40–60 min · gallery, book café, community space</p>
-            <p class="fmt-d">A conversation about the works and the process, in a gallery, a book café or a community room. The talk is shaped around the installed videos and the exhibition programme.</p>
+            <p class="fmt-d">A conversation about the works and the process, in a gallery, a book café or a community room.</p><p class="fmt-d">The talk is shaped around the installed videos and the exhibition programme.</p>
           </div>
           <p class="fmt-cap">The Topohaus gallery on the second floor — a wall projection and a bench before a standing monitor. Photo Min Byung-hun.</p>
         </li>
@@ -1096,7 +1109,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <p class="case-k">Screening + lecture · 17 Aug 2026</p>
           <h3>Monash University Malaysia</h3>
           <p class="case-place">Monash University Malaysia, Kuala Lumpur</p>
-          <p class="case-d">A screening of Promise and the lecture Art Will Set You Free in one sitting. The walk into campus, the filled auditorium, two boys at the microphone after the film, and scenes from Promise.</p>
+          <p class="case-d">A screening of Promise and the lecture Art Will Set You Free in one sitting.</p><p class="case-d">The walk into campus, the filled auditorium, two boys at the microphone after the film, and scenes from Promise.</p>
           <p class="case-cta"><a href="https://youtu.be/D6X_RNku05s" target="_blank" rel="noopener">Watch the screening film (2 min 4 sec) →</a></p>
         </div>
       </article>
@@ -1156,7 +1169,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
     <div class="invite">
       <p class="kicker">Invitations</p>
       <h2 id="inv-h">To invite him</h2>
-      <p class="invite-lead">Write to minbyunghun6912@gmail.com with the details below, and he will reply to agree the schedule and conditions. He answers in Korean or English.</p>
+      <p class="invite-lead">Write to minbyunghun6912@gmail.com with the details below, and he will reply to agree the schedule and conditions.</p><p class="invite-lead">He answers in Korean or English.</p>
       <ul class="invite-list">
         <li>Name and nature of the event — a university lecture, a community gathering, a company event, an exhibition talk</li>
         <li>Preferred date, time and place; the expected audience and number</li>
@@ -1164,7 +1177,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
         <li>For a screening — the venue (cinema, auditorium, parish) and its projection equipment</li>
       </ul>
       <p class="invite-mail"><a class="dlbtn" href="mailto:minbyunghun6912@gmail.com?subject=Lecture%20invitation"><span class="dlbtn-t">Lecture enquiry — write an email <span class="dlbtn-arrow" aria-hidden="true">→</span></span><span class="dlbtn-s">minbyunghun6912@gmail.com</span></a></p>
-      <p class="invite-note">Min Byung-hun lives in Jeju and travels in Korea and abroad for lectures. A summary version of the slides and an introduction to his work are sent on request.</p>
+      <p class="invite-note">Min Byung-hun lives in Jeju and travels in Korea and abroad for lectures.</p><p class="invite-note">A summary version of the slides and an introduction to his work are sent on request.</p>
     </div>
   </div>
 </section>
@@ -1174,7 +1187,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <p class="kicker">The last page of the lecture</p>
       <h2 id="f100-h">100 Films Recommended by Min Byung-hun</h2>
       <p class="sub-en" lang="ko">민병훈 감독이 추천하는 100편의 영화</p>
-      <p class="lead">This list is printed on slides 29–33 of the lecture Art Will Set You Free. The 100 films chosen by the director are reproduced here as they appear on the slides, with number, director, country and year.</p>
+      <p class="lead">This list is printed on slides 29–33 of the lecture Art Will Set You Free.</p><p class="lead">The 100 films chosen by the director are reproduced here as they appear on the slides, with number, director, country and year.</p>
     </div>
     <div class="f100-guide">
       <p class="f100-guide-k">Three notes written on the lecture slide</p>
@@ -1191,26 +1204,26 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
     <ol class="f100">
       <li><span class="fn">001</span><span class="ft">멀홀랜드 드라이브</span><span class="fm">데이빗 린치 · 미국 · 2001</span></li>
       <li><span class="fn">002</span><span class="ft">&lt;징후와 세기&gt;, &lt;열대병&gt;, &lt;친애하는 당신&gt;</span><span class="fm">아핏차퐁 위라세타쿤 · 태국 · 2000</span></li>
-      <li><span class="fn">003</span><span class="ft">하나 그리고 둘</span><span class="fm">에드워드 양 · 대만 일본 · 2000</span></li>
+      <li><span class="fn">003</span><span class="ft">하나 그리고 둘</span><span class="fm">에드워드 양 · 대만 일본 · 2000</span></li>
       <li><span class="fn">004</span><span class="ft">영화의 역사</span><span class="fm">고다르 · 프랑스 · 2005</span></li>
-      <li><span class="fn">005</span><span class="ft">데어 윌 비 블러드</span><span class="fm">폴 토머스 앤더슨 · 미국 · 2007</span></li>
+      <li><span class="fn">005</span><span class="ft">데어 윌 비 블러드</span><span class="fm">폴 토머스 앤더슨 · 미국 · 2007</span></li>
       <li><span class="fn">006</span><span class="ft">라자레스쿠의 죽음</span><span class="fm">트리스티 푸이우 · 루마니아 · 2005</span></li>
       <li><span class="fn">007</span><span class="ft">폭력의 역사</span><span class="fm">데이빗 크로넨버그</span></li>
       <li><span class="fn">008</span><span class="ft">종자와 노새</span><span class="fm">압델라티프 케시케 · 튜니지아 · 2007</span></li>
       <li><span class="fn">009</span><span class="ft">4개월, 3주, 그리고... 2일</span><span class="fm">크리스티앙 문주 · 루마니아 · 2007</span></li>
-      <li><span class="fn">010</span><span class="ft">뉴 월드</span><span class="fm">테렌스 맬릭</span></li>
+      <li><span class="fn">010</span><span class="ft">뉴 월드</span><span class="fm">테렌스 맬릭</span></li>
       <li><span class="fn">011</span><span class="ft">십계</span><span class="fm">키에슬로프스키 · 폴란드 · 1980</span></li>
       <li><span class="fn">012</span><span class="ft">조디악</span><span class="fm">데이비드 핀처 · 미국 · 2007</span></li>
       <li><span class="fn">013</span><span class="ft">침입자</span><span class="fm">클레르 드니 · 프랑스 · 2004</span></li>
-      <li><span class="fn">014</span><span class="ft">아들, 로제타, 자전거를 탄 소년</span><span class="fm">장 피에르 &amp;뤽 다르덴형제 · 벨기에 프랑스 · 2002</span></li>
-      <li><span class="fn">015</span><span class="ft">멜랑 콜리아</span><span class="fm">라스 폰 트리에 · 덴마크 스웨덴 프랑스 영국 독일 · 2012</span></li>
+      <li><span class="fn">014</span><span class="ft">아들, 로제타, 자전거를 탄 소년</span><span class="fm">장 피에르 &amp;뤽 다르덴형제 · 벨기에 프랑스 · 2002</span></li>
+      <li><span class="fn">015</span><span class="ft">멜랑 콜리아</span><span class="fm">라스 폰 트리에 · 덴마크 스웨덴 프랑스 영국 독일 · 2012</span></li>
       <li><span class="fn">016</span><span class="ft">철서구(鐵西區)</span><span class="fm">왕빙 · 중국 · 2003</span></li>
       <li><span class="fn">017</span><span class="ft">킹스 앤드 퀸</span><span class="fm">아르노 데스플레셍 · 프랑스 · 2005</span></li>
-      <li><span class="fn">018</span><span class="ft">엘레펀트, 게리</span><span class="fm">구스 반 산트</span></li>
+      <li><span class="fn">018</span><span class="ft">엘레펀트, 게리</span><span class="fm">구스 반 산트</span></li>
       <li><span class="fn">019</span><span class="ft">로얄 타넨바움</span><span class="fm">웨스 앤더슨 · 미국 · 2001</span></li>
       <li><span class="fn">020</span><span class="ft">희생</span><span class="fm">안드레이 타르코프스키 · 스웨덴 · 1986</span></li>
       <li><span class="fn">021</span><span class="ft">달콤한 인생</span><span class="fm">펠리니 · 이탈리아 · 1970</span></li>
-      <li><span class="fn">022</span><span class="ft">이삭줍는 사람들과 나, 아무도 모르게</span><span class="fm">아녜스 바르다 · 프랑스 · 2000</span></li>
+      <li><span class="fn">022</span><span class="ft">이삭줍는 사람들과 나, 아무도 모르게</span><span class="fm">아녜스 바르다 · 프랑스 · 2000</span></li>
       <li><span class="fn">023</span><span class="ft">안녕 용문객잔</span><span class="fm">차이밍량 · 대만 · 2003</span></li>
       <li><span class="fn">024</span><span class="ft">&lt;세계&gt;, &lt;스틸 라이프&gt;</span><span class="fm">지아장커 · 중국 일본 프랑스 · 2003</span></li>
       <li><span class="fn">025</span><span class="ft">&lt;귀향&gt;, &lt;그녀에게&gt;</span><span class="fm">페드로 알모도바르 · 스페인 · 2002</span></li>
@@ -1218,25 +1231,25 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <li><span class="fn">027</span><span class="ft">볼로뉴 숲의 여인들</span><span class="fm">브레송 · 프랑스 · 1975</span></li>
       <li><span class="fn">028</span><span class="ft">행진하는 청춘</span><span class="fm">페드로 코스타 · 프랑스 포르투갈 스위스 · 2006</span></li>
       <li><span class="fn">029</span><span class="ft">러시아 방주, 어머니와 아들</span><span class="fm">알렉산데르 소쿠로프 · 러시아 독일 · 2002</span></li>
-      <li><span class="fn">030</span><span class="ft">&lt;품행제로&gt;, &lt;라탈랑트&gt;</span><span class="fm">장 비고 · 프랑스 · 1960</span></li>
-      <li><span class="fn">031</span><span class="ft">사랑의 찬가</span><span class="fm">장 뤽 고다르 · 프랑스 스위스 · 2001</span></li>
+      <li><span class="fn">030</span><span class="ft">&lt;품행제로&gt;, &lt;라탈랑트&gt;</span><span class="fm">장 비고 · 프랑스 · 1960</span></li>
+      <li><span class="fn">031</span><span class="ft">사랑의 찬가</span><span class="fm">장 뤽 고다르 · 프랑스 스위스 · 2001</span></li>
       <li><span class="fn">032</span><span class="ft">텐</span><span class="fm">아바스 키아로스타미 · 이란 · 2002</span></li>
       <li><span class="fn">033</span><span class="ft">무방비 도시</span><span class="fm">로베르토 로세실리니 · 이탈리아 · 1966</span></li>
       <li><span class="fn">034</span><span class="ft">베크마이스터 하모니즈</span><span class="fm">벨라 타르 · 헝가리 이탈리아 독일 프랑스 · 2000</span></li>
       <li><span class="fn">035</span><span class="ft">그리즐리 맨</span><span class="fm">베르너 헤어조크 · 미국 캐나다 · 2005</span></li>
-      <li><span class="fn">036</span><span class="ft">&lt;쥴 앤 짐&gt;, &lt;400번의 구타&gt;</span><span class="fm">트뤼포 · 프랑스 · 1965</span></li>
+      <li><span class="fn">036</span><span class="ft">&lt;쥴 앤 짐&gt;, &lt;400번의 구타&gt;</span><span class="fm">트뤼포 · 프랑스 · 1965</span></li>
       <li><span class="fn">037</span><span class="ft">&lt;카페 뤼미에르&gt;, &lt;쓰리 타임스&gt;</span><span class="fm">허우샤오셴 · 대만 · 2005 · 2003</span></li>
       <li><span class="fn">038</span><span class="ft">평범한 연인들</span><span class="fm">필립 가렐 · 프랑스 · 2005</span></li>
-      <li><span class="fn">039</span><span class="ft">철십자 훈장</span><span class="fm">셈 페킨파 · 영국 · 1976</span></li>
-      <li><span class="fn">040</span><span class="ft">아임 낫 데어</span><span class="fm">토드 헤인스 · 미국 독일 · 2007</span></li>
+      <li><span class="fn">039</span><span class="ft">철십자 훈장</span><span class="fm">셈 페킨파 · 영국 · 1976</span></li>
+      <li><span class="fn">040</span><span class="ft">아임 낫 데어</span><span class="fm">토드 헤인스 · 미국 독일 · 2007</span></li>
       <li><span class="fn">041</span><span class="ft">정사</span><span class="fm">미켈란젤로 안토니오니 · 이탈리아 · 1976</span></li>
       <li><span class="fn">042</span><span class="ft">바르다의 방</span><span class="fm">페드로 코스타 · 포르투갈 독일 스위스 · 2000</span></li>
-      <li><span class="fn">043</span><span class="ft">로스앤젤레스 플레이스 잇셀프</span><span class="fm">톰 앤더슨 · 미국 · 2003</span></li>
+      <li><span class="fn">043</span><span class="ft">로스앤젤레스 플레이스 잇셀프</span><span class="fm">톰 앤더슨 · 미국 · 2003</span></li>
       <li><span class="fn">044</span><span class="ft">밀레니엄 맘보</span><span class="fm">허우샤오셴 · 프랑스 미국 스페인 그리스 · 2001</span></li>
-      <li><span class="fn">045</span><span class="ft">라 코뮌(파리 1871)</span><span class="fm">피터 왓킨스 · 프랑스 · 2000</span></li>
+      <li><span class="fn">045</span><span class="ft">라 코뮌(파리 1871)</span><span class="fm">피터 왓킨스 · 프랑스 · 2000</span></li>
       <li><span class="fn">046</span><span class="ft">허트로커</span><span class="fm">캐슬린 비글로 · 미국 · 2009</span></li>
       <li><span class="fn">047</span><span class="ft">세브린느</span><span class="fm">루이스 브뉴엘 · 프랑스 · 1983</span></li>
-      <li><span class="fn">048</span><span class="ft">거기는 몇 시인가요</span><span class="fm">차이밍량 · 대만 프랑스 · 2001</span></li>
+      <li><span class="fn">048</span><span class="ft">거기는 몇 시인가요</span><span class="fm">차이밍량 · 대만 프랑스 · 2001</span></li>
       <li><span class="fn">049</span><span class="ft">데몬러버</span><span class="fm">올리비에 아사야스 · 프랑스 · 2002</span></li>
       <li><span class="fn">050</span><span class="ft">머리없는 여인</span><span class="fm">루크레시아 마르텔 · 아르헨티나 스페인 프랑스 이탈리아 · 2009</span></li>
       <li><span class="fn">051</span><span class="ft">갇힌 여인</span><span class="fm">샹탈 애커만 · 프랑스 벨기에 · 2000</span></li>
@@ -1245,15 +1258,15 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <li><span class="fn">054</span><span class="ft">우작</span><span class="fm">누리 빌게 세일란 · 터키 · 2002</span></li>
       <li><span class="fn">055</span><span class="ft">사라반드</span><span class="fm">잉그마르 베리만 · 스웨덴 · 2003</span></li>
       <li><span class="fn">056</span><span class="ft">홀리걸</span><span class="fm">루크레시아 마르텔 · 아르헨티나 이탈리아 네덜란드 스페인 · 2004</span></li>
-      <li><span class="fn">057</span><span class="ft">내 사랑 히로시마</span><span class="fm">알랭 레네 · 프랑스 · 1968</span></li>
+      <li><span class="fn">057</span><span class="ft">내 사랑 히로시마</span><span class="fm">알랭 레네 · 프랑스 · 1968</span></li>
       <li><span class="fn">058</span><span class="ft">브로크백 마운틴</span><span class="fm">이안 · 미국 · 2005</span></li>
       <li><span class="fn">059</span><span class="ft">칠드런 오브 맨</span><span class="fm">알폰소 쿠아론 · 일본 영국 미국 · 2006</span></li>
       <li><span class="fn">060</span><span class="ft">욕망이라는 이름의 전차</span><span class="fm">엘리아 카잔 · 미국 · 1973</span></li>
       <li><span class="fn">061</span><span class="ft">사일런트 라이트</span><span class="fm">카를로스 레이가다스 · 멕시코 프랑스 네덜란드 · 2007</span></li>
       <li><span class="fn">062</span><span class="ft">높</span><span class="fm">루크레시아 마르텔 · 아르헨티나 스페인 · 2001</span></li>
       <li><span class="fn">063</span><span class="ft">녹색광선</span><span class="fm">에릭 로메르 · 프랑스 · 1980</span></li>
-      <li><span class="fn">064</span><span class="ft">스타 스프랭글드 투 데스</span><span class="fm">켄 제이콥스 · 미국 · 2004</span></li>
-      <li><span class="fn">065</span><span class="ft">나는 모든 여자중에 가장 형편 없는 여자</span><span class="fm">마리아 루이사 벰베르크</span></li>
+      <li><span class="fn">064</span><span class="ft">스타 스프랭글드 투 데스</span><span class="fm">켄 제이콥스 · 미국 · 2004</span></li>
+      <li><span class="fn">065</span><span class="ft">나는 모든 여자중에 가장 형편 없는 여자</span><span class="fm">마리아 루이사 벰베르크</span></li>
       <li><span class="fn">066</span><span class="ft">RR</span><span class="fm">제임스 베닝 · 미국 · 2007</span></li>
       <li><span class="fn">067</span><span class="ft">하우스 오브 머스</span><span class="fm">테렌스 데이비스 · 영국 프랑스 독일 미국 · 2000</span></li>
       <li><span class="fn">068</span><span class="ft">메피스트</span><span class="fm">이스트반 자보 · 헝가리 · 1982</span></li>
@@ -1265,10 +1278,10 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <li><span class="fn">074</span><span class="ft">자전거 도둑</span><span class="fm">데시카 · 이탈리아 · 1960</span></li>
       <li><span class="fn">075</span><span class="ft">공공장소에서의 개인적 공포</span><span class="fm">알렝 레네 · 프랑스 이탈리아 · 2006</span></li>
       <li><span class="fn">076</span><span class="ft">마이 위니펙</span><span class="fm">가이 매든 · 캐나다 · 2007</span></li>
-      <li><span class="fn">077</span><span class="ft">펀치 드렁크 러브</span><span class="fm">폴 토머스 앤더슨 · 미국 · 2002</span></li>
-      <li><span class="fn">078</span><span class="ft">팻 걸</span><span class="fm">캐서린 브레이야 · 프랑스 이탈리아 · 2001</span></li>
+      <li><span class="fn">077</span><span class="ft">펀치 드렁크 러브</span><span class="fm">폴 토머스 앤더슨 · 미국 · 2002</span></li>
+      <li><span class="fn">078</span><span class="ft">팻 걸</span><span class="fm">캐서린 브레이야 · 프랑스 이탈리아 · 2001</span></li>
       <li><span class="fn">079</span><span class="ft">분노의 주먹</span><span class="fm">마틴 스코세즈 · 미국 · 1980</span></li>
-      <li><span class="fn">080</span><span class="ft">파 프롬 헤븐</span><span class="fm">토드 헤인스 · 미국 프랑스 · 2002</span></li>
+      <li><span class="fn">080</span><span class="ft">파 프롬 헤븐</span><span class="fm">토드 헤인스 · 미국 프랑스 · 2002</span></li>
       <li><span class="fn">081</span><span class="ft">도니 다코</span><span class="fm">리처드 켈리 · 미국 · 2001</span></li>
       <li><span class="fn">082</span><span class="ft">무라데</span><span class="fm">우스만 셈베네 · 부르키나 파소 모코코 튜니지아 카메룬 프랑스 · 2004</span></li>
       <li><span class="fn">083</span><span class="ft">얼지마, 죽지마, 부활할거야</span><span class="fm">비탈리 카네프스키 · 러시아 · 1990</span></li>
@@ -1276,21 +1289,21 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <li><span class="fn">085</span><span class="ft">400번의 구타</span><span class="fm">트뤼포 · 프랑스 · 1970</span></li>
       <li><span class="fn">086</span><span class="ft">웬디와 루시</span><span class="fm">켈리 레이처드 · 미국 · 2008</span></li>
       <li><span class="fn">087</span><span class="ft">트러블 에브리데이</span><span class="fm">클레르 드니 · 프랑스 독일 일본 · 2001</span></li>
-      <li><span class="fn">088</span><span class="ft">팜므파탈</span><span class="fm">브라이언 드 팔마 · 미국 프랑스 · 2002</span></li>
+      <li><span class="fn">088</span><span class="ft">팜므파탈</span><span class="fm">브라이언 드 팔마 · 미국 프랑스 · 2002</span></li>
       <li><span class="fn">089</span><span class="ft">2층의 노래들</span><span class="fm">로이 안데르손 · 스웨덴 · 2000</span></li>
-      <li><span class="fn">090</span><span class="ft">시인의 피</span><span class="fm">장 콕도 · 프랑스 · 1960</span></li>
+      <li><span class="fn">090</span><span class="ft">시인의 피</span><span class="fm">장 콕도 · 프랑스 · 1960</span></li>
       <li><span class="fn">091</span><span class="ft">원더플 라이프</span><span class="fm">고레에다 히로카즈 · 일본 · 1998</span></li>
       <li><span class="fn">092</span><span class="ft">겁쟁이 로버트 포드에 의한 제시 제임스의 암살</span><span class="fm">앤드류 도미닉 · 미국 · 2007</span></li>
       <li><span class="fn">093</span><span class="ft">안개속의 풍경</span><span class="fm">테오 앙켈폴로스 · 그리스 · 1985</span></li>
       <li><span class="fn">094</span><span class="ft">과거가 없는 사나이</span><span class="fm">아키 카우리스마키 · 핀란드 독일 프랑스 · 2002</span></li>
-      <li><span class="fn">095</span><span class="ft">둑이 무너졌을 때</span><span class="fm">스파이크 리 · 미국 · 2006</span></li>
+      <li><span class="fn">095</span><span class="ft">둑이 무너졌을 때</span><span class="fm">스파이크 리 · 미국 · 2006</span></li>
       <li><span class="fn">096</span><span class="ft">베스트 오브 유스</span><span class="fm">마르코 튤리오 지오다나 · 이탈리아 · 2003</span></li>
       <li><span class="fn">097</span><span class="ft">학이 난다</span><span class="fm">러시아 · 1965</span></li>
       <li><span class="fn">098</span><span class="ft">악마의 씨</span><span class="fm">로만 폴란스키 · 폴란드 · 1977</span></li>
-      <li><span class="fn">099</span><span class="ft">인 더 시티 오브 실비아</span><span class="fm">호세 루이 게린 · 스페인 프랑스 · 2007</span></li>
+      <li><span class="fn">099</span><span class="ft">인 더 시티 오브 실비아</span><span class="fm">호세 루이 게린 · 스페인 프랑스 · 2007</span></li>
       <li><span class="fn">100</span><span class="ft">오발탄</span><span class="fm">유현목 · 한국 · 1960</span></li>
     </ol>
-    <p class="f100-note">Reproduced from slides 29–33 of Art Will Set You Free (2026 extended edition, 33 slides). Titles, brackets, countries and years are given as written on the slides, in Korean.</p>
+    <p class="f100-note">Reproduced from slides 29–33 of Art Will Set You Free (2026 extended edition, 33 slides).</p><p class="f100-note">Titles, brackets, countries and years are given as written on the slides, in Korean.</p>
   </div>
 </section>
 <div class="wrap"><p class="top-link"><a href="#top">↑ Back to the top — Lectures &amp; Invitations</a></p></div>
@@ -1301,7 +1314,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <span>© 2026 민병훈 · Min Byung-hun</span>
       <span>Jeju, Republic of Korea</span>
     </div>
-    <p>Lectures © Min Byung-hun. This page was compiled on 20 December 2026. Photographs are by the director, except the Yonsei University Residential College lecture poster.</p>
+    <p>Lectures © Min Byung-hun.</p><p>This page was compiled on 20 December 2026.</p><p>Photographs are by the director, except the Yonsei University Residential College lecture poster.</p>
   </div>
 </footer>
 <script>

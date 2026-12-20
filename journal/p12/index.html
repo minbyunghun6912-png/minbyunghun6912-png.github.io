@@ -826,6 +826,19 @@ p, blockquote, figcaption{text-wrap:pretty}
 @media (max-width:560px){
   .film-body{grid-template-columns:minmax(0,1fr); padding-right:.3rem}
 }
+
+/* ================================================================ 문단 나누기 (2026-12-20) */
+blockquote > p{margin:0}
+blockquote > p:not(.t) + p:not(.t){margin-top:.55em}
+blockquote > p.t[lang="ko"] + p.t[lang="ko"],
+blockquote > p.t[lang="en"] + p.t[lang="en"]{margin-top:.55em}
+p.t[lang="ko"] + p.t[lang="ko"],
+p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
+.chr-epi p.chr-cont::before{content:none}
+.chr-epi p:not(.chr-last)::after{content:none}
+.chr-epi p.t[lang="ko"] + p.t[lang="ko"],
+.chr-epi p.t[lang="en"] + p.t[lang="en"]{margin-top:.35em}
+.ruin blockquote p{margin:0; font-size:inherit; color:inherit}
 </style>
 <style>
 /* ---- 언어별 URL 링크 (2026-12-19) ---- */
@@ -889,19 +902,19 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
     <h1><span class="t" lang="ko">〈하귀포구 바닷가 카페 2층에서 우연히 만난 시우의 책〉</span><span class="t en" lang="en">Siwoo’s books, met by chance on the second floor of a seaside café in Hagwi Port</span></h1>
     <figure class="r-lead"><img src="/assets/journal-p12-lead-sea.jpg" width="1600" height="739" alt="구름 낀 겨울 하늘 아래, 하귀포구 앞바다의 파도가 검은 현무암 바위에 부서지는 풍경." loading="lazy"><figcaption><span class="t" lang="ko">2026년 12월 20일 정오, 제주 하귀포구 겨울 바다. 사진 민병훈.</span><span class="t" lang="en">Winter sea at Hagwi Port, Jeju, noon on 20 December 2026. Photograph by Byunghun Min.</span></figcaption></figure>
     <div class="r-body">
-      <p class="t" lang="ko">2026년 12월 20일, 일요일. 제주시 애월읍 하귀포구 바닷가에 있는 카페 ‘에이바우트뷰(A'BOUT VIEW)’ 2층에 올랐다. 큰 창이 바다 쪽으로 열려 있었고, 창가에 수채화 두 점이 벽에 기대어 서 있었다.</p>
-      <p class="t" lang="ko">붉게 물든 단풍나무 길을 그린 그림과, 물가에 선 노란 나무를 그린 그림이었다. 그 앞 낮은 자리에 얇은 시집 두 권이 놓여 있었다. 《약속》, 그리고 그 아래로 노란 표지를 살짝 드러낸 《나를 눈뜨게 한 순간》. 아들이 쓴 동시집이다.</p>
-      <p class="t" lang="ko">거창한 진열도, 설명도 없었다. 서점의 매대가 아니라, 수채화 그림 옆 작은 자리에 시집 두 권이 그냥 놓여 있을 뿐이었다. 벽에는 ‘제주섬을 삼킨 고래’라고 적힌 건축 도판이 걸려 있었고, 그 옆 스탠드 불빛이 책 위로 조용히 내려앉아 있었다. 카페 주인인지, 어느 손님인지 모를 누군가가 여기에 두고 간 책이었다.</p>
-      <div class="r-gallery t" lang="ko"><figure class="wide"><img src="/assets/journal-p12-1.jpg" width="1600" height="739" alt="구름 낀 하늘 아래, 하귀포구 바닷가에 선 카페 에이바우트뷰(A'BOUT VIEW) 건물." loading="lazy"><figcaption><span class="t" lang="ko">제주시 애월읍 하귀포구, 카페 에이바우트뷰(A'BOUT VIEW).</span><span class="t" lang="en">Café A’BOUT VIEW at Hagwi Port, Aewol-eup, Jeju.</span></figcaption></figure><figure class="wide"><img src="/assets/journal-p12-2.jpg" width="1600" height="739" alt="붉게 물든 단풍나무 길과 물가의 노란 나무를 그린 수채화 두 점 앞에 놓인 시집 《약속》." loading="lazy"><figcaption><span class="t" lang="ko">수채화 두 점 앞에 놓인 《약속》과 《나를 눈뜨게 한 순간》.</span><span class="t" lang="en">Promise and The Moment That Opened My Eyes, set before two watercolours.</span></figcaption></figure><figure class="tall"><img src="/assets/journal-p12-3.jpg" width="1080" height="2338" alt="‘제주섬을 삼킨 고래’라는 건축 도판 아래, 수채화 두 점과 《약속》이 놓인 자리." loading="lazy"><figcaption><span class="t" lang="ko">벽에 걸린 건축 도판 ‘제주섬을 삼킨 고래’와 수채화, 그리고 《약속》.</span><span class="t" lang="en">The architecture board “The Whale That Swallowed Jeju Island,” the watercolours, and Promise.</span></figcaption></figure></div>
-      <p class="t" lang="ko">정오 무렵, 집에서 가까운 동네 카페에 잠깐 들른 것이었다. 그런데 아들이 쓴 시가 이렇게 집 밖 어딘가에서, 누군가의 창가에 놓여 나를 기다리고 있었다. 누군가 이 책을 펼쳐 보았을 자리이고, 오늘은 하귀포구 바닷바람이 부는 2층 창가의 작은 자리였다.</p>
-      <p class="t" lang="ko">《약속》 표지에는 ‘언젠가 만날 수 있어!’라는 문장이 적혀 있다. 아들이 아홉 살이던 2022년 12월에 첫 동시집 《약속》을, 2026년 1월에 세 번째 동시집 《나를 눈뜨게 한 순간》을 냈다. 이 자리에 놓인 것이 바로 그 두 권이다. 먼 곳의 누군가가 아니라, 우리 동네 사람이 이 책을 곁에 두고 있었다는 것이 그냥 좋았다.</p>
+      <p class="t" lang="ko">2026년 12월 20일, 일요일.</p><p class="t" lang="ko">제주시 애월읍 하귀포구 바닷가에 있는 카페 ‘에이바우트뷰(A'BOUT VIEW)’ 2층에 올랐다.</p><p class="t" lang="ko">큰 창이 바다 쪽으로 열려 있었고, 창가에 수채화 두 점이 벽에 기대어 서 있었다.</p>
+      <p class="t" lang="ko">붉게 물든 단풍나무 길을 그린 그림과, 물가에 선 노란 나무를 그린 그림이었다.</p><p class="t" lang="ko">그 앞 낮은 자리에 얇은 시집 두 권이 놓여 있었다.</p><p class="t" lang="ko">《약속》, 그리고 그 아래로 노란 표지를 살짝 드러낸 《나를 눈뜨게 한 순간》.</p><p class="t" lang="ko">아들이 쓴 동시집이다.</p>
+      <p class="t" lang="ko">거창한 진열도, 설명도 없었다.</p><p class="t" lang="ko">서점의 매대가 아니라, 수채화 그림 옆 작은 자리에 시집 두 권이 그냥 놓여 있을 뿐이었다.</p><p class="t" lang="ko">벽에는 ‘제주섬을 삼킨 고래’라고 적힌 건축 도판이 걸려 있었고, 그 옆 스탠드 불빛이 책 위로 조용히 내려앉아 있었다.</p><p class="t" lang="ko">카페 주인인지, 어느 손님인지 모를 누군가가 여기에 두고 간 책이었다.</p>
+      <div class="r-gallery t" lang="ko"><figure class="wide"><img src="/assets/journal-p12-1.jpg" width="1600" height="739" alt="구름 낀 하늘 아래, 하귀포구 바닷가에 선 카페 에이바우트뷰(A'BOUT VIEW) 건물." loading="lazy"><figcaption><span class="t" lang="ko">제주시 애월읍 하귀포구, 카페 에이바우트뷰(A'BOUT VIEW).</span><span class="t" lang="en">Café A’BOUT VIEW at Hagwi Port, Aewol-eup, Jeju.</span></figcaption></figure><figure class="wide"><img src="/assets/journal-p12-2.jpg" width="1600" height="739" alt="붉게 물든 단풍나무 길과 물가의 노란 나무를 그린 수채화 두 점 앞에 놓인 시집 《약속》." loading="lazy"><figcaption><span class="t" lang="ko">수채화 두 점 앞에 놓인 《약속》과 《나를 눈뜨게 한 순간》.</span><span class="t" lang="en">Promise and The Moment That Opened My Eyes, set before two watercolours.</span></figcaption></figure><figure class="tall"><img src="/assets/journal-p12-3.jpg" width="1080" height="2338" alt="‘제주섬을 삼킨 고래’라는 건축 도판 아래, 수채화 두 점과 《약속》이 놓인 자리." loading="lazy"><figcaption><span class="t" lang="ko">벽에 걸린 건축 도판 ‘제주섬을 삼킨 고래’와 수채화, 그리고 《약속》.</span><span class="t" lang="en">The architecture board “The Whale That Swallowed Jeju Island,” the watercolours, and Promise.</span></figcaption></figure></div>
+      <p class="t" lang="ko">정오 무렵, 집에서 가까운 동네 카페에 잠깐 들른 것이었다.</p><p class="t" lang="ko">그런데 아들이 쓴 시가 이렇게 집 밖 어딘가에서, 누군가의 창가에 놓여 나를 기다리고 있었다.</p><p class="t" lang="ko">누군가 이 책을 펼쳐 보았을 자리이고, 오늘은 하귀포구 바닷바람이 부는 2층 창가의 작은 자리였다.</p>
+      <p class="t" lang="ko">《약속》 표지에는 ‘언젠가 만날 수 있어!’라는 문장이 적혀 있다.</p><p class="t" lang="ko">아들이 아홉 살이던 2022년 12월에 첫 동시집 《약속》을, 2026년 1월에 세 번째 동시집 《나를 눈뜨게 한 순간》을 냈다.</p><p class="t" lang="ko">이 자리에 놓인 것이 바로 그 두 권이다.</p><p class="t" lang="ko">먼 곳의 누군가가 아니라, 우리 동네 사람이 이 책을 곁에 두고 있었다는 것이 그냥 좋았다.</p>
       <p class="r-sign t" lang="ko">— 민병훈</p>
-      <p class="t" lang="en">Sunday, 20 December 2026. I went up to the second floor of A’BOUT VIEW, a café by the sea at Hagwi Port in Aewol-eup, Jeju. A large window was open toward the water, and two watercolours leaned against the wall beside it.</p>
-      <p class="t" lang="en">One painted a lane of maples turned red; the other, a yellow tree standing by the water. On a low ledge in front of them lay two slim books of poems: Promise, and, beneath it, The Moment That Opened My Eyes, its yellow cover just showing. They are my son’s collections of poetry.</p>
-      <p class="t" lang="en">No grand display, no label. This was not a bookshop table — just two books set down in a small place beside a painting. On the wall hung an architecture board titled “The Whale That Swallowed Jeju Island,” and the light of a lamp beside it fell quietly on the books. Someone — the owner of the café, perhaps, or a customer — had left them here.</p>
-      <div class="r-gallery t" lang="en"><figure class="wide"><img src="/assets/journal-p12-1.jpg" width="1600" height="739" alt="구름 낀 하늘 아래, 하귀포구 바닷가에 선 카페 에이바우트뷰(A'BOUT VIEW) 건물." loading="lazy"><figcaption><span class="t" lang="ko">제주시 애월읍 하귀포구, 카페 에이바우트뷰(A'BOUT VIEW).</span><span class="t" lang="en">Café A’BOUT VIEW at Hagwi Port, Aewol-eup, Jeju.</span></figcaption></figure><figure class="wide"><img src="/assets/journal-p12-2.jpg" width="1600" height="739" alt="붉게 물든 단풍나무 길과 물가의 노란 나무를 그린 수채화 두 점 앞에 놓인 시집 《약속》." loading="lazy"><figcaption><span class="t" lang="ko">수채화 두 점 앞에 놓인 《약속》과 《나를 눈뜨게 한 순간》.</span><span class="t" lang="en">Promise and The Moment That Opened My Eyes, set before two watercolours.</span></figcaption></figure><figure class="tall"><img src="/assets/journal-p12-3.jpg" width="1080" height="2338" alt="‘제주섬을 삼킨 고래’라는 건축 도판 아래, 수채화 두 점과 《약속》이 놓인 자리." loading="lazy"><figcaption><span class="t" lang="ko">벽에 걸린 건축 도판 ‘제주섬을 삼킨 고래’와 수채화, 그리고 《약속》.</span><span class="t" lang="en">The architecture board “The Whale That Swallowed Jeju Island,” the watercolours, and Promise.</span></figcaption></figure></div>
-      <p class="t" lang="en">It was around noon, and this was a neighbourhood café near home where I had stopped in for a moment. And there were my son’s poems, outside our house somewhere, set by someone’s window, waiting for me. A place where someone had opened these books; today, a small spot by a second-floor window where the sea air of Hagwi Port came in.</p>
-      <p class="t" lang="en">On the cover of Promise is written: “Someday we can meet!” In December 2022, when my son was nine, his first collection Promise came out; in January 2026, his third, The Moment That Opened My Eyes. These were the two books that sat there. It simply made me glad that it was not someone far away but someone from our own neighbourhood who had kept these books close by.</p>
+      <p class="t" lang="en">Sunday, 20 December 2026.</p><p class="t" lang="en">I went up to the second floor of A’BOUT VIEW, a café by the sea at Hagwi Port in Aewol-eup, Jeju.</p><p class="t" lang="en">A large window was open toward the water, and two watercolours leaned against the wall beside it.</p>
+      <p class="t" lang="en">One painted a lane of maples turned red; the other, a yellow tree standing by the water.</p><p class="t" lang="en">On a low ledge in front of them lay two slim books of poems: Promise, and, beneath it, The Moment That Opened My Eyes, its yellow cover just showing.</p><p class="t" lang="en">They are my son’s collections of poetry.</p>
+      <p class="t" lang="en">No grand display, no label.</p><p class="t" lang="en">This was not a bookshop table — just two books set down in a small place beside a painting.</p><p class="t" lang="en">On the wall hung an architecture board titled “The Whale That Swallowed Jeju Island,” and the light of a lamp beside it fell quietly on the books.</p><p class="t" lang="en">Someone — the owner of the café, perhaps, or a customer — had left them here.</p>
+      <div class="r-gallery t" lang="en"><figure class="wide"><img src="/assets/journal-p12-1.jpg" width="1600" height="739" alt="구름 낀 하늘 아래, 하귀포구 바닷가에 선 카페 에이바우트뷰(A'BOUT VIEW) 건물." loading="lazy"><figcaption><span class="t" lang="ko">제주시 애월읍 하귀포구, 카페 에이바우트뷰(A'BOUT VIEW).</span><span class="t" lang="en">Café A’BOUT VIEW at Hagwi Port, Aewol-eup, Jeju.</span></figcaption></figure><figure class="wide"><img src="/assets/journal-p12-2.jpg" width="1600" height="739" alt="붉게 물든 단풍나무 길과 물가의 노란 나무를 그린 수채화 두 점 앞에 놓인 시집 《약속》." loading="lazy"><figcaption><span class="t" lang="ko">수채화 두 점 앞에 놓인 《약속》과 《나를 눈뜨게 한 순간》.</span><span class="t" lang="en">Promise and The Moment That Opened My Eyes, set before two watercolours.</span></figcaption></figure><figure class="tall"><img src="/assets/journal-p12-3.jpg" width="1080" height="2338" alt="‘제주섬을 삼킨 고래’라는 건축 도판 아래, 수채화 두 점과 《약속》이 놓인 자리." loading="lazy"><figcaption><span class="t" lang="ko">벽에 걸린 건축 도판 ‘제주섬을 삼킨 고래’와 수채화, 그리고 《약속》.</span><span class="t" lang="en">The architecture board “The Whale That Swallowed Jeju Island,” the watercolours, and Promise.</span></figcaption></figure></div>
+      <p class="t" lang="en">It was around noon, and this was a neighbourhood café near home where I had stopped in for a moment.</p><p class="t" lang="en">And there were my son’s poems, outside our house somewhere, set by someone’s window, waiting for me.</p><p class="t" lang="en">A place where someone had opened these books; today, a small spot by a second-floor window where the sea air of Hagwi Port came in.</p>
+      <p class="t" lang="en">On the cover of Promise is written: “Someday we can meet!”</p><p class="t" lang="en">In December 2022, when my son was nine, his first collection Promise came out; in January 2026, his third, The Moment That Opened My Eyes.</p><p class="t" lang="en">These were the two books that sat there.</p><p class="t" lang="en">It simply made me glad that it was not someone far away but someone from our own neighbourhood who had kept these books close by.</p>
       <p class="r-sign t" lang="en">— Min Byung-hun</p>
       <figure class="r-video">
         <video controls playsinline muted loop preload="metadata" poster="/assets/journal-p12-hagwi.jpg" width="1280" height="592">
@@ -913,7 +926,7 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
     </div>
   </article>
 </div>
-<nav class="post-nav" aria-label="이전·다음 글"><span class="pn-empty">—</span><a href="/journal/p11/" rel="next">〈하귀포구 바닷가 카페 2층에서 우연히 만난 시우의 책〉 →</a></nav>
+<nav class="post-nav" aria-label="이전·다음 글"><span class="pn-empty">—</span><a href="/journal/p11/" rel="next">〈하귀포구 바닷가 카페 2층에서 우연히 만난 시우의 책〉 →</a></nav>
 </div>
 </main>
 <footer>
@@ -922,8 +935,8 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
       <span>© 2026 민병훈 · Min Byung-hun</span>
       <span><span class="t" lang="ko">제주, 대한민국</span><span class="t" lang="en">Jeju, Republic of Korea</span></span>
     </div>
-    <p class="t" lang="ko">영상과 사진 © 민병훈. 보도 사진은 각 캡션에 출처를 적었다. 이 페이지는 2026년 12월 기준으로 정리했다.</p>
-    <p class="t" lang="en">Films and photographs © Min Byung-hun. Press photographs are credited in each caption. This page was compiled in December 2026.</p>
+    <p class="t" lang="ko">영상과 사진 © 민병훈.</p><p class="t" lang="ko">보도 사진은 각 캡션에 출처를 적었다.</p><p class="t" lang="ko">이 페이지는 2026년 12월 기준으로 정리했다.</p>
+    <p class="t" lang="en">Films and photographs © Min Byung-hun.</p><p class="t" lang="en">Press photographs are credited in each caption.</p><p class="t" lang="en">This page was compiled in December 2026.</p>
   </div>
 </footer>
 </body>

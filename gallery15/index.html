@@ -283,6 +283,19 @@ p, blockquote, figcaption{text-wrap:pretty}
 @media (max-width:560px){
   .film-body{grid-template-columns:minmax(0,1fr); padding-right:.3rem}
 }
+
+/* ================================================================ 문단 나누기 (2026-12-20) */
+blockquote > p{margin:0}
+blockquote > p:not(.t) + p:not(.t){margin-top:.55em}
+blockquote > p.t[lang="ko"] + p.t[lang="ko"],
+blockquote > p.t[lang="en"] + p.t[lang="en"]{margin-top:.55em}
+p.t[lang="ko"] + p.t[lang="ko"],
+p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
+.chr-epi p.chr-cont::before{content:none}
+.chr-epi p:not(.chr-last)::after{content:none}
+.chr-epi p.t[lang="ko"] + p.t[lang="ko"],
+.chr-epi p.t[lang="en"] + p.t[lang="en"]{margin-top:.35em}
+.ruin blockquote p{margin:0; font-size:inherit; color:inherit}
 </style>
 </head>
 <body id="top">
@@ -305,15 +318,12 @@ p, blockquote, figcaption{text-wrap:pretty}
 
 <main id="main">
   <section class="head wrap">
-    <p class="kicker"><span class="t" lang="ko">작품 감상 · 15초 · 열 편</span><span class="t" lang="en">Works in fifteen seconds · ten films</span></p>
+    <p class="kicker"><span class="t" lang="ko">작품 감상 · 15초 · 열 편</span><span class="t" lang="en">Works in fifteen seconds · ten films</span></p>
     <h1>
       <span class="t" lang="ko">민병훈 — 제주에서 찍은 영상과 사진</span>
       <span class="t en" lang="en">Min Byunghun — films and photographs made in Jeju</span>
     </h1>
-    <p class="lead">
-      <span class="t" lang="ko">열 편의 작품을 15초씩, 번호 순서대로 이어서 보여 드립니다. 번호는 제안서의 작품 번호와 같습니다. 아래 번호를 누르면 그 작품부터 다시 이어서 재생됩니다.</span>
-      <span class="t" lang="en">Ten works, fifteen seconds each, played one after another in numbered order. The numbers match the works as numbered in the proposal. Tap a number below to start again from that work.</span>
-    </p>
+    <p class="lead t" lang="ko">열 편의 작품을 15초씩, 번호 순서대로 이어서 보여 드립니다.</p><p class="lead t" lang="ko">번호는 제안서의 작품 번호와 같습니다.</p><p class="lead t" lang="ko">아래 번호를 누르면 그 작품부터 다시 이어서 재생됩니다.</p><p class="lead t" lang="en">Ten works, fifteen seconds each, played one after another in numbered order.</p><p class="lead t" lang="en">The numbers match the works as numbered in the proposal.</p><p class="lead t" lang="en">Tap a number below to start again from that work.</p>
   </section>
 
   <section class="theater" aria-label="15초 감상 / Fifteen-second viewing">
@@ -354,23 +364,23 @@ p, blockquote, figcaption{text-wrap:pretty}
         <li><button type="button" class="thumb" data-i="5" aria-label="06번 · 〈IMPRESSIVE〉"><span class="tnum" aria-hidden="true">06</span><img src="posters/06.jpg" width="480" height="270" alt="06 · 〈IMPRESSIVE〉 (IMPRESSIVE) 포스터" loading="lazy"><span class="ttl"><span class="t" lang="ko">〈IMPRESSIVE〉</span><span class="t" lang="en">IMPRESSIVE</span></span></button></li>
         <li><button type="button" class="thumb" data-i="6" aria-label="07번 · 〈FOREVER〉"><span class="tnum" aria-hidden="true">07</span><img src="posters/07.jpg" width="480" height="270" alt="07 · 〈FOREVER〉 (FOREVER) 포스터" loading="lazy"><span class="ttl"><span class="t" lang="ko">〈FOREVER〉</span><span class="t" lang="en">FOREVER</span></span></button></li>
         <li><button type="button" class="thumb" data-i="7" aria-label="08번 · 《Kindness》"><span class="tnum" aria-hidden="true">08</span><img src="posters/08.jpg" width="480" height="270" alt="08 · 《Kindness》 (Kindness) 포스터" loading="lazy"><span class="ttl"><span class="t" lang="ko">《Kindness》</span><span class="t" lang="en">Kindness</span></span></button></li>
-        <li><button type="button" class="thumb" data-i="8" aria-label="09번 · 《내 안에 마르지 않고 흐르는 1》"><span class="tnum" aria-hidden="true">09</span><img src="posters/09.jpg" width="480" height="270" alt="09 · 《내 안에 마르지 않고 흐르는 1》 (That Which Flows Unceasingly Within Me 1) 포스터" loading="lazy"><span class="ttl"><span class="t" lang="ko">《내 안에 마르지 않고 흐르는 1》</span><span class="t" lang="en">That Which Flows Unceasingly Within Me 1</span></span></button></li>
-        <li><button type="button" class="thumb" data-i="9" aria-label="10번 · 《피 1》"><span class="tnum" aria-hidden="true">10</span><img src="posters/10.jpg" width="480" height="270" alt="10 · 《피 1》 (Blood 1) 포스터" loading="lazy"><span class="ttl"><span class="t" lang="ko">《피 1》</span><span class="t" lang="en">Blood 1</span></span></button></li>
+        <li><button type="button" class="thumb" data-i="8" aria-label="09번 · 《내 안에 마르지 않고 흐르는 1》"><span class="tnum" aria-hidden="true">09</span><img src="posters/09.jpg" width="480" height="270" alt="09 · 《내 안에 마르지 않고 흐르는 1》 (That Which Flows Unceasingly Within Me 1) 포스터" loading="lazy"><span class="ttl"><span class="t" lang="ko">《내 안에 마르지 않고 흐르는 1》</span><span class="t" lang="en">That Which Flows Unceasingly Within Me 1</span></span></button></li>
+        <li><button type="button" class="thumb" data-i="9" aria-label="10번 · 《피 1》"><span class="tnum" aria-hidden="true">10</span><img src="posters/10.jpg" width="480" height="270" alt="10 · 《피 1》 (Blood 1) 포스터" loading="lazy"><span class="ttl"><span class="t" lang="ko">《피 1》</span><span class="t" lang="en">Blood 1</span></span></button></li>
       </ol>
 
       <noscript>
-        <p class="now">자바스크립트를 켜면 열 편이 차례로 이어서 재생됩니다. 영상 파일은 아래에 있습니다.</p>
+        <p class="now">자바스크립트를 켜면 열 편이 차례로 이어서 재생됩니다.</p><p class="now">영상 파일은 아래에 있습니다.</p>
         <ul>
       <li>01 · 〈소멸〉 (Dissolution) — <a href="clips/01.mp4">영상</a></li>
       <li>02 · 《재의 수요일》 (Ash Wednesday) — <a href="clips/02.mp4">영상</a></li>
-      <li>03 · 《파멸》 06 — 〈녹는 점〉 (Melting Point — Ruin cycle 06) — <a href="clips/03.mp4">영상</a></li>
+      <li>03 · 《파멸》 06 — 〈녹는 점〉 (Melting Point — Ruin cycle 06) — <a href="clips/03.mp4">영상</a></li>
       <li>04 · 〈잠들어라〉 (Jamdeureora (Sleep)) — <a href="clips/04.mp4">영상</a></li>
       <li>05 · 〈Aubade for No One〉 (Aubade for No One) — <a href="clips/05.mp4">영상</a></li>
       <li>06 · 〈IMPRESSIVE〉 (IMPRESSIVE) — <a href="clips/06.mp4">영상</a></li>
       <li>07 · 〈FOREVER〉 (FOREVER) — <a href="clips/07.mp4">영상</a></li>
       <li>08 · 《Kindness》 (Kindness) — <a href="clips/08.mp4">영상</a></li>
-      <li>09 · 《내 안에 마르지 않고 흐르는 1》 (That Which Flows Unceasingly Within Me 1) — <a href="clips/09.mp4">영상</a></li>
-      <li>10 · 《피 1》 (Blood 1) — <a href="clips/10.mp4">영상</a></li>
+      <li>09 · 《내 안에 마르지 않고 흐르는 1》 (That Which Flows Unceasingly Within Me 1) — <a href="clips/09.mp4">영상</a></li>
+      <li>10 · 《피 1》 (Blood 1) — <a href="clips/10.mp4">영상</a></li>
         </ul>
       </noscript>
     </div>
@@ -378,8 +388,8 @@ p, blockquote, figcaption{text-wrap:pretty}
 
   <section class="wrap info" aria-label="연락처 · 링크">
     <div>
-      <p class="t" lang="ko">작품 상영, 전시, 소장, 라이선스에 관한 문의는 아래 주소로 보내 주십시오. 제안서와 프로필, 자막 파일, 설치 사양을 요청하시면 보내 드립니다.</p>
-      <p class="t" lang="en">For screenings, exhibitions, acquisitions and licensing, write to the address below. The proposal, profile, subtitle files and installation specifications are sent on request.</p>
+      <p class="t" lang="ko">작품 상영, 전시, 소장, 라이선스에 관한 문의는 아래 주소로 보내 주십시오.</p><p class="t" lang="ko">제안서와 프로필, 자막 파일, 설치 사양을 요청하시면 보내 드립니다.</p>
+      <p class="t" lang="en">For screenings, exhibitions, acquisitions and licensing, write to the address below.</p><p class="t" lang="en">The proposal, profile, subtitle files and installation specifications are sent on request.</p>
       <a class="mail" href="mailto:minbyunghun6912@gmail.com">minbyunghun6912@gmail.com</a>
     </div>
     <nav class="go" aria-label="링크 / Links">
@@ -395,8 +405,8 @@ p, blockquote, figcaption{text-wrap:pretty}
       <span>© 2026 민병훈 · Min Byung-hun</span>
       <span><span class="t" lang="ko">제주, 대한민국</span><span class="t" lang="en">Jeju, Republic of Korea</span></span>
     </div>
-    <p class="t" lang="ko">영상 © 민병훈. 이 페이지의 클립은 각 작품의 원본에서 15초 내외를 잘라 소리 없이 줄인 감상용입니다. 전체 상영은 문의로 요청하시면 안내합니다.</p>
-    <p class="t" lang="en">Films © Min Byung-hun. The clips here are fifteen-second excerpts from each work, reduced and shown without sound for viewing only. Full screenings are arranged on request.</p>
+    <p class="t" lang="ko">영상 © 민병훈.</p><p class="t" lang="ko">이 페이지의 클립은 각 작품의 원본에서 15초 내외를 잘라 소리 없이 줄인 감상용입니다.</p><p class="t" lang="ko">전체 상영은 문의로 요청하시면 안내합니다.</p>
+    <p class="t" lang="en">Films © Min Byung-hun.</p><p class="t" lang="en">The clips here are fifteen-second excerpts from each work, reduced and shown without sound for viewing only.</p><p class="t" lang="en">Full screenings are arranged on request.</p>
   </div>
 </footer>
 

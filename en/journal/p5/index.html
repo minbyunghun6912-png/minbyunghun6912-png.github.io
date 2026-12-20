@@ -822,6 +822,19 @@ p, blockquote, figcaption{text-wrap:pretty}
 @media (max-width:560px){
   .film-body{grid-template-columns:minmax(0,1fr); padding-right:.3rem}
 }
+
+/* ================================================================ 문단 나누기 (2026-12-20) */
+blockquote > p{margin:0}
+blockquote > p:not(.t) + p:not(.t){margin-top:.55em}
+blockquote > p.t[lang="ko"] + p.t[lang="ko"],
+blockquote > p.t[lang="en"] + p.t[lang="en"]{margin-top:.55em}
+p.t[lang="ko"] + p.t[lang="ko"],
+p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
+.chr-epi p.chr-cont::before{content:none}
+.chr-epi p:not(.chr-last)::after{content:none}
+.chr-epi p.t[lang="ko"] + p.t[lang="ko"],
+.chr-epi p.t[lang="en"] + p.t[lang="en"]{margin-top:.35em}
+.ruin blockquote p{margin:0; font-size:inherit; color:inherit}
 </style>
 <style>
 /* ---- 언어별 URL 링크 (2026-12-19) ---- */
@@ -882,23 +895,23 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
 <div id="reader-body">
 <article data-post="p5">
     <p class="r-meta">2026. 02. 01 · <span class="t" lang="ko">전시</span><span class="t" lang="en">Exhibition</span></p>
-    <h1><span class="t" lang="ko">《소멸》을 열며 — 아라리오뮤지엄 인 스페이스</span><span class="t en" lang="en">Opening Dissolution at Arario Museum in Space</span></h1>
-    <figure class="r-lead"><img src="/assets/exh-dissolution-arario.jpg" width="1200" height="800" alt="아라리오뮤지엄 인 스페이스 《소멸》 전시 전경. 어두운 방의 한 벽면을 채운 구름 영상과 그 앞의 긴 벤치." loading="lazy"><figcaption><span class="t" lang="ko">《소멸》, 아라리오뮤지엄 인 스페이스, 서울, 2026. K-ARTNOW 보도 사진.</span><span class="t" lang="en">Dissolution, Arario Museum in Space, Seoul, 2026. Press photograph, K-ARTNOW.</span></figcaption></figure>
+    <h1><span class="t" lang="ko">《소멸》을 열며 — 아라리오뮤지엄 인 스페이스</span><span class="t en" lang="en">Opening Dissolution at Arario Museum in Space</span></h1>
+    <figure class="r-lead"><img src="/assets/exh-dissolution-arario.jpg" width="1200" height="800" alt="아라리오뮤지엄 인 스페이스 《소멸》 전시 전경. 어두운 방의 한 벽면을 채운 구름 영상과 그 앞의 긴 벤치." loading="lazy"><figcaption><span class="t" lang="ko">《소멸》, 아라리오뮤지엄 인 스페이스, 서울, 2026. K-ARTNOW 보도 사진.</span><span class="t" lang="en">Dissolution, Arario Museum in Space, Seoul, 2026. Press photograph, K-ARTNOW.</span></figcaption></figure>
     <div class="r-body">
-      <p class="t" lang="ko">1월 29일, 아라리오뮤지엄 인 스페이스에서 《소멸》이 문을 열었다. 4월 19일까지. 영상 네 점과 사진 열여덟 점, 모두 스물두 점이다.</p>
-      <p class="t" lang="ko">중심에 놓인 신작 〈소멸〉은 6분 29초다. 제주 풍광을 느리게 역재생한다. 파도가 바다로 물러나고, 눈이 들판에서 하늘로 올라간다. 되돌려도 돌아오지 않는다. 사라졌다는 것만 보인다.</p>
-      <p class="t" lang="ko">둘레에는 이름 없는 묘들의 사진을 걸었다. 이름이 지워졌거나 애초에 새겨지지 않은 돌들. 무덤은 우리가 속한 현실의 공간을 넘어선 다른 시공간으로 들어갈 수 있는 여권이다.</p>
-      <div class="r-gallery t" lang="ko"><figure class="wide"><img src="/assets/exh-somyeol-02.jpg" width="1200" height="675" alt="전시장의 사진 연작 여덟 점." loading="lazy"><figcaption><span class="t" lang="ko">《소멸》 전시장의 사진 연작 여덟 점.</span><span class="t" lang="en">Eight photographs from the series in the Dissolution gallery.</span><span class="cr"><span class="t" lang="ko">감독 본인 소장 · 제공</span><span class="t" lang="en">Director’s own collection</span></span></figcaption></figure></div>
-      <p class="t" lang="ko">역재생은 《약속》에서 처음 시도했다. 아이에게 엄마와 함께했던 시간을 선물하고 싶었다. 시간을 되감으면 없는 시간이 생길 것 같았다. 그렇지 않다는 것을 알면서도 그 방법밖에 없었다.</p>
-      <p class="t" lang="ko">소멸은 끝이 아니라 다른 상태로 이어지는 과정이다. 방을 나설 때 그 문장을 하나씩 들고 나가 주셨으면 한다.</p>
+      <p class="t" lang="ko">1월 29일, 아라리오뮤지엄 인 스페이스에서 《소멸》이 문을 열었다.</p><p class="t" lang="ko">4월 19일까지.</p><p class="t" lang="ko">영상 네 점과 사진 열여덟 점, 모두 스물두 점이다.</p>
+      <p class="t" lang="ko">중심에 놓인 신작 〈소멸〉은 6분 29초다.</p><p class="t" lang="ko">제주 풍광을 느리게 역재생한다.</p><p class="t" lang="ko">파도가 바다로 물러나고, 눈이 들판에서 하늘로 올라간다.</p><p class="t" lang="ko">되돌려도 돌아오지 않는다.</p><p class="t" lang="ko">사라졌다는 것만 보인다.</p>
+      <p class="t" lang="ko">둘레에는 이름 없는 묘들의 사진을 걸었다.</p><p class="t" lang="ko">이름이 지워졌거나 애초에 새겨지지 않은 돌들.</p><p class="t" lang="ko">무덤은 우리가 속한 현실의 공간을 넘어선 다른 시공간으로 들어갈 수 있는 여권이다.</p>
+      <div class="r-gallery t" lang="ko"><figure class="wide"><img src="/assets/exh-somyeol-02.jpg" width="1200" height="675" alt="전시장의 사진 연작 여덟 점." loading="lazy"><figcaption><span class="t" lang="ko">《소멸》 전시장의 사진 연작 여덟 점.</span><span class="t" lang="en">Eight photographs from the series in the Dissolution gallery.</span><span class="cr"><span class="t" lang="ko">감독 본인 소장 · 제공</span><span class="t" lang="en">Director’s own collection</span></span></figcaption></figure></div>
+      <p class="t" lang="ko">역재생은 《약속》에서 처음 시도했다.</p><p class="t" lang="ko">아이에게 엄마와 함께했던 시간을 선물하고 싶었다.</p><p class="t" lang="ko">시간을 되감으면 없는 시간이 생길 것 같았다.</p><p class="t" lang="ko">그렇지 않다는 것을 알면서도 그 방법밖에 없었다.</p>
+      <p class="t" lang="ko">소멸은 끝이 아니라 다른 상태로 이어지는 과정이다.</p><p class="t" lang="ko">방을 나설 때 그 문장을 하나씩 들고 나가 주셨으면 한다.</p>
       <figure class="r-lead t" lang="ko"><img src="/assets/exh-somyeol-09.jpg" width="1200" height="900" alt="전시장에서 아들 시우와. 사진 박의래." loading="lazy"><figcaption><span class="t" lang="ko">《소멸》 전시장에서 아들 시우와. 사진 박의래.</span><span class="t" lang="en">In the Dissolution gallery with his son Si-woo. Photo Park Ui-rae.</span><span class="cr"><span class="t" lang="ko">연합뉴스 · 보도 사진</span><span class="t" lang="en">Press photograph, Yonhap</span></span></figcaption></figure>
 
       <p class="t" lang="en">On 29 January Dissolution opened at Arario Museum in Space, and runs until 19 April: four videos and eighteen photographs, twenty-two works in all.</p>
-      <p class="t" lang="en">At the centre is the new work, Dissolution, 6 min 29 sec. The landscape of Jeju played slowly backwards: the wave withdraws into the sea, the snow lifts off the field into the sky. Reversed, nothing returns. All that shows is that it is gone.</p>
-      <p class="t" lang="en">Around it hang photographs of graves without names — stones whose names have been erased, or were never carved. A grave is a passport to a time and a space other than the one we live in.</p>
-      <div class="r-gallery t" lang="en"><figure class="wide"><img src="/assets/exh-somyeol-02.jpg" width="1200" height="675" alt="전시장의 사진 연작 여덟 점." loading="lazy"><figcaption><span class="t" lang="ko">《소멸》 전시장의 사진 연작 여덟 점.</span><span class="t" lang="en">Eight photographs from the series in the Dissolution gallery.</span><span class="cr"><span class="t" lang="ko">감독 본인 소장 · 제공</span><span class="t" lang="en">Director’s own collection</span></span></figcaption></figure></div>
-      <p class="t" lang="en">I first tried the reversal in Promise. I wanted to give my son the time he had with his mother. I thought that winding time back might make a time that did not exist. I knew it would not, and still there was no other way.</p>
-      <p class="t" lang="en">Dissolution is not an ending but a passage into another state. I hope visitors take that sentence out of the room with them.</p>
+      <p class="t" lang="en">At the centre is the new work, Dissolution, 6 min 29 sec.</p><p class="t" lang="en">The landscape of Jeju played slowly backwards: the wave withdraws into the sea, the snow lifts off the field into the sky.</p><p class="t" lang="en">Reversed, nothing returns.</p><p class="t" lang="en">All that shows is that it is gone.</p>
+      <p class="t" lang="en">Around it hang photographs of graves without names — stones whose names have been erased, or were never carved.</p><p class="t" lang="en">A grave is a passport to a time and a space other than the one we live in.</p>
+      <div class="r-gallery t" lang="en"><figure class="wide"><img src="/assets/exh-somyeol-02.jpg" width="1200" height="675" alt="전시장의 사진 연작 여덟 점." loading="lazy"><figcaption><span class="t" lang="ko">《소멸》 전시장의 사진 연작 여덟 점.</span><span class="t" lang="en">Eight photographs from the series in the Dissolution gallery.</span><span class="cr"><span class="t" lang="ko">감독 본인 소장 · 제공</span><span class="t" lang="en">Director’s own collection</span></span></figcaption></figure></div>
+      <p class="t" lang="en">I first tried the reversal in Promise.</p><p class="t" lang="en">I wanted to give my son the time he had with his mother.</p><p class="t" lang="en">I thought that winding time back might make a time that did not exist.</p><p class="t" lang="en">I knew it would not, and still there was no other way.</p>
+      <p class="t" lang="en">Dissolution is not an ending but a passage into another state.</p><p class="t" lang="en">I hope visitors take that sentence out of the room with them.</p>
       <figure class="r-lead t" lang="en"><img src="/assets/exh-somyeol-09.jpg" width="1200" height="900" alt="전시장에서 아들 시우와. 사진 박의래." loading="lazy"><figcaption><span class="t" lang="ko">《소멸》 전시장에서 아들 시우와. 사진 박의래.</span><span class="t" lang="en">In the Dissolution gallery with his son Si-woo. Photo Park Ui-rae.</span><span class="cr"><span class="t" lang="ko">연합뉴스 · 보도 사진</span><span class="t" lang="en">Press photograph, Yonhap</span></span></figcaption></figure>
       <p class="r-sign t" lang="ko">— 민병훈</p>
       <p class="r-sign t" lang="en">— Min Byung-hun</p>
@@ -914,8 +927,8 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
       <span>© 2026 민병훈 · Min Byung-hun</span>
       <span><span class="t" lang="ko">제주, 대한민국</span><span class="t" lang="en">Jeju, Republic of Korea</span></span>
     </div>
-    <p class="t" lang="ko">영상과 사진 © 민병훈. 보도 사진은 각 캡션에 출처를 적었다. 이 페이지는 2026년 12월 기준으로 정리했다.</p>
-    <p class="t" lang="en">Films and photographs © Min Byung-hun. Press photographs are credited in each caption. This page was compiled in December 2026.</p>
+    <p class="t" lang="ko">영상과 사진 © 민병훈.</p><p class="t" lang="ko">보도 사진은 각 캡션에 출처를 적었다.</p><p class="t" lang="ko">이 페이지는 2026년 12월 기준으로 정리했다.</p>
+    <p class="t" lang="en">Films and photographs © Min Byung-hun.</p><p class="t" lang="en">Press photographs are credited in each caption.</p><p class="t" lang="en">This page was compiled in December 2026.</p>
   </div>
 </footer>
 </body>

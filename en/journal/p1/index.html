@@ -822,6 +822,19 @@ p, blockquote, figcaption{text-wrap:pretty}
 @media (max-width:560px){
   .film-body{grid-template-columns:minmax(0,1fr); padding-right:.3rem}
 }
+
+/* ================================================================ 문단 나누기 (2026-12-20) */
+blockquote > p{margin:0}
+blockquote > p:not(.t) + p:not(.t){margin-top:.55em}
+blockquote > p.t[lang="ko"] + p.t[lang="ko"],
+blockquote > p.t[lang="en"] + p.t[lang="en"]{margin-top:.55em}
+p.t[lang="ko"] + p.t[lang="ko"],
+p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
+.chr-epi p.chr-cont::before{content:none}
+.chr-epi p:not(.chr-last)::after{content:none}
+.chr-epi p.t[lang="ko"] + p.t[lang="ko"],
+.chr-epi p.t[lang="en"] + p.t[lang="en"]{margin-top:.35em}
+.ruin blockquote p{margin:0; font-size:inherit; color:inherit}
 </style>
 <style>
 /* ---- 언어별 URL 링크 (2026-12-19) ---- */
@@ -883,23 +896,23 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
 <article data-post="p1">
     <p class="r-meta">2026. 12. 18 · <span class="t" lang="ko">작업 노트</span><span class="t" lang="en">Work notes</span></p>
     <h1><span class="t" lang="ko">《파멸(破滅)》 작업 노트 — 제주에서 사라져 가는 것들을 바라보며</span><span class="t en" lang="en">Ruin: notes on what is disappearing from Jeju</span></h1>
-    <figure class="r-lead"><img src="/assets/still-ruin.jpg" width="1200" height="675" alt="〈파멸〉 — 어둠 속, 입을 벌린 채 마른 사체." loading="lazy"><figcaption><span class="t" lang="ko">〈파멸〉 — 어둠 속, 입을 벌린 채 마른 사체.</span><span class="t" lang="en">Ruin — in the dark, a dried body with its mouth open.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure>
+    <figure class="r-lead"><img src="/assets/still-ruin.jpg" width="1200" height="675" alt="〈파멸〉 — 어둠 속, 입을 벌린 채 마른 사체." loading="lazy"><figcaption><span class="t" lang="ko">〈파멸〉 — 어둠 속, 입을 벌린 채 마른 사체.</span><span class="t" lang="en">Ruin — in the dark, a dried body with its mouth open.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure>
     <div class="r-body">
-      <p class="t" lang="ko">《파멸(破滅)》은 끝을 찍는 영상이 아니다. 형체를 찍는 영상이다.</p>
-      <p class="t" lang="ko">영상은 죽은 생명체의 형상에서 시작한다. 어둠 속에서 입을 벌린 채 마른 몸. 카메라는 거기 오래 머물지 않고 곧 인간이 떠난 낡은 집의 내부로 들어간다. 문은 잠기지 않았고, 방에는 아직 누군가 살았던 순서가 남아 있다.</p>
-      <p class="t" lang="ko">그 집에서 고양이 한 마리가 살아 움직인다. 고양이는 구원자도, 파멸을 극복하는 영웅도 아니다. 그저 살아 있는 존재다. 나는 그 존재가 화면을 지나가는 것만으로 충분하다고 생각했다.</p>
-      <div class="r-gallery t" lang="ko"><figure><img src="/assets/ruin-02.jpg" width="1200" height="675" alt="시간의 구멍이 뚫린 가죽과 대나무 발 위의 형상." loading="lazy"><figcaption><span class="t" lang="ko">〈파멸〉 — 시간의 구멍이 뚫린 가죽과 대나무 발 위의 형상.</span><span class="t" lang="en">Ruin — a hide pierced by holes of time, a form on bamboo slats.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure><figure><img src="/assets/ruin-03.jpg" width="1200" height="675" alt="양철 지붕 위에 놓인 마른 형상." loading="lazy"><figcaption><span class="t" lang="ko">〈파멸〉 — 양철 지붕 위에 놓인 마른 형상.</span><span class="t" lang="en">Ruin — a dried form lying on a tin roof.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure></div>
-      <p class="t" lang="ko">인간의 파멸이 곧 세계의 파멸은 아니다. 모든 것이 무너져도 세계는 끝나지 않는다.</p>
-      <p class="t" lang="ko">파멸은 존재의 끝이 아니라, 존재가 자신을 지탱해 온 형체와 질서를 잃어버리고 전혀 다른 모습으로 변해 가는 과정이다. 가장 처절하고도 근원적인 그 순간을 통과해야만 비로소 불멸이라는 질문에 도달할 수 있다.</p>
-      <p class="t" lang="ko">제주에서 사라져 가는 것들, 우리 곁에서 사라져 가는 풍광을 담아 열 점 남짓의 영상을 만들고 있다. 한 편이 평균 3분. 2027년에서 2029년 사이에 개인전으로 처음 보이고 싶다. 방을 내어 주실 자리가 있다면 연락을 주셨으면 한다.</p>
+      <p class="t" lang="ko">《파멸(破滅)》은 끝을 찍는 영상이 아니다.</p><p class="t" lang="ko">형체를 찍는 영상이다.</p>
+      <p class="t" lang="ko">영상은 죽은 생명체의 형상에서 시작한다.</p><p class="t" lang="ko">어둠 속에서 입을 벌린 채 마른 몸.</p><p class="t" lang="ko">카메라는 거기 오래 머물지 않고 곧 인간이 떠난 낡은 집의 내부로 들어간다.</p><p class="t" lang="ko">문은 잠기지 않았고, 방에는 아직 누군가 살았던 순서가 남아 있다.</p>
+      <p class="t" lang="ko">그 집에서 고양이 한 마리가 살아 움직인다.</p><p class="t" lang="ko">고양이는 구원자도, 파멸을 극복하는 영웅도 아니다.</p><p class="t" lang="ko">그저 살아 있는 존재다.</p><p class="t" lang="ko">나는 그 존재가 화면을 지나가는 것만으로 충분하다고 생각했다.</p>
+      <div class="r-gallery t" lang="ko"><figure><img src="/assets/ruin-02.jpg" width="1200" height="675" alt="시간의 구멍이 뚫린 가죽과 대나무 발 위의 형상." loading="lazy"><figcaption><span class="t" lang="ko">〈파멸〉 — 시간의 구멍이 뚫린 가죽과 대나무 발 위의 형상.</span><span class="t" lang="en">Ruin — a hide pierced by holes of time, a form on bamboo slats.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure><figure><img src="/assets/ruin-03.jpg" width="1200" height="675" alt="양철 지붕 위에 놓인 마른 형상." loading="lazy"><figcaption><span class="t" lang="ko">〈파멸〉 — 양철 지붕 위에 놓인 마른 형상.</span><span class="t" lang="en">Ruin — a dried form lying on a tin roof.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure></div>
+      <p class="t" lang="ko">인간의 파멸이 곧 세계의 파멸은 아니다.</p><p class="t" lang="ko">모든 것이 무너져도 세계는 끝나지 않는다.</p>
+      <p class="t" lang="ko">파멸은 존재의 끝이 아니라, 존재가 자신을 지탱해 온 형체와 질서를 잃어버리고 전혀 다른 모습으로 변해 가는 과정이다.</p><p class="t" lang="ko">가장 처절하고도 근원적인 그 순간을 통과해야만 비로소 불멸이라는 질문에 도달할 수 있다.</p>
+      <p class="t" lang="ko">제주에서 사라져 가는 것들, 우리 곁에서 사라져 가는 풍광을 담아 열 점 남짓의 영상을 만들고 있다.</p><p class="t" lang="ko">한 편이 평균 3분.</p><p class="t" lang="ko">2027년에서 2029년 사이에 개인전으로 처음 보이고 싶다.</p><p class="t" lang="ko">방을 내어 주실 자리가 있다면 연락을 주셨으면 한다.</p>
 
-      <p class="t" lang="en">Ruin is not a film about endings. It is a film about form.</p>
-      <p class="t" lang="en">It begins with the form of a dead body: dry, mouth open, in the dark. The camera does not stay there long. It moves into the interior of an old house whose people have gone. The door is not locked, and the order of someone&rsquo;s living is still in the rooms.</p>
-      <p class="t" lang="en">In that house a cat is alive and moving. The cat is neither a saviour nor a hero who overcomes ruin. It is simply a living thing, and I thought it was enough for that thing to cross the frame.</p>
-      <div class="r-gallery t" lang="en"><figure><img src="/assets/ruin-02.jpg" width="1200" height="675" alt="시간의 구멍이 뚫린 가죽과 대나무 발 위의 형상." loading="lazy"><figcaption><span class="t" lang="ko">〈파멸〉 — 시간의 구멍이 뚫린 가죽과 대나무 발 위의 형상.</span><span class="t" lang="en">Ruin — a hide pierced by holes of time, a form on bamboo slats.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure><figure><img src="/assets/ruin-03.jpg" width="1200" height="675" alt="양철 지붕 위에 놓인 마른 형상." loading="lazy"><figcaption><span class="t" lang="ko">〈파멸〉 — 양철 지붕 위에 놓인 마른 형상.</span><span class="t" lang="en">Ruin — a dried form lying on a tin roof.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure></div>
-      <p class="t" lang="en">The ruin of man is not the ruin of the world. Even when everything collapses, the world does not end.</p>
-      <p class="t" lang="en">Ruin is not the end of a being. It is the process by which a being loses the form and order that held it and turns into something else — the most desperate and most fundamental moment, and the only passage through which one arrives at the question of immortality.</p>
-      <p class="t" lang="en">With some ten videos — three minutes each on average — I am gathering what is disappearing from Jeju and from the landscapes around us. I would like to show them together between 2027 and 2029. If you have a room for them, please write.</p>
+      <p class="t" lang="en">Ruin is not a film about endings.</p><p class="t" lang="en">It is a film about form.</p>
+      <p class="t" lang="en">It begins with the form of a dead body: dry, mouth open, in the dark.</p><p class="t" lang="en">The camera does not stay there long.</p><p class="t" lang="en">It moves into the interior of an old house whose people have gone.</p><p class="t" lang="en">The door is not locked, and the order of someone&rsquo;s living is still in the rooms.</p>
+      <p class="t" lang="en">In that house a cat is alive and moving.</p><p class="t" lang="en">The cat is neither a saviour nor a hero who overcomes ruin.</p><p class="t" lang="en">It is simply a living thing, and I thought it was enough for that thing to cross the frame.</p>
+      <div class="r-gallery t" lang="en"><figure><img src="/assets/ruin-02.jpg" width="1200" height="675" alt="시간의 구멍이 뚫린 가죽과 대나무 발 위의 형상." loading="lazy"><figcaption><span class="t" lang="ko">〈파멸〉 — 시간의 구멍이 뚫린 가죽과 대나무 발 위의 형상.</span><span class="t" lang="en">Ruin — a hide pierced by holes of time, a form on bamboo slats.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure><figure><img src="/assets/ruin-03.jpg" width="1200" height="675" alt="양철 지붕 위에 놓인 마른 형상." loading="lazy"><figcaption><span class="t" lang="ko">〈파멸〉 — 양철 지붕 위에 놓인 마른 형상.</span><span class="t" lang="en">Ruin — a dried form lying on a tin roof.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure></div>
+      <p class="t" lang="en">The ruin of man is not the ruin of the world.</p><p class="t" lang="en">Even when everything collapses, the world does not end.</p>
+      <p class="t" lang="en">Ruin is not the end of a being.</p><p class="t" lang="en">It is the process by which a being loses the form and order that held it and turns into something else — the most desperate and most fundamental moment, and the only passage through which one arrives at the question of immortality.</p>
+      <p class="t" lang="en">With some ten videos — three minutes each on average — I am gathering what is disappearing from Jeju and from the landscapes around us.</p><p class="t" lang="en">I would like to show them together between 2027 and 2029.</p><p class="t" lang="en">If you have a room for them, please write.</p>
       <p class="r-sign t" lang="ko">— 민병훈</p>
       <p class="r-sign t" lang="en">— Min Byung-hun</p>
     </div>
@@ -914,8 +927,8 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
       <span>© 2026 민병훈 · Min Byung-hun</span>
       <span><span class="t" lang="ko">제주, 대한민국</span><span class="t" lang="en">Jeju, Republic of Korea</span></span>
     </div>
-    <p class="t" lang="ko">영상과 사진 © 민병훈. 보도 사진은 각 캡션에 출처를 적었다. 이 페이지는 2026년 12월 기준으로 정리했다.</p>
-    <p class="t" lang="en">Films and photographs © Min Byung-hun. Press photographs are credited in each caption. This page was compiled in December 2026.</p>
+    <p class="t" lang="ko">영상과 사진 © 민병훈.</p><p class="t" lang="ko">보도 사진은 각 캡션에 출처를 적었다.</p><p class="t" lang="ko">이 페이지는 2026년 12월 기준으로 정리했다.</p>
+    <p class="t" lang="en">Films and photographs © Min Byung-hun.</p><p class="t" lang="en">Press photographs are credited in each caption.</p><p class="t" lang="en">This page was compiled in December 2026.</p>
   </div>
 </footer>
 </body>

@@ -822,6 +822,19 @@ p, blockquote, figcaption{text-wrap:pretty}
 @media (max-width:560px){
   .film-body{grid-template-columns:minmax(0,1fr); padding-right:.3rem}
 }
+
+/* ================================================================ 문단 나누기 (2026-12-20) */
+blockquote > p{margin:0}
+blockquote > p:not(.t) + p:not(.t){margin-top:.55em}
+blockquote > p.t[lang="ko"] + p.t[lang="ko"],
+blockquote > p.t[lang="en"] + p.t[lang="en"]{margin-top:.55em}
+p.t[lang="ko"] + p.t[lang="ko"],
+p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
+.chr-epi p.chr-cont::before{content:none}
+.chr-epi p:not(.chr-last)::after{content:none}
+.chr-epi p.t[lang="ko"] + p.t[lang="ko"],
+.chr-epi p.t[lang="en"] + p.t[lang="en"]{margin-top:.35em}
+.ruin blockquote p{margin:0; font-size:inherit; color:inherit}
 </style>
 <style>
 /* ---- 언어별 URL 링크 (2026-12-19) ---- */
@@ -876,36 +889,36 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
   </div>
 </header>
 <main id="main">
-<nav class="crumbs" aria-label="위치"><ol><li><a href="/"><span class="t" lang="ko">홈</span><span class="t" lang="en">Home</span></a></li><li><a href="/#journal"><span class="t" lang="ko">블로그</span><span class="t" lang="en">Blog</span></a></li><li aria-current="page">한라산 안개 숲 — 「안개 숲」과 〈Aubade for No One〉</li></ol></nav>
+<nav class="crumbs" aria-label="위치"><ol><li><a href="/"><span class="t" lang="ko">홈</span><span class="t" lang="en">Home</span></a></li><li><a href="/#journal"><span class="t" lang="ko">블로그</span><span class="t" lang="en">Blog</span></a></li><li aria-current="page">한라산 안개 숲 — 「안개 숲」과 〈Aubade for No One〉</li></ol></nav>
 <div class="reader">
 <div class="reader-bar"><span class="rb-meta">2026. 12. 16</span><span class="rb-links"><a class="reader-close" href="/en/journal/p4/" hreflang="en" lang="en">EN</a><a class="reader-close" href="/#journal"><span class="t" lang="ko">← 블로그</span><span class="t" lang="en">← Blog</span></a></span></div>
 <div id="reader-body">
 <article data-post="p4">
     <p class="r-meta">2026. 12. 16 · <span class="t" lang="ko">작업 노트</span><span class="t" lang="en">Work notes</span></p>
-    <h1><span class="t" lang="ko">한라산 안개 숲 — 「안개 숲」과 〈Aubade for No One〉</span><span class="t en" lang="en">Fog on Hallasan: Aubade for No One</span></h1>
+    <h1><span class="t" lang="ko">한라산 안개 숲 — 「안개 숲」과 〈Aubade for No One〉</span><span class="t en" lang="en">Fog on Hallasan: Aubade for No One</span></h1>
     <figure class="r-lead"><img src="/assets/aubade-01.jpg" width="1200" height="675" alt="숲의 바닥에서 올려다본 줄기들." loading="lazy"><figcaption><span class="t" lang="ko">〈Aubade for No One〉 — 숲의 바닥에서 올려다본 줄기들.</span><span class="t" lang="en">Aubade for No One — trunks seen from the forest floor looking up.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure>
     <div class="r-body">
-      <p class="t" lang="ko">아침에 한라산으로 갔다. 비가 내리고 있었고, 숲은 안개에 잠겨 있었다.</p>
-      <p class="t" lang="ko">삼나무 숲에 들어서면 소리가 달라진다. 빗방울이 잎에서 잎으로 떨어지는 동안 바깥의 소리는 다 사라진다. 카메라를 낮게 들고 위를 올려다보았다. 줄기, 안개, 오지 않는 빛.</p>
+      <p class="t" lang="ko">아침에 한라산으로 갔다.</p><p class="t" lang="ko">비가 내리고 있었고, 숲은 안개에 잠겨 있었다.</p>
+      <p class="t" lang="ko">삼나무 숲에 들어서면 소리가 달라진다.</p><p class="t" lang="ko">빗방울이 잎에서 잎으로 떨어지는 동안 바깥의 소리는 다 사라진다.</p><p class="t" lang="ko">카메라를 낮게 들고 위를 올려다보았다.</p><p class="t" lang="ko">줄기, 안개, 오지 않는 빛.</p>
       <div class="r-gallery t" lang="ko"><figure><img src="/assets/aubade-02.jpg" width="1200" height="675" alt="빛이 드는 틈." loading="lazy"><figcaption><span class="t" lang="ko">〈Aubade for No One〉 — 빛이 드는 틈.</span><span class="t" lang="en">Aubade for No One — a gap where light enters.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure><figure><img src="/assets/aubade-04.jpg" width="1200" height="675" alt="수직의 정적." loading="lazy"><figcaption><span class="t" lang="ko">〈Aubade for No One〉 — 수직의 정적.</span><span class="t" lang="en">Aubade for No One — vertical stillness.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure></div>
-      <p class="t" lang="ko">「안개 숲」이라는 글을 썼다. 안개는 사라지는 것이 아니라 잠시 형체를 감추는 것이라는 생각이 들었다. 사라진 것과 감춰진 것은 다르다. 감춰진 것은 아직 거기 있다.</p>
-      <p class="t" lang="ko">그날 찍은 영상이 〈Aubade for No One〉(2분 52초)이다. 오바드는 떠나는 사람을 위한 새벽의 노래다. 아무도 없는 이를 위한 이 노래는, 결국 방에 서 있는 사람을 위한 노래이기도 하다.</p>
-      <p class="t" lang="ko">영상에는 사람이 나오지 않는다. 비와 나무와 안개뿐이다. 무엇 하나 설명하지 않는다. 설명하지 않는 것이 이 작품에서 내가 할 수 있는 가장 정확한 일이었다.</p>
+      <p class="t" lang="ko">「안개 숲」이라는 글을 썼다.</p><p class="t" lang="ko">안개는 사라지는 것이 아니라 잠시 형체를 감추는 것이라는 생각이 들었다.</p><p class="t" lang="ko">사라진 것과 감춰진 것은 다르다.</p><p class="t" lang="ko">감춰진 것은 아직 거기 있다.</p>
+      <p class="t" lang="ko">그날 찍은 영상이 〈Aubade for No One〉(2분 52초)이다.</p><p class="t" lang="ko">오바드는 떠나는 사람을 위한 새벽의 노래다.</p><p class="t" lang="ko">아무도 없는 이를 위한 이 노래는, 결국 방에 서 있는 사람을 위한 노래이기도 하다.</p>
+      <p class="t" lang="ko">영상에는 사람이 나오지 않는다.</p><p class="t" lang="ko">비와 나무와 안개뿐이다.</p><p class="t" lang="ko">무엇 하나 설명하지 않는다.</p><p class="t" lang="ko">설명하지 않는 것이 이 작품에서 내가 할 수 있는 가장 정확한 일이었다.</p>
       <figure class="r-lead t" lang="ko"><img src="/assets/forest-shooting-2026.jpg" width="1200" height="900" alt="숲에서 짐벌 카메라를 들어 촬영 중인 민병훈 감독." loading="lazy"><figcaption><span class="t" lang="ko">숲에서 촬영 중인 민병훈 감독. 2026년 12월.</span><span class="t" lang="en">Min Byung-hun filming in the forest, December 2026.</span><span class="cr"><span class="t" lang="ko">감독 제공</span><span class="t" lang="en">Courtesy of the director</span></span></figcaption></figure>
 
-      <p class="t" lang="en">I went up Hallasan in the morning. It was raining, and the forest was under fog.</p>
-      <p class="t" lang="en">Inside a cedar forest the sound changes. While the rain falls from leaf to leaf, everything outside disappears. I held the camera low and looked up: trunks, fog, a light that does not arrive.</p>
+      <p class="t" lang="en">I went up Hallasan in the morning.</p><p class="t" lang="en">It was raining, and the forest was under fog.</p>
+      <p class="t" lang="en">Inside a cedar forest the sound changes.</p><p class="t" lang="en">While the rain falls from leaf to leaf, everything outside disappears.</p><p class="t" lang="en">I held the camera low and looked up: trunks, fog, a light that does not arrive.</p>
       <div class="r-gallery t" lang="en"><figure><img src="/assets/aubade-02.jpg" width="1200" height="675" alt="빛이 드는 틈." loading="lazy"><figcaption><span class="t" lang="ko">〈Aubade for No One〉 — 빛이 드는 틈.</span><span class="t" lang="en">Aubade for No One — a gap where light enters.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure><figure><img src="/assets/aubade-04.jpg" width="1200" height="675" alt="수직의 정적." loading="lazy"><figcaption><span class="t" lang="ko">〈Aubade for No One〉 — 수직의 정적.</span><span class="t" lang="en">Aubade for No One — vertical stillness.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure></div>
-      <p class="t" lang="en">I wrote a piece called Fog Forest. It occurred to me that fog does not disappear; it hides its shape for a while. What is gone and what is hidden are not the same thing. What is hidden is still there.</p>
-      <p class="t" lang="en">The video made that day is Aubade for No One, 2 min 52 sec. An aubade is a dawn song for someone who is leaving. A song for no one is also, in the end, a song for whoever is standing in the room.</p>
-      <p class="t" lang="en">No one appears in it. Only rain, trees and fog, and nothing is explained. Not explaining was the most exact thing I could do here.</p>
+      <p class="t" lang="en">I wrote a piece called Fog Forest.</p><p class="t" lang="en">It occurred to me that fog does not disappear; it hides its shape for a while.</p><p class="t" lang="en">What is gone and what is hidden are not the same thing.</p><p class="t" lang="en">What is hidden is still there.</p>
+      <p class="t" lang="en">The video made that day is Aubade for No One, 2 min 52 sec.</p><p class="t" lang="en">An aubade is a dawn song for someone who is leaving.</p><p class="t" lang="en">A song for no one is also, in the end, a song for whoever is standing in the room.</p>
+      <p class="t" lang="en">No one appears in it.</p><p class="t" lang="en">Only rain, trees and fog, and nothing is explained.</p><p class="t" lang="en">Not explaining was the most exact thing I could do here.</p>
       <figure class="r-lead t" lang="en"><img src="/assets/forest-shooting-2026.jpg" width="1200" height="900" alt="숲에서 짐벌 카메라를 들어 촬영 중인 민병훈 감독." loading="lazy"><figcaption><span class="t" lang="ko">숲에서 촬영 중인 민병훈 감독. 2026년 12월.</span><span class="t" lang="en">Min Byung-hun filming in the forest, December 2026.</span><span class="cr"><span class="t" lang="ko">감독 제공</span><span class="t" lang="en">Courtesy of the director</span></span></figcaption></figure>
       <p class="r-sign t" lang="ko">— 민병훈</p>
       <p class="r-sign t" lang="en">— Min Byung-hun</p>
     </div>
   </article>
 </div>
-<nav class="post-nav" aria-label="이전·다음 글"><a href="/journal/p3/" rel="prev">← 김창열미술관에서 — 이응노의 〈군상〉과 문자추상</a><a href="/journal/p5/" rel="next">《소멸》을 열며 — 아라리오뮤지엄 인 스페이스 →</a></nav>
+<nav class="post-nav" aria-label="이전·다음 글"><a href="/journal/p3/" rel="prev">← 김창열미술관에서 — 이응노의 〈군상〉과 문자추상</a><a href="/journal/p5/" rel="next">《소멸》을 열며 — 아라리오뮤지엄 인 스페이스 →</a></nav>
 </div>
 </main>
 <footer>
@@ -914,8 +927,8 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
       <span>© 2026 민병훈 · Min Byung-hun</span>
       <span><span class="t" lang="ko">제주, 대한민국</span><span class="t" lang="en">Jeju, Republic of Korea</span></span>
     </div>
-    <p class="t" lang="ko">영상과 사진 © 민병훈. 보도 사진은 각 캡션에 출처를 적었다. 이 페이지는 2026년 12월 기준으로 정리했다.</p>
-    <p class="t" lang="en">Films and photographs © Min Byung-hun. Press photographs are credited in each caption. This page was compiled in December 2026.</p>
+    <p class="t" lang="ko">영상과 사진 © 민병훈.</p><p class="t" lang="ko">보도 사진은 각 캡션에 출처를 적었다.</p><p class="t" lang="ko">이 페이지는 2026년 12월 기준으로 정리했다.</p>
+    <p class="t" lang="en">Films and photographs © Min Byung-hun.</p><p class="t" lang="en">Press photographs are credited in each caption.</p><p class="t" lang="en">This page was compiled in December 2026.</p>
   </div>
 </footer>
 </body>

@@ -822,6 +822,19 @@ p, blockquote, figcaption{text-wrap:pretty}
 @media (max-width:560px){
   .film-body{grid-template-columns:minmax(0,1fr); padding-right:.3rem}
 }
+
+/* ================================================================ 문단 나누기 (2026-12-20) */
+blockquote > p{margin:0}
+blockquote > p:not(.t) + p:not(.t){margin-top:.55em}
+blockquote > p.t[lang="ko"] + p.t[lang="ko"],
+blockquote > p.t[lang="en"] + p.t[lang="en"]{margin-top:.55em}
+p.t[lang="ko"] + p.t[lang="ko"],
+p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
+.chr-epi p.chr-cont::before{content:none}
+.chr-epi p:not(.chr-last)::after{content:none}
+.chr-epi p.t[lang="ko"] + p.t[lang="ko"],
+.chr-epi p.t[lang="en"] + p.t[lang="en"]{margin-top:.35em}
+.ruin blockquote p{margin:0; font-size:inherit; color:inherit}
 </style>
 <style>
 /* ---- 언어별 URL 링크 (2026-12-19) ---- */
@@ -876,34 +889,34 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
   </div>
 </header>
 <main id="main">
-<nav class="crumbs" aria-label="위치"><ol><li><a href="/"><span class="t" lang="ko">홈</span><span class="t" lang="en">Home</span></a></li><li><a href="/#journal"><span class="t" lang="ko">블로그</span><span class="t" lang="en">Blog</span></a></li><li aria-current="page">《하나뿐인 삶》과 《내 안의 빛》 — 사라지는 골목과 빈 건물에 드는 빛</li></ol></nav>
+<nav class="crumbs" aria-label="위치"><ol><li><a href="/"><span class="t" lang="ko">홈</span><span class="t" lang="en">Home</span></a></li><li><a href="/#journal"><span class="t" lang="ko">블로그</span><span class="t" lang="en">Blog</span></a></li><li aria-current="page">《하나뿐인 삶》과 《내 안의 빛》 — 사라지는 골목과 빈 건물에 드는 빛</li></ol></nav>
 <div class="reader">
 <div class="reader-bar"><span class="rb-meta">2026. 12. 18</span><span class="rb-links"><a class="reader-close" href="/en/journal/p8/" hreflang="en" lang="en">EN</a><a class="reader-close" href="/#journal"><span class="t" lang="ko">← 블로그</span><span class="t" lang="en">← Blog</span></a></span></div>
 <div id="reader-body">
 <article data-post="p8">
     <p class="r-meta">2026. 12. 18 · <span class="t" lang="ko">작업 노트</span><span class="t" lang="en">Work notes</span></p>
-    <h1><span class="t" lang="ko">《하나뿐인 삶》과 《내 안의 빛》 — 사라지는 골목과 빈 건물에 드는 빛</span><span class="t en" lang="en">A Life That Is Only One and The Light Within Me: an alley vanishing, a light entering</span></h1>
-    <figure class="r-lead"><img src="/assets/onlylife-01.jpg" width="1400" height="788" alt="문이 닫힌 가게들이 늘어선 골목, 파란 문패에 2975." loading="lazy"><figcaption><span class="t" lang="ko">《하나뿐인 삶》 — 문이 닫힌 가게들이 늘어선 골목, 파란 문패에 2975.</span><span class="t" lang="en">A Life That Is Only One — an alley of shuttered shops; 2975 on the blue address plate.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure>
+    <h1><span class="t" lang="ko">《하나뿐인 삶》과 《내 안의 빛》 — 사라지는 골목과 빈 건물에 드는 빛</span><span class="t en" lang="en">A Life That Is Only One and The Light Within Me: an alley vanishing, a light entering</span></h1>
+    <figure class="r-lead"><img src="/assets/onlylife-01.jpg" width="1400" height="788" alt="문이 닫힌 가게들이 늘어선 골목, 파란 문패에 2975." loading="lazy"><figcaption><span class="t" lang="ko">《하나뿐인 삶》 — 문이 닫힌 가게들이 늘어선 골목, 파란 문패에 2975.</span><span class="t" lang="en">A Life That Is Only One — an alley of shuttered shops; 2975 on the blue address plate.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure>
     <div class="r-body">
-      <p class="t" lang="ko">오늘 새 영상 두 편을 마쳤다. 《하나뿐인 삶》은 4분 2초, 《내 안의 빛》은 4분 35초. 둘 다 사라지는 자리에서 빛을 찍었다.</p>
-      <p class="t" lang="ko">《하나뿐인 삶》은 청주의 옛 골목에서 시작한다. 문이 닫힌 가게, 파란 문패 2975, 담쟁이와 잡초. 옛 시장 천막 너머로 새 아파트가 올라서고, 빈 집 안에는 벽지가 껍질처럼 말려 내려앉아 있다. 무너진 천장과 잔해 사이로 창 밖 초록이 밀려오고, 어두운 방에는 두 개의 창만이 남아 빛난다. 헐리고 비워지는 집 하나하나에도 단 한 번뿐인 삶이 있었을 것이다.</p>
-      <figure class="r-lead t" lang="ko"><img src="/assets/onlylife-03.jpg" width="1400" height="788" alt="무너진 천장 들보와 창으로 밀려드는 빛." loading="lazy"><figcaption><span class="t" lang="ko">《하나뿐인 삶》 — 무너진 천장 들보와 창으로 밀려드는 빛.</span><span class="t" lang="en">A Life That Is Only One — a fallen ceiling beam and light pressing in through the window.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure>
-      <p class="t" lang="ko">《내 안의 빛》은 버려진 콘크리트 건물 안에서 시작한다. 어둠 속에 쌓인 책상과 의자, 붉은 페인트로 쓴 ‘不’ 자, 동그란 창 너머의 회랑과 그 물 위에 비친 또 하나의 창. 그리고 붉은 철골 사이로 쏟아지는 빗줄기. 빛은 창 밖에만 있는 것이 아니라, 어둠을 뚫고 우리 안으로 들어온다는 생각이었다.</p>
-      <div class="r-gallery t" lang="ko"><figure><img src="/assets/naebit-02.jpg" width="1400" height="788" alt="동그란 창 너머의 회랑과, 물 위에 비친 또 하나의 창." loading="lazy"><figcaption><span class="t" lang="ko">《내 안의 빛》 — 동그란 창 너머의 회랑과, 물 위에 비친 또 하나의 창.</span><span class="t" lang="en">The Light Within Me — the arcade beyond the round window, and another window reflected on the water.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure><figure><img src="/assets/naebit-04.jpg" width="1400" height="788" alt="붉은 철골 사이로 쏟아지는 빗줄기." loading="lazy"><figcaption><span class="t" lang="ko">《내 안의 빛》 — 붉은 철골 사이로 쏟아지는 빗줄기.</span><span class="t" lang="en">The Light Within Me — rain pouring between the red steel trusses.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure></div>
-      <p class="t" lang="ko">사라지는 것을 오래 보면, 오히려 남아 있는 빛이 먼저 눈에 든다. 그래서 오늘도 카메라는 그 빈 자리에 서 있다.</p>
+      <p class="t" lang="ko">오늘 새 영상 두 편을 마쳤다.</p><p class="t" lang="ko">《하나뿐인 삶》은 4분 2초, 《내 안의 빛》은 4분 35초.</p><p class="t" lang="ko">둘 다 사라지는 자리에서 빛을 찍었다.</p>
+      <p class="t" lang="ko">《하나뿐인 삶》은 청주의 옛 골목에서 시작한다.</p><p class="t" lang="ko">문이 닫힌 가게, 파란 문패 2975, 담쟁이와 잡초.</p><p class="t" lang="ko">옛 시장 천막 너머로 새 아파트가 올라서고, 빈 집 안에는 벽지가 껍질처럼 말려 내려앉아 있다.</p><p class="t" lang="ko">무너진 천장과 잔해 사이로 창 밖 초록이 밀려오고, 어두운 방에는 두 개의 창만이 남아 빛난다.</p><p class="t" lang="ko">헐리고 비워지는 집 하나하나에도 단 한 번뿐인 삶이 있었을 것이다.</p>
+      <figure class="r-lead t" lang="ko"><img src="/assets/onlylife-03.jpg" width="1400" height="788" alt="무너진 천장 들보와 창으로 밀려드는 빛." loading="lazy"><figcaption><span class="t" lang="ko">《하나뿐인 삶》 — 무너진 천장 들보와 창으로 밀려드는 빛.</span><span class="t" lang="en">A Life That Is Only One — a fallen ceiling beam and light pressing in through the window.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure>
+      <p class="t" lang="ko">《내 안의 빛》은 버려진 콘크리트 건물 안에서 시작한다.</p><p class="t" lang="ko">어둠 속에 쌓인 책상과 의자, 붉은 페인트로 쓴 ‘不’ 자, 동그란 창 너머의 회랑과 그 물 위에 비친 또 하나의 창.</p><p class="t" lang="ko">그리고 붉은 철골 사이로 쏟아지는 빗줄기.</p><p class="t" lang="ko">빛은 창 밖에만 있는 것이 아니라, 어둠을 뚫고 우리 안으로 들어온다는 생각이었다.</p>
+      <div class="r-gallery t" lang="ko"><figure><img src="/assets/naebit-02.jpg" width="1400" height="788" alt="동그란 창 너머의 회랑과, 물 위에 비친 또 하나의 창." loading="lazy"><figcaption><span class="t" lang="ko">《내 안의 빛》 — 동그란 창 너머의 회랑과, 물 위에 비친 또 하나의 창.</span><span class="t" lang="en">The Light Within Me — the arcade beyond the round window, and another window reflected on the water.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure><figure><img src="/assets/naebit-04.jpg" width="1400" height="788" alt="붉은 철골 사이로 쏟아지는 빗줄기." loading="lazy"><figcaption><span class="t" lang="ko">《내 안의 빛》 — 붉은 철골 사이로 쏟아지는 빗줄기.</span><span class="t" lang="en">The Light Within Me — rain pouring between the red steel trusses.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure></div>
+      <p class="t" lang="ko">사라지는 것을 오래 보면, 오히려 남아 있는 빛이 먼저 눈에 든다.</p><p class="t" lang="ko">그래서 오늘도 카메라는 그 빈 자리에 서 있다.</p>
 
-      <p class="t" lang="en">Today I finished two new videos: A Life That Is Only One at four minutes two seconds and The Light Within Me at four minutes thirty-five seconds. Both were filmed where things are disappearing, and both look at the light that enters.</p>
-      <p class="t" lang="en">A Life That Is Only One begins in an old alley of Cheongju: shuttered shops, the blue address plate 2975, ivy and weeds. Beyond the tarps of the old market new apartment towers rise, and inside the empty houses wallpaper has curled down like bark. Green presses in through the windows between fallen ceilings and debris; in a dark room only two windows remain bright. In each house being torn down and emptied, there must have been one life that came only once.</p>
-      <figure class="r-lead t" lang="en"><img src="/assets/onlylife-03.jpg" width="1400" height="788" alt="무너진 천장 들보와 창으로 밀려드는 빛." loading="lazy"><figcaption><span class="t" lang="ko">《하나뿐인 삶》 — 무너진 천장 들보와 창으로 밀려드는 빛.</span><span class="t" lang="en">A Life That Is Only One — a fallen ceiling beam and light pressing in through the window.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure>
-      <p class="t" lang="en">The Light Within Me begins inside an abandoned concrete building: desks and chairs piled in the dark, a single character painted in red, the arcade beyond a round window and another window reflected on the water, and rain pouring between red steel trusses. The thought was that light is not only beyond the window but pierces the dark and enters us.</p>
-      <div class="r-gallery t" lang="en"><figure><img src="/assets/naebit-02.jpg" width="1400" height="788" alt="동그란 창 너머의 회랑과, 물 위에 비친 또 하나의 창." loading="lazy"><figcaption><span class="t" lang="ko">《내 안의 빛》 — 동그란 창 너머의 회랑과, 물 위에 비친 또 하나의 창.</span><span class="t" lang="en">The Light Within Me — the arcade beyond the round window, and another window reflected on the water.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure><figure><img src="/assets/naebit-04.jpg" width="1400" height="788" alt="붉은 철골 사이로 쏟아지는 빗줄기." loading="lazy"><figcaption><span class="t" lang="ko">《내 안의 빛》 — 붉은 철골 사이로 쏟아지는 빗줄기.</span><span class="t" lang="en">The Light Within Me — rain pouring between the red steel trusses.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure></div>
-      <p class="t" lang="en">When you look long at what is disappearing, the light that remains catches your eye first. So today, too, the camera stands in that empty place.</p>
+      <p class="t" lang="en">Today I finished two new videos: A Life That Is Only One at four minutes two seconds and The Light Within Me at four minutes thirty-five seconds.</p><p class="t" lang="en">Both were filmed where things are disappearing, and both look at the light that enters.</p>
+      <p class="t" lang="en">A Life That Is Only One begins in an old alley of Cheongju: shuttered shops, the blue address plate 2975, ivy and weeds.</p><p class="t" lang="en">Beyond the tarps of the old market new apartment towers rise, and inside the empty houses wallpaper has curled down like bark.</p><p class="t" lang="en">Green presses in through the windows between fallen ceilings and debris; in a dark room only two windows remain bright.</p><p class="t" lang="en">In each house being torn down and emptied, there must have been one life that came only once.</p>
+      <figure class="r-lead t" lang="en"><img src="/assets/onlylife-03.jpg" width="1400" height="788" alt="무너진 천장 들보와 창으로 밀려드는 빛." loading="lazy"><figcaption><span class="t" lang="ko">《하나뿐인 삶》 — 무너진 천장 들보와 창으로 밀려드는 빛.</span><span class="t" lang="en">A Life That Is Only One — a fallen ceiling beam and light pressing in through the window.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure>
+      <p class="t" lang="en">The Light Within Me begins inside an abandoned concrete building: desks and chairs piled in the dark, a single character painted in red, the arcade beyond a round window and another window reflected on the water, and rain pouring between red steel trusses.</p><p class="t" lang="en">The thought was that light is not only beyond the window but pierces the dark and enters us.</p>
+      <div class="r-gallery t" lang="en"><figure><img src="/assets/naebit-02.jpg" width="1400" height="788" alt="동그란 창 너머의 회랑과, 물 위에 비친 또 하나의 창." loading="lazy"><figcaption><span class="t" lang="ko">《내 안의 빛》 — 동그란 창 너머의 회랑과, 물 위에 비친 또 하나의 창.</span><span class="t" lang="en">The Light Within Me — the arcade beyond the round window, and another window reflected on the water.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure><figure><img src="/assets/naebit-04.jpg" width="1400" height="788" alt="붉은 철골 사이로 쏟아지는 빗줄기." loading="lazy"><figcaption><span class="t" lang="ko">《내 안의 빛》 — 붉은 철골 사이로 쏟아지는 빗줄기.</span><span class="t" lang="en">The Light Within Me — rain pouring between the red steel trusses.</span><span class="cr"><span class="t" lang="ko">감독 제공 · 영상 프레임</span><span class="t" lang="en">Courtesy of the director · video frame</span></span></figcaption></figure></div>
+      <p class="t" lang="en">When you look long at what is disappearing, the light that remains catches your eye first.</p><p class="t" lang="en">So today, too, the camera stands in that empty place.</p>
       <p class="r-sign t" lang="ko">— 민병훈</p>
       <p class="r-sign t" lang="en">— Min Byung-hun</p>
     </div>
   </article>
 </div>
-<nav class="post-nav" aria-label="이전·다음 글"><a href="/journal/p9/" rel="prev">← 《큰 잠》·《부활》·《타버린 시》·《혀》·《녹는 점》 — 다…</a><a href="/journal/p7/" rel="next">《IMPRESSIVE》와 《FOREVER》 — 바다가 부딪히… →</a></nav>
+<nav class="post-nav" aria-label="이전·다음 글"><a href="/journal/p9/" rel="prev">← 《큰 잠》·《부활》·《타버린 시》·《혀》·《녹는 점》 — 다…</a><a href="/journal/p7/" rel="next">《IMPRESSIVE》와 《FOREVER》 — 바다가 부딪히… →</a></nav>
 </div>
 </main>
 <footer>
@@ -912,8 +925,8 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
       <span>© 2026 민병훈 · Min Byung-hun</span>
       <span><span class="t" lang="ko">제주, 대한민국</span><span class="t" lang="en">Jeju, Republic of Korea</span></span>
     </div>
-    <p class="t" lang="ko">영상과 사진 © 민병훈. 보도 사진은 각 캡션에 출처를 적었다. 이 페이지는 2026년 12월 기준으로 정리했다.</p>
-    <p class="t" lang="en">Films and photographs © Min Byung-hun. Press photographs are credited in each caption. This page was compiled in December 2026.</p>
+    <p class="t" lang="ko">영상과 사진 © 민병훈.</p><p class="t" lang="ko">보도 사진은 각 캡션에 출처를 적었다.</p><p class="t" lang="ko">이 페이지는 2026년 12월 기준으로 정리했다.</p>
+    <p class="t" lang="en">Films and photographs © Min Byung-hun.</p><p class="t" lang="en">Press photographs are credited in each caption.</p><p class="t" lang="en">This page was compiled in December 2026.</p>
   </div>
 </footer>
 </body>

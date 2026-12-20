@@ -736,6 +736,19 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
 .duo figure.is-wide{grid-column:1/-1}
 .duo figure.is-wide img{aspect-ratio:2/1; object-position:50% 46%}
 
+
+/* ================================================================ 문단 나누기 (2026-12-20) */
+blockquote > p{margin:0}
+blockquote > p:not(.t) + p:not(.t){margin-top:.55em}
+blockquote > p.t[lang="ko"] + p.t[lang="ko"],
+blockquote > p.t[lang="en"] + p.t[lang="en"]{margin-top:.55em}
+p.t[lang="ko"] + p.t[lang="ko"],
+p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
+.chr-epi p.chr-cont::before{content:none}
+.chr-epi p:not(.chr-last)::after{content:none}
+.chr-epi p.t[lang="ko"] + p.t[lang="ko"],
+.chr-epi p.t[lang="en"] + p.t[lang="en"]{margin-top:.35em}
+.ruin blockquote p{margin:0; font-size:inherit; color:inherit}
 </style>
 </head>
 <body id="top">
@@ -774,7 +787,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       </div>
       <figure class="lec-hero-portrait">
         <img src="/assets/lecture-hero-portrait.jpg" width="842" height="1123" alt="서재 앞에서 카메라를 바라보며 미소 짓는 민병훈 감독의 클로즈업 초상. 검은 테 안경과 검은 터틀넥." decoding="async">
-        <figcaption>서재 앞, 2026.</figcaption>
+        <figcaption>서재 앞, 2026.</figcaption>
       </figure>
     </div>
   </div>
@@ -799,9 +812,9 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
     </div>
     <div class="intro-grid">
       <div class="prose">
-        <p>민병훈 감독은 영화감독이자 미디어아티스트다. 1998년 데뷔작 〈벌이 날다〉 이래 영화와 영상 설치 작업을 이어 왔고, 2002년부터 한서대학교 영화·영상학과 교수로 재직 중이다. 2026년에는 쿠알라룸푸르의 선웨이대학교, 인도의 AAFT 미디어·아츠 대학교, 말레이시아의 테일러스대학교·헬프대학교·모나쉬대학교 말레이시아에서 특강과 상영, 대화를 이어 왔다.</p>
-        <p>2026년 8월 17일에는 쿠알라룸푸르의 모나쉬대학교 말레이시아에서 〈약속〉 상영회와 〈예술이 너희를 자유케 하리라〉 강연을 한 자리에서 열었다. 9월 30일에는 연세대학교 국제캠퍼스에서 2026-2학기 제1회 RC 특강 〈예술이 너희를 자유케 하리라〉를 열었다. 예술이란 무엇인가, 영화란 무엇인가 — 그리고 〈약속〉 — 에서 출발해 전시와 치유, 추천 영화 100편까지 이어지는 33장의 슬라이드와 세 편의 영상이, 이제 대학과 기관, 기업과 공동체의 강연으로 다시 초청받고 있다.</p>
-        <p>단독 특강, 영화 상영 뒤 감독과의 대화, 영화 상영과 잇는 강연, 전시 연계 아티스트 토크, 소규모 살롱까지. 초청 기관의 자리와 청중에 맞춰 이야기의 결을 달리한다.</p>
+        <p>민병훈 감독은 영화감독이자 미디어아티스트다.</p><p>1998년 데뷔작 〈벌이 날다〉 이래 영화와 영상 설치 작업을 이어 왔고, 2002년부터 한서대학교 영화·영상학과 교수로 재직 중이다.</p><p>2026년에는 쿠알라룸푸르의 선웨이대학교, 인도의 AAFT 미디어·아츠 대학교, 말레이시아의 테일러스대학교·헬프대학교·모나쉬대학교 말레이시아에서 특강과 상영, 대화를 이어 왔다.</p>
+        <p>2026년 8월 17일에는 쿠알라룸푸르의 모나쉬대학교 말레이시아에서 〈약속〉 상영회와 〈예술이 너희를 자유케 하리라〉 강연을 한 자리에서 열었다.</p><p>9월 30일에는 연세대학교 국제캠퍼스에서 2026-2학기 제1회 RC 특강 〈예술이 너희를 자유케 하리라〉를 열었다.</p><p>예술이란 무엇인가, 영화란 무엇인가 — 그리고 〈약속〉 — 에서 출발해 전시와 치유, 추천 영화 100편까지 이어지는 33장의 슬라이드와 세 편의 영상이, 이제 대학과 기관, 기업과 공동체의 강연으로 다시 초청받고 있다.</p>
+        <p>단독 특강, 영화 상영 뒤 감독과의 대화, 영화 상영과 잇는 강연, 전시 연계 아티스트 토크, 소규모 살롱까지.</p><p>초청 기관의 자리와 청중에 맞춰 이야기의 결을 달리한다.</p>
       </div>
       <aside class="dlcard" aria-label="한눈에 보기">
         <p class="dlcard-k">한눈에 보기</p>
@@ -821,7 +834,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <p class="kicker">시그니처 강연</p>
       <h2 id="sig-h">〈예술이 너희를 자유케 하리라〉</h2>
       <p class="sub-en" lang="en">Art Will Set You Free</p>
-      <p class="lead">예술이란 무엇인가. 영화란 무엇인가. 그리고 우리는 왜 예술을 보는가. 2026년 9월 30일 연세대학교 국제캠퍼스에서 열린 2026-2학기 제1회 RC 특강의 제목이자, 2026년 8월 17일 쿠알라룸푸르의 모나쉬대학교 말레이시아에서 〈약속〉 상영회와 함께 열린 강연이기도 하다. 민병훈 감독이 가장 자주 초청받는 강연이다.</p>
+      <p class="lead">예술이란 무엇인가.</p><p class="lead">영화란 무엇인가.</p><p class="lead">그리고 우리는 왜 예술을 보는가.</p><p class="lead">2026년 9월 30일 연세대학교 국제캠퍼스에서 열린 2026-2학기 제1회 RC 특강의 제목이자, 2026년 8월 17일 쿠알라룸푸르의 모나쉬대학교 말레이시아에서 〈약속〉 상영회와 함께 열린 강연이기도 하다.</p><p class="lead">민병훈 감독이 가장 자주 초청받는 강연이다.</p>
     </div>
     <div class="sig-grid">
       <figure class="sig-poster">
@@ -829,9 +842,9 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
         <figcaption>연세대학교 RC교육원 특강 포스터.</figcaption>
       </figure>
       <div class="sig-body">
-        <p>요한복음 8:31의 말씀 “진리가 너희를 자유케 하리라”를 “예술이 너희를 자유케 하리라”로 변주하며 시작한다. 스트레스와 AI의 시대에 예술은 내 안에 있는 무언가를 꺼내 보는 일이고, 그걸 꺼내야 내가 누구인지, 이 사회와 어떻게 함께 사는지를 알게 된다.</p>
-        <p>강연은 33장의 슬라이드와 세 편의 영상으로 이어진다. 1부에서 예술과 나를 묻고, 2부에서 영화 〈약속〉과 함께 영화란 무엇인가를 묻고, 3부에서 전시·치유와 함께 감독이 직접 고른 100편의 영화로 마무리한다.</p>
-        <p>이 강연은 영화 상영과 짝을 이루기도 한다. 2026년 8월 17일에는 쿠알라룸푸르의 모나쉬대학교 말레이시아에서 〈약속〉 상영회와 함께 열렸다.</p>
+        <p>요한복음 8:31의 말씀 “진리가 너희를 자유케 하리라”를 “예술이 너희를 자유케 하리라”로 변주하며 시작한다.</p><p>스트레스와 AI의 시대에 예술은 내 안에 있는 무언가를 꺼내 보는 일이고, 그걸 꺼내야 내가 누구인지, 이 사회와 어떻게 함께 사는지를 알게 된다.</p>
+        <p>강연은 33장의 슬라이드와 세 편의 영상으로 이어진다.</p><p>1부에서 예술과 나를 묻고, 2부에서 영화 〈약속〉과 함께 영화란 무엇인가를 묻고, 3부에서 전시·치유와 함께 감독이 직접 고른 100편의 영화로 마무리한다.</p>
+        <p>이 강연은 영화 상영과 짝을 이루기도 한다.</p><p>2026년 8월 17일에는 쿠알라룸푸르의 모나쉬대학교 말레이시아에서 〈약속〉 상영회와 함께 열렸다.</p>
         <dl class="rec sig-rec">
           <div><dt>일시</dt><dd>2026. 9. 30.(수) 19:00</dd></div>
           <div><dt>장소</dt><dd>연세대학교 국제캠퍼스 종합관 301호 다목적홀</dd></div>
@@ -842,17 +855,17 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       </div>
     </div>
 
-    <p class="parts-kick">33장의 슬라이드, 세 개의 부</p>
+    <p class="parts-kick">33장의 슬라이드, 세 개의 부</p>
     <ol class="parts">
         <li class="part">
           <p class="part-no">1부</p>
           <h3>예술이란 무엇인가</h3>
           <p class="part-en" lang="en">What Is Art</p>
-          <p class="part-d">스트레스와 AI의 시대. “당신은 누구십니까?”라는 물음에서 출발해, 예술이 내 안의 무언가를 꺼내 보는 일임을 이야기한다.</p>
+          <p class="part-d">스트레스와 AI의 시대.</p><p class="part-d">“당신은 누구십니까?”라는 물음에서 출발해, 예술이 내 안의 무언가를 꺼내 보는 일임을 이야기한다.</p>
           <ul class="part-list">
             <li>스트레스와 AI의 등장</li>
-            <li>당신은 누구십니까? — 당신은 왜 ( )하십니까?</li>
-            <li>꿈은 목표가 될 수 없다</li>
+            <li>당신은 누구십니까? — 당신은 왜 ( )하십니까?</li>
+            <li>꿈은 목표가 될 수 없다</li>
             <li>요한복음 8:31 — 진리가 너희를 자유케 하리라</li>
             <li>수영장에서 — 발끝이 바닥에 닿지 않을 때</li>
             <li>공간을 이동하라 — 러시아와 제주</li>
@@ -863,27 +876,27 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <p class="part-no">2부</p>
           <h3>영화란 무엇인가 · 〈약속〉</h3>
           <p class="part-en" lang="en">What Is Cinema · Promise</p>
-          <p class="part-d">“영화여 세상을 구원하라.” 다큐멘터리 〈약속〉은 왜 만들어졌는가 — 죽음과 상실, 애도, 그리고 시우의 시 〈약속〉. 좋은 영화란 무엇이며, AI로부터 어떻게 해방될 것인가.</p>
+          <p class="part-d">“영화여 세상을 구원하라.”</p><p class="part-d">다큐멘터리 〈약속〉은 왜 만들어졌는가 — 죽음과 상실, 애도, 그리고 시우의 시 〈약속〉.</p><p class="part-d">좋은 영화란 무엇이며, AI로부터 어떻게 해방될 것인가.</p>
           <ul class="part-list">
-            <li>영화 〈약속〉은 왜 만들어졌는가</li>
+            <li>영화 〈약속〉은 왜 만들어졌는가</li>
             <li>좋은 영화란 — 이미지, 감상, 행동</li>
             <li>늦었다고 생각하지 마라</li>
             <li>AI로부터 해방 — 네비게이션 OFF, 지도가 그려진다, 감각이 느껴진다</li>
             <li>창작이 예술이고, 그러려면 공간을 바꿔라</li>
-            <li>어떻게 행동할 것인가 — ‘나의 죽음은 나의 것’, ‘소멸’</li>
+            <li>어떻게 행동할 것인가 — ‘나의 죽음은 나의 것’, ‘소멸’</li>
           </ul>
         </li>
         <li class="part">
           <p class="part-no">3부</p>
           <h3>전시 · 치유 · 추천 영화 100선</h3>
           <p class="part-en" lang="en">Exhibition, Healing, 100 Films</p>
-          <p class="part-d">전시 영상으로 숨을 고른 뒤, 원치유와 아토피의 예, 좋은 영화는 어디서 봐야 하는가, 그리고 어떻게 영화를 만들 것인가. 마지막에는 감독이 직접 고른 100편의 영화가 놓인다.</p>
+          <p class="part-d">전시 영상으로 숨을 고른 뒤, 원치유와 아토피의 예, 좋은 영화는 어디서 봐야 하는가, 그리고 어떻게 영화를 만들 것인가.</p><p class="part-d">마지막에는 감독이 직접 고른 100편의 영화가 놓인다.</p>
           <ul class="part-list">
             <li>전시 영상 메이킹 (5분)</li>
             <li>원치유 — 어머니의 산고와 아토피의 예</li>
             <li>좋은 영화는 어디서 봐야 하는가</li>
             <li>영화 만들기 — 일기 쓰듯 매일, 보기·쓰기·읽기</li>
-            <li>마음이 제일 원하는 건 감동</li>
+            <li>마음이 제일 원하는 건 감동</li>
             <li>추천 영화 100편 — 29~33번 슬라이드</li>
           </ul>
         </li>
@@ -904,11 +917,11 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       </figure>
       <figure>
         <img src="/assets/lecture-yonsei-hall.jpg" width="1400" height="933" alt="학생들로 가득 찬 연세대학교 RC 특강 대강당 — 객석 뒷모습과 무대, 화면에는 민병훈 감독의 프로필이 떠 있다." loading="lazy" decoding="async">
-        <figcaption>학생들로 가득 찬 대강당 — ‘Residential College 특강’ 현수막 아래, 화면에 소개된 감독. 2026. 9. 30. 사진 민병훈.</figcaption>
+        <figcaption>학생들로 가득 찬 대강당 — ‘Residential College 특강’ 현수막 아래, 화면에 소개된 감독. 2026. 9. 30. 사진 민병훈.</figcaption>
       </figure>
       <figure class="is-wide">
         <img src="/assets/lecture-yonsei-students.jpg" width="1400" height="933" alt="무대 앞 학생들의 뒷모습 너머로 스크린을 가리키는 민병훈 감독." loading="lazy" decoding="async">
-        <figcaption>스크린을 가리키며 — 무대 앞 학생들의 뒷모습과 함께. 2026. 9. 30. 사진 민병훈.</figcaption>
+        <figcaption>스크린을 가리키며 — 무대 앞 학생들의 뒷모습과 함께. 2026. 9. 30. 사진 민병훈.</figcaption>
       </figure>
     </div>
   </div>
@@ -917,7 +930,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
   <div class="wrap">
     <div class="sec-head">
       <p class="kicker">강연의 문장</p>
-      <h2 id="lines-h">다섯 문장</h2>
+      <h2 id="lines-h">다섯 문장</h2>
     </div>
     <ol class="five">
         <li>
@@ -930,28 +943,28 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
         <li>
           <span class="fno">02</span>
           <div class="fbody">
-            <blockquote><p>당신은 누구십니까?</p><p>당신은 왜 ( )하십니까?</p></blockquote>
+            <blockquote><p>당신은 누구십니까?</p><p>당신은 왜 ( )하십니까?</p></blockquote>
             <cite>강연 슬라이드 4장</cite>
           </div>
         </li>
         <li>
           <span class="fno">03</span>
           <div class="fbody">
-            <blockquote><p>수영장에서 감당할 수 있다고 믿는 깊이보다 늘 조금 더 들어가야 한다.</p><p>발끝이 바닥에 닿지 않는다고 느껴질 때, 비로소 흥미로운 걸 만들 자리에 서 있게 된다.</p></blockquote>
+            <blockquote><p>수영장에서 감당할 수 있다고 믿는 깊이보다 늘 조금 더 들어가야 한다.</p><p>발끝이 바닥에 닿지 않는다고 느껴질 때, 비로소 흥미로운 걸 만들 자리에 서 있게 된다.</p></blockquote>
             <cite>강연 슬라이드 11장</cite>
           </div>
         </li>
         <li>
           <span class="fno">04</span>
           <div class="fbody">
-            <blockquote><p>공간을 이동하라.</p><p>제 인생에도 큰 두 가지 사건이 있었는데 러시아와 제주도입니다. 러시아 영화가 좋아서 그곳으로 갔고 감독이라는 직업을 얻게 되었습니다. 다시 제주도로 공간을 이동하여 미디어 작가로도 눈을 뜨게 됐죠. 모두 공간이동입니다.</p></blockquote>
+            <blockquote><p>공간을 이동하라.</p><p>제 인생에도 큰 두 가지 사건이 있었는데 러시아와 제주도입니다.</p><p>러시아 영화가 좋아서 그곳으로 갔고 감독이라는 직업을 얻게 되었습니다.</p><p>다시 제주도로 공간을 이동하여 미디어 작가로도 눈을 뜨게 됐죠.</p><p>모두 공간이동입니다.</p></blockquote>
             <cite>강연 슬라이드 14장</cite>
           </div>
         </li>
         <li>
           <span class="fno">05</span>
           <div class="fbody">
-            <blockquote><p>AI로부터 해방되어야 한다.</p><p>네비게이션 끈다. 지도가 그려진다. 감각이 들어온다.</p></blockquote>
+            <blockquote><p>AI로부터 해방되어야 한다.</p><p>네비게이션 끈다.</p><p>지도가 그려진다.</p><p>감각이 들어온다.</p></blockquote>
             <cite>강연 슬라이드 3장·21장</cite>
           </div>
         </li>
@@ -962,8 +975,8 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
   <div class="wrap">
     <div class="sec-head">
       <p class="kicker">초청 가능 강연</p>
-      <h2 id="rep-h">네 가지 강연</h2>
-      <p class="lead">대학과 기관, 기업과 공동체의 자리와 청중에 맞춰 고르실 수 있다. 어느 강연이든 질의 응답을 함께하며, 일정과 세부 조건은 문의해 주시면 협의한다.</p>
+      <h2 id="rep-h">네 가지 강연</h2>
+      <p class="lead">대학과 기관, 기업과 공동체의 자리와 청중에 맞춰 고르실 수 있다.</p><p class="lead">어느 강연이든 질의 응답을 함께하며, 일정과 세부 조건은 문의해 주시면 협의한다.</p>
     </div>
     <ol class="lec-list">
       <li class="lec">
@@ -972,7 +985,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <h3>〈예술이 너희를 자유케 하리라〉</h3>
           <p class="lec-en" lang="en">Art Will Set You Free</p>
           <ul class="lec-tags"><li>대학</li><li>기관</li><li>청년</li><li>일반 시민</li></ul>
-          <p class="lec-desc">AI의 시대, 스트레스와 남의 기대 속에서 “당신은 누구십니까?”라고 묻는다. 예술은 내 안의 무언가를 꺼내 보는 것이고, 그걸 꺼내야 내가 누구인지, 이 사회와 어떻게 함께 사는지를 알게 된다. 영화 〈약속〉, 전시와 치유, 그리고 100편의 영화까지 이어지는 시그니처 특강.</p>
+          <p class="lec-desc">AI의 시대, 스트레스와 남의 기대 속에서 “당신은 누구십니까?”라고 묻는다.</p><p class="lec-desc">예술은 내 안의 무언가를 꺼내 보는 것이고, 그걸 꺼내야 내가 누구인지, 이 사회와 어떻게 함께 사는지를 알게 된다.</p><p class="lec-desc">영화 〈약속〉, 전시와 치유, 그리고 100편의 영화까지 이어지는 시그니처 특강.</p>
           <dl class="rec">
             <div><dt>대상</dt><dd>대학 · 기관 · 청년 · 일반 시민</dd></div>
             <div><dt>기반</dt><dd>2026 연세대학교 RC교육원 제1회 RC 특강 · 2026 모나쉬대학교 말레이시아 〈약속〉 상영회 연계 강연</dd></div>
@@ -987,7 +1000,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <h3>〈영화가 이긴다 — 시적 리얼리즘과 창작의 태도〉</h3>
           <p class="lec-en" lang="en">Film Wins — Poetic Realism and the Attitude of Creation</p>
           <ul class="lec-tags"><li>영화과</li><li>영화 동아리</li><li>청소년</li><li>일반 대중</li></ul>
-          <p class="lec-desc">《영화가 이긴다》(2014)와 《청소년을 위한 민병훈 감독의 영화감독이 되는 길》(2018)의 사유를 바탕으로, 감독의 시선과 시간, 침묵과 미장센, 삶과 죽음, 상실을 통과하는 영화의 태도를 이야기한다. 영화를 보는 사람에서 발견하는 사람으로 — 청소년과 창작자의 자리에서 함께 묻는 강연.</p>
+          <p class="lec-desc">《영화가 이긴다》(2014)와 《청소년을 위한 민병훈 감독의 영화감독이 되는 길》(2018)의 사유를 바탕으로, 감독의 시선과 시간, 침묵과 미장센, 삶과 죽음, 상실을 통과하는 영화의 태도를 이야기한다.</p><p class="lec-desc">영화를 보는 사람에서 발견하는 사람으로 — 청소년과 창작자의 자리에서 함께 묻는 강연.</p>
           <dl class="rec">
             <div><dt>대상</dt><dd>영화과 · 영화 동아리 · 청소년 · 일반 대중</dd></div>
             <div><dt>기반</dt><dd>《영화가 이긴다》(2014) · 《청소년을 위한 민병훈 감독의 영화감독이 되는 길》(2018)</dd></div>
@@ -1002,7 +1015,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <h3>〈약속〉 시네마 토크 &amp; 감독과의 대화 (GV)</h3>
           <p class="lec-en" lang="en">Promise — Cinema Talk &amp; Conversation with the Director (GV)</p>
           <ul class="lec-tags"><li>기업</li><li>공동체</li><li>성당</li><li>학교</li><li>문화기관</li></ul>
-          <p class="lec-desc">아들의 시를 바탕으로, 아내를 잃은 뒤 아들과 제주에서 보낸 시간을 담은 다큐멘터리 〈약속〉(2023, 83분). 2023년 제28회 부산국제영화제 와이드앵글 다큐멘터리 쇼케이스에서 월드프리미어를 가졌고 그해 11월 1일 개봉했다. OTT와 온라인에는 공개하지 않았으며, 상영을 원하는 곳에 스크리너를 보낸다. 상영 뒤 감독이 직접 무대에 올라 관객과 이야기를 나눈다. 〈예술이 너희를 자유케 하리라〉 강연과 잇는 ‘영화 상영 + 강연’ 형식으로도 초청할 수 있다 — 2026년 8월 17일 쿠알라룸푸르의 모나쉬대학교 말레이시아에서 이 방식으로 상영회와 강연이 함께 열렸다. 그보다 앞서 2026년 2월 13일에는 말레이시아 쿠알라룸푸르의 선웨이대학교에서 〈기적〉(2020)과 〈약속〉(2023)을 함께 상영하는 더블피처 〈The World of Min Byung-Hun〉과 관객과의 대화가 열렸다.</p>
+          <p class="lec-desc">아들의 시를 바탕으로, 아내를 잃은 뒤 아들과 제주에서 보낸 시간을 담은 다큐멘터리 〈약속〉(2023, 83분).</p><p class="lec-desc">2023년 제28회 부산국제영화제 와이드앵글 다큐멘터리 쇼케이스에서 월드프리미어를 가졌고 그해 11월 1일 개봉했다.</p><p class="lec-desc">OTT와 온라인에는 공개하지 않았으며, 상영을 원하는 곳에 스크리너를 보낸다.</p><p class="lec-desc">상영 뒤 감독이 직접 무대에 올라 관객과 이야기를 나눈다.</p><p class="lec-desc">〈예술이 너희를 자유케 하리라〉 강연과 잇는 ‘영화 상영 + 강연’ 형식으로도 초청할 수 있다 — 2026년 8월 17일 쿠알라룸푸르의 모나쉬대학교 말레이시아에서 이 방식으로 상영회와 강연이 함께 열렸다.</p><p class="lec-desc">그보다 앞서 2026년 2월 13일에는 말레이시아 쿠알라룸푸르의 선웨이대학교에서 〈기적〉(2020)과 〈약속〉(2023)을 함께 상영하는 더블피처 〈The World of Min Byung-Hun〉과 관객과의 대화가 열렸다.</p>
           <dl class="rec">
             <div><dt>대상</dt><dd>기업 · 공동체 · 성당 · 학교 · 문화기관</dd></div>
             <div><dt>형식</dt><dd>영화 상영 + 강연 · 감독과의 대화 (GV)</dd></div>
@@ -1018,7 +1031,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <h3>〈자연·생명·순수 미디어아트의 언어〉</h3>
           <p class="lec-en" lang="en">Nature, Life, and the Language of Pure Media Art</p>
           <ul class="lec-tags"><li>미술관</li><li>기업</li><li>전시 연계</li><li>문화기관</li></ul>
-          <p class="lec-desc">CG도 AI도 연출도 없이, 카메라로 자연을 기다리는 작업. 《바람이 우리를 데려다 주리라》(2022, 제주돌문화공원), 《보이지 않는 순간들》(2024, 산속등대미술관), 《소멸》(2026, 아라리오뮤지엄 인 스페이스)과 《파멸》 연작까지 — 전시장의 영상과 풍경이 어떻게 눈과 마음을 열어 놓고 질문을 남기는지, 아티스트의 자리에서 이야기한다.</p>
+          <p class="lec-desc">CG도 AI도 연출도 없이, 카메라로 자연을 기다리는 작업.</p><p class="lec-desc">《바람이 우리를 데려다 주리라》(2022, 제주돌문화공원), 《보이지 않는 순간들》(2024, 산속등대미술관), 《소멸》(2026, 아라리오뮤지엄 인 스페이스)과 《파멸》 연작까지 — 전시장의 영상과 풍경이 어떻게 눈과 마음을 열어 놓고 질문을 남기는지, 아티스트의 자리에서 이야기한다.</p>
           <dl class="rec">
             <div><dt>대상</dt><dd>미술관 · 기업 · 전시 연계 프로그램 · 문화기관</dd></div>
             <div><dt>형식</dt><dd>아티스트 토크 · 소규모 살롱</dd></div>
@@ -1034,8 +1047,8 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
   <div class="wrap">
     <div class="sec-head">
       <p class="kicker">진행 형태</p>
-      <h2 id="fmt-h">세 가지 진행 형태</h2>
-      <p class="lead">자리의 성격과 청중에 맞춰 형태를 고를 수 있다. 강연과 영화 상영을 한 자리에 잇는 ‘영화 상영 + 강연’ 형태도 함께 연다.</p>
+      <h2 id="fmt-h">세 가지 진행 형태</h2>
+      <p class="lead">자리의 성격과 청중에 맞춰 형태를 고를 수 있다.</p><p class="lead">강연과 영화 상영을 한 자리에 잇는 ‘영화 상영 + 강연’ 형태도 함께 연다.</p>
     </div>
     <ol class="fmt-grid" style="list-style:none; padding:0; margin:0">
         <li class="fmt">
@@ -1044,7 +1057,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
             <p class="fmt-k">①</p>
             <h3>단독 특강</h3>
             <p class="fmt-time">60~90분 · 슬라이드와 영상 상영 포함</p>
-            <p class="fmt-d">슬라이드와 영상을 곁들인 강연. 〈예술이 너희를 자유케 하리라〉, 〈영화가 이긴다〉 모두 60~90분으로 진행하며, 강당·도서관·세미나실·학교 행사 등에 맞춘다.</p>
+            <p class="fmt-d">슬라이드와 영상을 곁들인 강연.</p><p class="fmt-d">〈예술이 너희를 자유케 하리라〉, 〈영화가 이긴다〉 모두 60~90분으로 진행하며, 강당·도서관·세미나실·학교 행사 등에 맞춘다.</p>
           </div>
           <p class="fmt-cap">연세대학교 2026-2학기 제1회 RC 특강 — 스크린을 가리키며. 2026. 9. 30. 사진 민병훈.</p>
         </li>
@@ -1054,7 +1067,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
             <p class="fmt-k">②</p>
             <h3>영화 상영 + 강연 · 감독과의 대화 (GV)</h3>
             <p class="fmt-time">상영 83분 + 강연·대화 40~60분</p>
-            <p class="fmt-d">〈약속〉(83분)을 상영한 뒤, 감독이 무대에 올라 〈예술이 너희를 자유케 하리라〉 강연을 잇거나 관객과 이야기를 나눈다. 극장·강당·성당·공동체 공간. 상영을 원하는 곳에 스크리너를 보낸다.</p>
+            <p class="fmt-d">〈약속〉(83분)을 상영한 뒤, 감독이 무대에 올라 〈예술이 너희를 자유케 하리라〉 강연을 잇거나 관객과 이야기를 나눈다.</p><p class="fmt-d">극장·강당·성당·공동체 공간.</p><p class="fmt-d">상영을 원하는 곳에 스크리너를 보낸다.</p>
             <p class="fmt-case">예시 — 2026. 8. 17 모나쉬대학교 말레이시아: 〈약속〉 상영 + 〈예술이 너희를 자유케 하리라〉 강연 · <a href="https://youtu.be/D6X_RNku05s" target="_blank" rel="noopener">영상 보기 →</a></p>
           </div>
           <p class="fmt-cap">관객과의 대화 — 마이크를 잡은 민병훈 감독. 사진 민병훈.</p>
@@ -1065,7 +1078,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
             <p class="fmt-k">③</p>
             <h3>아티스트 토크 / 소규모 살롱</h3>
             <p class="fmt-time">40~60분 · 전시장·북카페·공동체 공간</p>
-            <p class="fmt-d">전시장이나 북카페, 공동체 공간에서 작품과 작업 과정을 두고 나누는 대화. 설치 영상과 전시 연계 프로그램에 맞춰 이야기를 고른다.</p>
+            <p class="fmt-d">전시장이나 북카페, 공동체 공간에서 작품과 작업 과정을 두고 나누는 대화.</p><p class="fmt-d">설치 영상과 전시 연계 프로그램에 맞춰 이야기를 고른다.</p>
           </div>
           <p class="fmt-cap">토포하우스 2층 전시장 — 대형 벽면 프로젝션과 스탠딩 모니터 앞의 벤치. 사진 민병훈.</p>
         </li>
@@ -1076,8 +1089,8 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
   <div class="wrap">
     <div class="sec-head">
       <p class="kicker">초청 사례 · 강연 현장</p>
-      <h2 id="cases-h">두 번의 초청, 두 가지 형태</h2>
-      <p class="lead">같은 〈예술이 너희를 자유케 하리라〉 강연도 자리에 따라 다르게 진행한다. 연세대학교에서는 33장의 슬라이드로 이어지는 단독 특강으로, 모나쉬대학교 말레이시아에서는 〈약속〉 상영회와 나란히 놓여 열렸다.</p>
+      <h2 id="cases-h">두 번의 초청, 두 가지 형태</h2>
+      <p class="lead">같은 〈예술이 너희를 자유케 하리라〉 강연도 자리에 따라 다르게 진행한다.</p><p class="lead">연세대학교에서는 33장의 슬라이드로 이어지는 단독 특강으로, 모나쉬대학교 말레이시아에서는 〈약속〉 상영회와 나란히 놓여 열렸다.</p>
     </div>
     <div class="cases">
       <article class="case">
@@ -1086,7 +1099,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <p class="case-k">단독 특강 · 2026. 9. 30</p>
           <h3>연세대학교 RC교육원 — 제1회 RC 특강</h3>
           <p class="case-place">인천 · 국제캠퍼스 종합관 301호 다목적홀 · 584명</p>
-          <p class="case-d">〈예술이 너희를 자유케 하리라〉 — 33장의 슬라이드와 세 편의 영상으로 이어지는 3부.</p>
+          <p class="case-d">〈예술이 너희를 자유케 하리라〉 — 33장의 슬라이드와 세 편의 영상으로 이어지는 3부.</p>
           <p class="case-cta"><a href="#signature">강연 구성과 현장 사진 보기 →</a></p>
         </div>
       </article>
@@ -1096,7 +1109,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <p class="case-k">영화 상영 + 강연 · 2026. 8. 17</p>
           <h3>모나쉬대학교 말레이시아</h3>
           <p class="case-place">쿠알라룸푸르 · 말레이시아</p>
-          <p class="case-d">〈약속〉 상영회와 〈예술이 너희를 자유케 하리라〉 강연을 한 자리에서. 캠퍼스로 들어서는 길, 자리를 채운 객석, 상영 뒤 마이크 앞에 선 두 소년, 그리고 〈약속〉의 장면들.</p>
+          <p class="case-d">〈약속〉 상영회와 〈예술이 너희를 자유케 하리라〉 강연을 한 자리에서.</p><p class="case-d">캠퍼스로 들어서는 길, 자리를 채운 객석, 상영 뒤 마이크 앞에 선 두 소년, 그리고 〈약속〉의 장면들.</p>
           <p class="case-cta"><a href="https://youtu.be/D6X_RNku05s" target="_blank" rel="noopener">상영회 영상 보기 (2분 4초) →</a></p>
         </div>
       </article>
@@ -1119,7 +1132,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <li><span class="rl-y">2026. 8</span><div><b>모나쉬대학교 말레이시아 · 한인회 K-Lounge</b><span>〈기적〉 · 〈약속〉 상영과 특강</span></div></li>
           <li><span class="rl-y">2026. 7</span><div><b>테일러스대학교 · 헬프대학교, 말레이시아</b><span>특강과 상영</span></div></li>
           <li><span class="rl-y">2026. 5. 11</span><div><b>AAFT 미디어·아츠 대학교, 인도</b><span>특강과 상영</span></div></li>
-          <li><span class="rl-y">2026. 2. 13</span><div><b>선웨이대학교, 쿠알라룸푸르</b><span>〈기적〉·〈약속〉 더블피처 상영회 &amp; 관객과의 대화 — The World of Min Byung-Hun · <a href="/promise/#overseas">관객의 한 문장</a></span></div></li>
+          <li><span class="rl-y">2026. 2. 13</span><div><b>선웨이대학교, 쿠알라룸푸르</b><span>〈기적〉·〈약속〉 더블피처 상영회 &amp; 관객과의 대화 — The World of Min Byung-Hun · <a href="/promise/#overseas">관객의 한 문장</a></span></div></li>
           <li><span class="rl-y">2023—2024</span><div><b>제주올레 영상아카데미</b><span>강의와 촬영 실습</span></div></li>
         </ol>
       </div>
@@ -1132,17 +1145,17 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <li><span class="rl-y">2023. 11</span><div><b>인디스페이스 인디토크 · CGV · 메가박스 코엑스</b><span>〈약속〉 관객과의 대화</span></div></li>
           <li><span class="rl-y">2023. 10</span><div><b>제28회 부산국제영화제</b><span>〈약속〉 월드프리미어 · 관객과의 대화</span></div></li>
           <li><span class="rl-y">2015. 8. 28</span><div><b>한국영상자료원 시네마테크KOFA</b><span>〈사랑이 이긴다〉 특별시사 · GV</span></div></li>
-          <li><span class="rl-y">2015. 2. 24</span><div><b>이탈리아 로마 까사 델 시네마</b><span>〈사랑이 이긴다〉 이탈리아 프리미어 · 〈터치〉 상영 · 감독과의 대화</span></div></li>
+          <li><span class="rl-y">2015. 2. 24</span><div><b>이탈리아 로마 까사 델 시네마</b><span>〈사랑이 이긴다〉 이탈리아 프리미어 · 〈터치〉 상영 · 감독과의 대화</span></div></li>
           <li><span class="rl-y">2014. 12</span><div><b>뉴욕필름아카데미 감독전</b><span>장편 6편 · 단편 6편 상영 · 감독과의 대화</span></div></li>
           <li><span class="rl-y">2013</span><div><b>한국영상자료원 시네마테크KOFA</b><span>〈터치〉 GV</span></div></li>
         </ol>
       </div>
     </div>
-    <p class="rec-note">영화제·극장·공동체 상영과 대화의 전체 기록은 <a href="/promise/">〈약속〉 페이지</a>와 <a href="/chronicle/">연대기</a>에서 볼 수 있다.</p>
+    <p class="rec-note">영화제·극장·공동체 상영과 대화의 전체 기록은 <a href="/promise/">〈약속〉 페이지</a>와 <a href="/chronicle/">연대기</a>에서 볼 수 있다.</p>
     <div class="duo">
       <figure>
         <img src="/assets/arc-hallasan-snow-forest.jpg" width="1080" height="608" alt="한라산의 눈 숲 — 가지 사이에 선 민병훈 감독." loading="lazy" decoding="async">
-        <figcaption>한라산의 눈 숲 — 가지 사이에 선 감독. 사진 민병훈.</figcaption>
+        <figcaption>한라산의 눈 숲 — 가지 사이에 선 감독. 사진 민병훈.</figcaption>
       </figure>
       <figure>
         <img src="/assets/arc-studio-8channel-20241110.jpg" width="1400" height="647" alt="2024년 11월 10일, 유수암 작업실 복층에서 내려다본 8채널 모니터와 빈티지 TV 설치." loading="lazy" decoding="async">
@@ -1156,7 +1169,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
     <div class="invite">
       <p class="kicker">초청 안내</p>
       <h2 id="inv-h">강연을 초청하시려면</h2>
-      <p class="invite-lead">아래 내용을 적어 minbyunghun6912@gmail.com으로 보내 주시면, 일정과 세부 조건을 협의해 답변드린다. 국문과 영문 모두 답변한다.</p>
+      <p class="invite-lead">아래 내용을 적어 minbyunghun6912@gmail.com으로 보내 주시면, 일정과 세부 조건을 협의해 답변드린다.</p><p class="invite-lead">국문과 영문 모두 답변한다.</p>
       <ul class="invite-list">
         <li>행사명과 성격 — 대학 특강, 공동체 모임, 기업 행사, 전시 연계 토크 등</li>
         <li>희망 일시와 장소, 예상 청중과 인원</li>
@@ -1164,7 +1177,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
         <li>영화 상영인 경우 — 상영 공간(극장·강당·성당 등)과 상영 설비</li>
       </ul>
       <p class="invite-mail"><a class="dlbtn" href="mailto:minbyunghun6912@gmail.com?subject=Lecture%20invitation"><span class="dlbtn-t">강연 초청 문의 — 메일 보내기 <span class="dlbtn-arrow" aria-hidden="true">→</span></span><span class="dlbtn-s">minbyunghun6912@gmail.com</span></a></p>
-      <p class="invite-note">민병훈 감독은 제주에 거주하며, 초청에 따라 국내외로 강연을 다닌다. 슬라이드 요약본과 작품 소개 자료는 요청하시면 보내드린다.</p>
+      <p class="invite-note">민병훈 감독은 제주에 거주하며, 초청에 따라 국내외로 강연을 다닌다.</p><p class="invite-note">슬라이드 요약본과 작품 소개 자료는 요청하시면 보내드린다.</p>
     </div>
   </div>
 </section>
@@ -1174,43 +1187,43 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <p class="kicker">강연의 마지막 자리</p>
       <h2 id="f100-h">민병훈 감독이 추천하는 100편의 영화</h2>
       <p class="sub-en" lang="en">100 Films Recommended by Min Byung-hun</p>
-      <p class="lead">〈예술이 너희를 자유케 하리라〉 강연의 29~33번 슬라이드에 실린 목록이다. 감독이 직접 고른 100편의 영화를, 번호와 감독·국가·연도까지 강연 슬라이드의 원문 그대로 옮겼다.</p>
+      <p class="lead">〈예술이 너희를 자유케 하리라〉 강연의 29~33번 슬라이드에 실린 목록이다.</p><p class="lead">감독이 직접 고른 100편의 영화를, 번호와 감독·국가·연도까지 강연 슬라이드의 원문 그대로 옮겼다.</p>
     </div>
     <div class="f100-guide">
-      <p class="f100-guide-k">강연 슬라이드에 적어 둔 세 가지 안내</p>
+      <p class="f100-guide-k">강연 슬라이드에 적어 둔 세 가지 안내</p>
       <ol>
           <li>추천 영화는 감독의 대표작이니 다른 작품들도 찾아서 보기 바람.</li>
-          <li>일주일에 한 편만 집중해서 영화를 보기 바람. (2년 분량이니 천천히…)</li>
-          <li>영화를 본 후 자신의 생각을 영상으로 표현하는 것.</li>
+          <li>일주일에 한 편만 집중해서 영화를 보기 바람. (2년 분량이니 천천히…)</li>
+          <li>영화를 본 후 자신의 생각을 영상으로 표현하는 것.</li>
       </ol>
     </div>
     <figure class="banner">
       <img src="/assets/arc-still-cedar-beams.jpg" width="1400" height="788" alt="삼나무 숲으로 내려오는 빛 — 영상 스틸." loading="lazy" decoding="async">
-      <figcaption>스틸 — 삼나무 숲으로 내려오는 빛. 사진 민병훈.</figcaption>
+      <figcaption>스틸 — 삼나무 숲으로 내려오는 빛. 사진 민병훈.</figcaption>
     </figure>
     <ol class="f100">
       <li><span class="fn">001</span><span class="ft">멀홀랜드 드라이브</span><span class="fm">데이빗 린치 · 미국 · 2001</span></li>
       <li><span class="fn">002</span><span class="ft">&lt;징후와 세기&gt;, &lt;열대병&gt;, &lt;친애하는 당신&gt;</span><span class="fm">아핏차퐁 위라세타쿤 · 태국 · 2000</span></li>
-      <li><span class="fn">003</span><span class="ft">하나 그리고 둘</span><span class="fm">에드워드 양 · 대만 일본 · 2000</span></li>
+      <li><span class="fn">003</span><span class="ft">하나 그리고 둘</span><span class="fm">에드워드 양 · 대만 일본 · 2000</span></li>
       <li><span class="fn">004</span><span class="ft">영화의 역사</span><span class="fm">고다르 · 프랑스 · 2005</span></li>
-      <li><span class="fn">005</span><span class="ft">데어 윌 비 블러드</span><span class="fm">폴 토머스 앤더슨 · 미국 · 2007</span></li>
+      <li><span class="fn">005</span><span class="ft">데어 윌 비 블러드</span><span class="fm">폴 토머스 앤더슨 · 미국 · 2007</span></li>
       <li><span class="fn">006</span><span class="ft">라자레스쿠의 죽음</span><span class="fm">트리스티 푸이우 · 루마니아 · 2005</span></li>
       <li><span class="fn">007</span><span class="ft">폭력의 역사</span><span class="fm">데이빗 크로넨버그</span></li>
       <li><span class="fn">008</span><span class="ft">종자와 노새</span><span class="fm">압델라티프 케시케 · 튜니지아 · 2007</span></li>
       <li><span class="fn">009</span><span class="ft">4개월, 3주, 그리고... 2일</span><span class="fm">크리스티앙 문주 · 루마니아 · 2007</span></li>
-      <li><span class="fn">010</span><span class="ft">뉴 월드</span><span class="fm">테렌스 맬릭</span></li>
+      <li><span class="fn">010</span><span class="ft">뉴 월드</span><span class="fm">테렌스 맬릭</span></li>
       <li><span class="fn">011</span><span class="ft">십계</span><span class="fm">키에슬로프스키 · 폴란드 · 1980</span></li>
       <li><span class="fn">012</span><span class="ft">조디악</span><span class="fm">데이비드 핀처 · 미국 · 2007</span></li>
       <li><span class="fn">013</span><span class="ft">침입자</span><span class="fm">클레르 드니 · 프랑스 · 2004</span></li>
-      <li><span class="fn">014</span><span class="ft">아들, 로제타, 자전거를 탄 소년</span><span class="fm">장 피에르 &amp;뤽 다르덴형제 · 벨기에 프랑스 · 2002</span></li>
-      <li><span class="fn">015</span><span class="ft">멜랑 콜리아</span><span class="fm">라스 폰 트리에 · 덴마크 스웨덴 프랑스 영국 독일 · 2012</span></li>
+      <li><span class="fn">014</span><span class="ft">아들, 로제타, 자전거를 탄 소년</span><span class="fm">장 피에르 &amp;뤽 다르덴형제 · 벨기에 프랑스 · 2002</span></li>
+      <li><span class="fn">015</span><span class="ft">멜랑 콜리아</span><span class="fm">라스 폰 트리에 · 덴마크 스웨덴 프랑스 영국 독일 · 2012</span></li>
       <li><span class="fn">016</span><span class="ft">철서구(鐵西區)</span><span class="fm">왕빙 · 중국 · 2003</span></li>
       <li><span class="fn">017</span><span class="ft">킹스 앤드 퀸</span><span class="fm">아르노 데스플레셍 · 프랑스 · 2005</span></li>
-      <li><span class="fn">018</span><span class="ft">엘레펀트, 게리</span><span class="fm">구스 반 산트</span></li>
+      <li><span class="fn">018</span><span class="ft">엘레펀트, 게리</span><span class="fm">구스 반 산트</span></li>
       <li><span class="fn">019</span><span class="ft">로얄 타넨바움</span><span class="fm">웨스 앤더슨 · 미국 · 2001</span></li>
       <li><span class="fn">020</span><span class="ft">희생</span><span class="fm">안드레이 타르코프스키 · 스웨덴 · 1986</span></li>
       <li><span class="fn">021</span><span class="ft">달콤한 인생</span><span class="fm">펠리니 · 이탈리아 · 1970</span></li>
-      <li><span class="fn">022</span><span class="ft">이삭줍는 사람들과 나, 아무도 모르게</span><span class="fm">아녜스 바르다 · 프랑스 · 2000</span></li>
+      <li><span class="fn">022</span><span class="ft">이삭줍는 사람들과 나, 아무도 모르게</span><span class="fm">아녜스 바르다 · 프랑스 · 2000</span></li>
       <li><span class="fn">023</span><span class="ft">안녕 용문객잔</span><span class="fm">차이밍량 · 대만 · 2003</span></li>
       <li><span class="fn">024</span><span class="ft">&lt;세계&gt;, &lt;스틸 라이프&gt;</span><span class="fm">지아장커 · 중국 일본 프랑스 · 2003</span></li>
       <li><span class="fn">025</span><span class="ft">&lt;귀향&gt;, &lt;그녀에게&gt;</span><span class="fm">페드로 알모도바르 · 스페인 · 2002</span></li>
@@ -1218,25 +1231,25 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <li><span class="fn">027</span><span class="ft">볼로뉴 숲의 여인들</span><span class="fm">브레송 · 프랑스 · 1975</span></li>
       <li><span class="fn">028</span><span class="ft">행진하는 청춘</span><span class="fm">페드로 코스타 · 프랑스 포르투갈 스위스 · 2006</span></li>
       <li><span class="fn">029</span><span class="ft">러시아 방주, 어머니와 아들</span><span class="fm">알렉산데르 소쿠로프 · 러시아 독일 · 2002</span></li>
-      <li><span class="fn">030</span><span class="ft">&lt;품행제로&gt;, &lt;라탈랑트&gt;</span><span class="fm">장 비고 · 프랑스 · 1960</span></li>
-      <li><span class="fn">031</span><span class="ft">사랑의 찬가</span><span class="fm">장 뤽 고다르 · 프랑스 스위스 · 2001</span></li>
+      <li><span class="fn">030</span><span class="ft">&lt;품행제로&gt;, &lt;라탈랑트&gt;</span><span class="fm">장 비고 · 프랑스 · 1960</span></li>
+      <li><span class="fn">031</span><span class="ft">사랑의 찬가</span><span class="fm">장 뤽 고다르 · 프랑스 스위스 · 2001</span></li>
       <li><span class="fn">032</span><span class="ft">텐</span><span class="fm">아바스 키아로스타미 · 이란 · 2002</span></li>
       <li><span class="fn">033</span><span class="ft">무방비 도시</span><span class="fm">로베르토 로세실리니 · 이탈리아 · 1966</span></li>
       <li><span class="fn">034</span><span class="ft">베크마이스터 하모니즈</span><span class="fm">벨라 타르 · 헝가리 이탈리아 독일 프랑스 · 2000</span></li>
       <li><span class="fn">035</span><span class="ft">그리즐리 맨</span><span class="fm">베르너 헤어조크 · 미국 캐나다 · 2005</span></li>
-      <li><span class="fn">036</span><span class="ft">&lt;쥴 앤 짐&gt;, &lt;400번의 구타&gt;</span><span class="fm">트뤼포 · 프랑스 · 1965</span></li>
+      <li><span class="fn">036</span><span class="ft">&lt;쥴 앤 짐&gt;, &lt;400번의 구타&gt;</span><span class="fm">트뤼포 · 프랑스 · 1965</span></li>
       <li><span class="fn">037</span><span class="ft">&lt;카페 뤼미에르&gt;, &lt;쓰리 타임스&gt;</span><span class="fm">허우샤오셴 · 대만 · 2005 · 2003</span></li>
       <li><span class="fn">038</span><span class="ft">평범한 연인들</span><span class="fm">필립 가렐 · 프랑스 · 2005</span></li>
-      <li><span class="fn">039</span><span class="ft">철십자 훈장</span><span class="fm">셈 페킨파 · 영국 · 1976</span></li>
-      <li><span class="fn">040</span><span class="ft">아임 낫 데어</span><span class="fm">토드 헤인스 · 미국 독일 · 2007</span></li>
+      <li><span class="fn">039</span><span class="ft">철십자 훈장</span><span class="fm">셈 페킨파 · 영국 · 1976</span></li>
+      <li><span class="fn">040</span><span class="ft">아임 낫 데어</span><span class="fm">토드 헤인스 · 미국 독일 · 2007</span></li>
       <li><span class="fn">041</span><span class="ft">정사</span><span class="fm">미켈란젤로 안토니오니 · 이탈리아 · 1976</span></li>
       <li><span class="fn">042</span><span class="ft">바르다의 방</span><span class="fm">페드로 코스타 · 포르투갈 독일 스위스 · 2000</span></li>
-      <li><span class="fn">043</span><span class="ft">로스앤젤레스 플레이스 잇셀프</span><span class="fm">톰 앤더슨 · 미국 · 2003</span></li>
+      <li><span class="fn">043</span><span class="ft">로스앤젤레스 플레이스 잇셀프</span><span class="fm">톰 앤더슨 · 미국 · 2003</span></li>
       <li><span class="fn">044</span><span class="ft">밀레니엄 맘보</span><span class="fm">허우샤오셴 · 프랑스 미국 스페인 그리스 · 2001</span></li>
-      <li><span class="fn">045</span><span class="ft">라 코뮌(파리 1871)</span><span class="fm">피터 왓킨스 · 프랑스 · 2000</span></li>
+      <li><span class="fn">045</span><span class="ft">라 코뮌(파리 1871)</span><span class="fm">피터 왓킨스 · 프랑스 · 2000</span></li>
       <li><span class="fn">046</span><span class="ft">허트로커</span><span class="fm">캐슬린 비글로 · 미국 · 2009</span></li>
       <li><span class="fn">047</span><span class="ft">세브린느</span><span class="fm">루이스 브뉴엘 · 프랑스 · 1983</span></li>
-      <li><span class="fn">048</span><span class="ft">거기는 몇 시인가요</span><span class="fm">차이밍량 · 대만 프랑스 · 2001</span></li>
+      <li><span class="fn">048</span><span class="ft">거기는 몇 시인가요</span><span class="fm">차이밍량 · 대만 프랑스 · 2001</span></li>
       <li><span class="fn">049</span><span class="ft">데몬러버</span><span class="fm">올리비에 아사야스 · 프랑스 · 2002</span></li>
       <li><span class="fn">050</span><span class="ft">머리없는 여인</span><span class="fm">루크레시아 마르텔 · 아르헨티나 스페인 프랑스 이탈리아 · 2009</span></li>
       <li><span class="fn">051</span><span class="ft">갇힌 여인</span><span class="fm">샹탈 애커만 · 프랑스 벨기에 · 2000</span></li>
@@ -1245,15 +1258,15 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <li><span class="fn">054</span><span class="ft">우작</span><span class="fm">누리 빌게 세일란 · 터키 · 2002</span></li>
       <li><span class="fn">055</span><span class="ft">사라반드</span><span class="fm">잉그마르 베리만 · 스웨덴 · 2003</span></li>
       <li><span class="fn">056</span><span class="ft">홀리걸</span><span class="fm">루크레시아 마르텔 · 아르헨티나 이탈리아 네덜란드 스페인 · 2004</span></li>
-      <li><span class="fn">057</span><span class="ft">내 사랑 히로시마</span><span class="fm">알랭 레네 · 프랑스 · 1968</span></li>
+      <li><span class="fn">057</span><span class="ft">내 사랑 히로시마</span><span class="fm">알랭 레네 · 프랑스 · 1968</span></li>
       <li><span class="fn">058</span><span class="ft">브로크백 마운틴</span><span class="fm">이안 · 미국 · 2005</span></li>
       <li><span class="fn">059</span><span class="ft">칠드런 오브 맨</span><span class="fm">알폰소 쿠아론 · 일본 영국 미국 · 2006</span></li>
       <li><span class="fn">060</span><span class="ft">욕망이라는 이름의 전차</span><span class="fm">엘리아 카잔 · 미국 · 1973</span></li>
       <li><span class="fn">061</span><span class="ft">사일런트 라이트</span><span class="fm">카를로스 레이가다스 · 멕시코 프랑스 네덜란드 · 2007</span></li>
       <li><span class="fn">062</span><span class="ft">높</span><span class="fm">루크레시아 마르텔 · 아르헨티나 스페인 · 2001</span></li>
       <li><span class="fn">063</span><span class="ft">녹색광선</span><span class="fm">에릭 로메르 · 프랑스 · 1980</span></li>
-      <li><span class="fn">064</span><span class="ft">스타 스프랭글드 투 데스</span><span class="fm">켄 제이콥스 · 미국 · 2004</span></li>
-      <li><span class="fn">065</span><span class="ft">나는 모든 여자중에 가장 형편 없는 여자</span><span class="fm">마리아 루이사 벰베르크</span></li>
+      <li><span class="fn">064</span><span class="ft">스타 스프랭글드 투 데스</span><span class="fm">켄 제이콥스 · 미국 · 2004</span></li>
+      <li><span class="fn">065</span><span class="ft">나는 모든 여자중에 가장 형편 없는 여자</span><span class="fm">마리아 루이사 벰베르크</span></li>
       <li><span class="fn">066</span><span class="ft">RR</span><span class="fm">제임스 베닝 · 미국 · 2007</span></li>
       <li><span class="fn">067</span><span class="ft">하우스 오브 머스</span><span class="fm">테렌스 데이비스 · 영국 프랑스 독일 미국 · 2000</span></li>
       <li><span class="fn">068</span><span class="ft">메피스트</span><span class="fm">이스트반 자보 · 헝가리 · 1982</span></li>
@@ -1265,10 +1278,10 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <li><span class="fn">074</span><span class="ft">자전거 도둑</span><span class="fm">데시카 · 이탈리아 · 1960</span></li>
       <li><span class="fn">075</span><span class="ft">공공장소에서의 개인적 공포</span><span class="fm">알렝 레네 · 프랑스 이탈리아 · 2006</span></li>
       <li><span class="fn">076</span><span class="ft">마이 위니펙</span><span class="fm">가이 매든 · 캐나다 · 2007</span></li>
-      <li><span class="fn">077</span><span class="ft">펀치 드렁크 러브</span><span class="fm">폴 토머스 앤더슨 · 미국 · 2002</span></li>
-      <li><span class="fn">078</span><span class="ft">팻 걸</span><span class="fm">캐서린 브레이야 · 프랑스 이탈리아 · 2001</span></li>
+      <li><span class="fn">077</span><span class="ft">펀치 드렁크 러브</span><span class="fm">폴 토머스 앤더슨 · 미국 · 2002</span></li>
+      <li><span class="fn">078</span><span class="ft">팻 걸</span><span class="fm">캐서린 브레이야 · 프랑스 이탈리아 · 2001</span></li>
       <li><span class="fn">079</span><span class="ft">분노의 주먹</span><span class="fm">마틴 스코세즈 · 미국 · 1980</span></li>
-      <li><span class="fn">080</span><span class="ft">파 프롬 헤븐</span><span class="fm">토드 헤인스 · 미국 프랑스 · 2002</span></li>
+      <li><span class="fn">080</span><span class="ft">파 프롬 헤븐</span><span class="fm">토드 헤인스 · 미국 프랑스 · 2002</span></li>
       <li><span class="fn">081</span><span class="ft">도니 다코</span><span class="fm">리처드 켈리 · 미국 · 2001</span></li>
       <li><span class="fn">082</span><span class="ft">무라데</span><span class="fm">우스만 셈베네 · 부르키나 파소 모코코 튜니지아 카메룬 프랑스 · 2004</span></li>
       <li><span class="fn">083</span><span class="ft">얼지마, 죽지마, 부활할거야</span><span class="fm">비탈리 카네프스키 · 러시아 · 1990</span></li>
@@ -1276,24 +1289,24 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <li><span class="fn">085</span><span class="ft">400번의 구타</span><span class="fm">트뤼포 · 프랑스 · 1970</span></li>
       <li><span class="fn">086</span><span class="ft">웬디와 루시</span><span class="fm">켈리 레이처드 · 미국 · 2008</span></li>
       <li><span class="fn">087</span><span class="ft">트러블 에브리데이</span><span class="fm">클레르 드니 · 프랑스 독일 일본 · 2001</span></li>
-      <li><span class="fn">088</span><span class="ft">팜므파탈</span><span class="fm">브라이언 드 팔마 · 미국 프랑스 · 2002</span></li>
+      <li><span class="fn">088</span><span class="ft">팜므파탈</span><span class="fm">브라이언 드 팔마 · 미국 프랑스 · 2002</span></li>
       <li><span class="fn">089</span><span class="ft">2층의 노래들</span><span class="fm">로이 안데르손 · 스웨덴 · 2000</span></li>
-      <li><span class="fn">090</span><span class="ft">시인의 피</span><span class="fm">장 콕도 · 프랑스 · 1960</span></li>
+      <li><span class="fn">090</span><span class="ft">시인의 피</span><span class="fm">장 콕도 · 프랑스 · 1960</span></li>
       <li><span class="fn">091</span><span class="ft">원더플 라이프</span><span class="fm">고레에다 히로카즈 · 일본 · 1998</span></li>
       <li><span class="fn">092</span><span class="ft">겁쟁이 로버트 포드에 의한 제시 제임스의 암살</span><span class="fm">앤드류 도미닉 · 미국 · 2007</span></li>
       <li><span class="fn">093</span><span class="ft">안개속의 풍경</span><span class="fm">테오 앙켈폴로스 · 그리스 · 1985</span></li>
       <li><span class="fn">094</span><span class="ft">과거가 없는 사나이</span><span class="fm">아키 카우리스마키 · 핀란드 독일 프랑스 · 2002</span></li>
-      <li><span class="fn">095</span><span class="ft">둑이 무너졌을 때</span><span class="fm">스파이크 리 · 미국 · 2006</span></li>
+      <li><span class="fn">095</span><span class="ft">둑이 무너졌을 때</span><span class="fm">스파이크 리 · 미국 · 2006</span></li>
       <li><span class="fn">096</span><span class="ft">베스트 오브 유스</span><span class="fm">마르코 튤리오 지오다나 · 이탈리아 · 2003</span></li>
       <li><span class="fn">097</span><span class="ft">학이 난다</span><span class="fm">러시아 · 1965</span></li>
       <li><span class="fn">098</span><span class="ft">악마의 씨</span><span class="fm">로만 폴란스키 · 폴란드 · 1977</span></li>
-      <li><span class="fn">099</span><span class="ft">인 더 시티 오브 실비아</span><span class="fm">호세 루이 게린 · 스페인 프랑스 · 2007</span></li>
+      <li><span class="fn">099</span><span class="ft">인 더 시티 오브 실비아</span><span class="fm">호세 루이 게린 · 스페인 프랑스 · 2007</span></li>
       <li><span class="fn">100</span><span class="ft">오발탄</span><span class="fm">유현목 · 한국 · 1960</span></li>
     </ol>
-    <p class="f100-note">강연 슬라이드 〈예술이 너희를 자유케 하리라〉 2026 추가(33장) 29~33번의 표기를 그대로 옮겼다. 괄호·국가명·연도 표기도 슬라이드에 적힌 그대로다.</p>
+    <p class="f100-note">강연 슬라이드 〈예술이 너희를 자유케 하리라〉 2026 추가(33장) 29~33번의 표기를 그대로 옮겼다.</p><p class="f100-note">괄호·국가명·연도 표기도 슬라이드에 적힌 그대로다.</p>
   </div>
 </section>
-<div class="wrap"><p class="top-link"><a href="#top">↑ 맨 위로 — 강연 · 초청 처음으로</a></p></div>
+<div class="wrap"><p class="top-link"><a href="#top">↑ 맨 위로 — 강연 · 초청 처음으로</a></p></div>
 </main>
 <footer>
   <div class="wrap">
@@ -1301,7 +1314,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <span>© 2026 민병훈 · Min Byung-hun</span>
       <span>제주, 대한민국</span>
     </div>
-    <p>강연 © 민병훈. 이 페이지는 2026년 12월 20일 기준으로 정리했다. 사진은 연세대학교 RC교육원 특강 포스터를 제외하고 감독이 찍은 것이다.</p>
+    <p>강연 © 민병훈.</p><p>이 페이지는 2026년 12월 20일 기준으로 정리했다.</p><p>사진은 연세대학교 RC교육원 특강 포스터를 제외하고 감독이 찍은 것이다.</p>
   </div>
 </footer>
 <script>
