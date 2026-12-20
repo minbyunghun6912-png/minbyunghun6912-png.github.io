@@ -664,9 +664,29 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
 }
 
 
+/* ---- Hero: 에디토리얼 디프티크 — 유수암 작업실(가로 배경) + 서재 앞 초상(세로 프레임 카드) */
 .lec-cover{min-height:clamp(24rem, 62vh, 34rem); min-height:clamp(24rem, 62svh, 34rem)}
 @media (min-width:760px){ .lec-cover{min-height:clamp(30rem, 72vh, 44rem); min-height:clamp(30rem, 72svh, 44rem)} }
-.lec-cover .cover-fig img{object-position:50% 46%}
+.lec-cover .cover-fig img{object-position:38% 42%}
+.lec-cover::before{
+  background:
+    linear-gradient(to right, rgba(13,14,16,.90) 0%, rgba(13,14,16,.74) 32%, rgba(13,14,16,.40) 56%, rgba(13,14,16,.24) 78%, rgba(13,14,16,.40) 100%),
+    linear-gradient(to top, rgba(13,14,16,.92) 0%, rgba(13,14,16,.52) 18%, rgba(13,14,16,.12) 44%, rgba(13,14,16,0) 62%),
+    radial-gradient(120% 95% at 40% 42%, rgba(13,14,16,0) 46%, rgba(13,14,16,.42) 100%);
+}
+.lec-cover .cover-in.lec-cover-in{display:grid; grid-template-columns:minmax(0,1fr); gap:1.5rem; align-items:end; align-content:end}
+.lec-hero-copy{min-width:0}
+.lec-hero-portrait{margin:0; min-width:0; width:min(100%, 17rem); justify-self:start}
+.lec-hero-portrait img{display:block; width:100%; height:auto; aspect-ratio:842/1123; object-fit:cover; border-radius:2px;
+  box-shadow:0 0 0 1px rgba(236,233,225,.22), 0 28px 60px -26px rgba(0,0,0,.95)}
+.lec-hero-portrait figcaption{margin-top:.5rem; font-family:var(--sans); font-size:.64rem; letter-spacing:.05em; color:rgba(236,233,225,.66)}
+@media (min-width:900px){
+  .lec-cover .cover-in.lec-cover-in{grid-template-columns:minmax(0,1fr) clamp(14rem, 21vw, 18.5rem); gap:clamp(1.6rem, 4vw, 3.6rem)}
+  .lec-hero-portrait{width:100%; justify-self:end}
+}
+/* ---- 연세대 RC 특강 갤러리: 마지막 컷은 두 칸 폭 */
+.duo figure.is-wide{grid-column:1/-1}
+.duo figure.is-wide img{aspect-ratio:2/1; object-position:50% 46%}
 
 </style>
 </head>
@@ -692,16 +712,22 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
 </header>
 <main id="main">
 <nav class="crumbs" aria-label="위치"><ol><li><a href="/">홈</a></li><li aria-current="page">강연 · 초청</li></ol></nav>
-<section class="hero" aria-labelledby="hero-h">
+<section class="hero lec-hero" aria-labelledby="hero-h">
   <div class="cover lec-cover">
-    <figure class="cover-fig">
-      <img src="/assets/arc-field-telephoto-20241209.jpg" width="1400" height="647" alt="제주 들판에서 삼각대에 받친 망원 카메라로 빛을 잡는 민병훈 감독의 뒷모습." fetchpriority="high" decoding="async">
+    <figure class="cover-fig lec-bg">
+      <img src="/assets/arc-studio-8channel-20241110.jpg" width="1400" height="647" alt="2024년 11월 10일, 유수암 작업실 복층에서 내려다본 8채널 모니터와 빈티지 TV 설치." fetchpriority="high" decoding="async">
     </figure>
-    <div class="wrap cover-in">
-      <p class="kicker">강연 · 초청 · 2026</p>
-      <h1 id="hero-h">강연 · 초청</h1>
-      <p class="hero-sub">Lectures &amp; Invitations · 민병훈 감독</p>
-      <p class="hero-credit">사진 민병훈.</p>
+    <div class="wrap cover-in lec-cover-in">
+      <div class="lec-hero-copy">
+        <p class="kicker">강연 · 초청 · 2026</p>
+        <h1 id="hero-h">강연 · 초청</h1>
+        <p class="hero-sub">Lectures &amp; Invitations · 민병훈 감독</p>
+        <p class="hero-credit">사진 민병훈.</p>
+      </div>
+      <figure class="lec-hero-portrait">
+        <img src="/assets/lecture-hero-portrait.jpg" width="842" height="1123" alt="서재 앞에서 카메라를 바라보며 미소 짓는 민병훈 감독의 클로즈업 초상. 검은 테 안경과 검은 터틀넥." decoding="async">
+        <figcaption>서재 앞, 2026.</figcaption>
+      </figure>
     </div>
   </div>
   <div class="wrap hero-in">
@@ -822,6 +848,18 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <figure>
         <img src="/assets/lecture-yonsei-stage-wide.jpg" width="1600" height="742" alt="연세대학교 RC 특강 무대에서 스크린을 가리키는 민병훈 감독." loading="lazy" decoding="async">
         <figcaption>스크린을 가리키며. 2026. 9. 30. 사진 민병훈.</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/lecture-yonsei-jacket.jpg" width="1400" height="933" alt="연세대학교 RC 특강을 마치고 연대 점퍼를 입은 채 기념품을 들고 학생들과 기념사진을 찍는 민병훈 감독." loading="lazy" decoding="async">
+        <figcaption>연세대학교 RC 특강 — 연대 점퍼를 입고 학생들과 기념사진. 2026. 9. 30. 사진 민병훈.</figcaption>
+      </figure>
+      <figure>
+        <img src="/assets/lecture-yonsei-hall.jpg" width="1400" height="933" alt="학생들로 가득 찬 연세대학교 RC 특강 대강당 — 객석 뒷모습과 무대, 화면에는 민병훈 감독의 프로필이 떠 있다." loading="lazy" decoding="async">
+        <figcaption>학생들로 가득 찬 대강당 — ‘Residential College 특강’ 현수막 아래, 화면에 소개된 감독. 2026. 9. 30. 사진 민병훈.</figcaption>
+      </figure>
+      <figure class="is-wide">
+        <img src="/assets/lecture-yonsei-students.jpg" width="1400" height="933" alt="무대 앞 학생들의 뒷모습 너머로 스크린을 가리키는 민병훈 감독." loading="lazy" decoding="async">
+        <figcaption>스크린을 가리키며 — 무대 앞 학생들의 뒷모습과 함께. 2026. 9. 30. 사진 민병훈.</figcaption>
       </figure>
     </div>
   </div>
