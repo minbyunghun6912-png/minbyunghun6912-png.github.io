@@ -2226,10 +2226,12 @@ p, blockquote, figcaption{text-wrap:pretty}
 .ip-title{margin:.4rem 0 0; font-family:var(--serif); font-weight:600; font-size:clamp(1.35rem,2.6vw,1.75rem); line-height:1.35; letter-spacing:.005em}
 .ip-title .ip-by{display:block; margin-top:.35rem; font-family:var(--sans); font-weight:400; font-size:.72rem; letter-spacing:.04em; color:var(--ink-3)}
 .ip-desc{margin:.85rem 0 0; font-size:.93rem; line-height:1.82; color:var(--ink-2)}
-.ip-quote{margin:1rem 0 0; padding:.05rem 0 .05rem .9rem; border-left:2px solid var(--tung-dim); font-family:var(--serif); font-size:.86rem; line-height:1.8; color:var(--ink-2)}
-.ip-quote p{margin:0 0 .5rem}
-.ip-quote p:last-of-type{margin-bottom:0}
-.ip-quote cite{display:block; margin-top:.6rem; font-family:var(--sans); font-style:normal; font-size:.64rem; letter-spacing:.04em; color:var(--ink-3)}
+.ip-essay{margin:1.5rem 0 0; padding:clamp(1.2rem,2.6vw,1.9rem) clamp(1.2rem,3vw,2rem); border:1px solid var(--rule); border-left:3px solid var(--tung-dim); background:var(--panel); border-radius:2px}
+.ip-essay-k{margin:0 0 .8rem; font-family:var(--sans); font-size:.66rem; letter-spacing:.14em; text-transform:uppercase; color:var(--tung-dim)}
+.ip-essay-body p{margin:0 0 .7rem; font-family:var(--serif); font-size:.98rem; line-height:1.85; color:var(--ink-2)}
+.ip-essay-body p:last-child{margin-bottom:0}
+.ip-essay cite{display:block; margin-top:.85rem; font-family:var(--sans); font-style:normal; font-size:.68rem; letter-spacing:.04em; color:var(--ink-3)}
+@media (min-width:900px){.ip-essay-body{column-count:2; column-gap:2.8rem}}
 .ip-stillcap{margin:.85rem 0 0; padding-top:.7rem; border-top:1px solid var(--rule-soft); font-family:var(--sans); font-size:.64rem; line-height:1.6; color:var(--ink-3)}
 .ip-line{list-style:none; margin:0 0 1.1rem; padding:0; display:grid; grid-template-columns:1fr; gap:.5rem}
 @media (min-width:760px){ .ip-line{grid-template-columns:repeat(3,minmax(0,1fr)); gap:0} }
@@ -3437,14 +3439,6 @@ p, blockquote, figcaption{text-wrap:pretty}
           <p class="ip-desc t" lang="ko">사진작가 송영숙을 카메라로 따라간 장편 다큐멘터리. 2026년 촬영을 시작해 2029년 완성을 목표로 만들고 있다. 위 두 컷은 2027년 달력에 실린 사진으로, 오랜 시간이 축적된 공간을 사랑한다는 문장과 삶과 죽음이 그러하듯 가버린 대상은 돌아오지 않는다는 문장이 사진 위에 놓여 있다. 같은 달력의 9월에는 “진정한 예술은 목적도 의도도 없습니다.”, 12월에는 “자연은 고유한 내면을 가지고 있습니다. 대상에 나를 투사하면 저 편의 또 다른 내가 보입니다.”라는 문장이 놓여 있다.</p>
           <p class="ip-desc t" lang="en">A feature documentary that follows the photographer Song Young-sook with the camera. Filming began in 2026 and is aiming for completion in 2029. The two stills are photographs from a 2027 calendar, each carrying a sentence: on loving a space where a long time has gathered, and on how what has gone does not return, as with life and death. In the same calendar, September carries the sentence “True art has neither purpose nor intention,” and December: “Nature has an inward life of its own. Project myself onto a thing, and there on the other side is another me.”</p>
           <p class="ip-stillcap"><span class="t" lang="ko">2027년 달력 5월 · 4월에서. 감독 본인 소장 · 제공.</span><span class="t" lang="en">From the 2027 calendar (May, April). Director’s own collection.</span></p>
-          <blockquote class="ip-quote">
-            <p><span class="t" lang="ko">시대가 급할수록 느린 생각은 더 귀해지고, 세상이 소란스러울수록 조용한 지성은 더 큰 울림을 갖습니다.</span><span class="t" lang="en">The faster the age, the more precious slow thought becomes; the noisier the world, the greater the resonance of a quiet intelligence.</span></p>
-            <p><span class="t" lang="ko">송영숙의 삶 속에서 “단독자의 삶”을 보았습니다. 이는 단순한 미화가 아닙니다. 한국 사회가 너무 예술조차 성과와 유행의 언어로 재단되는 오늘, 끝까지 자기의 사유를 지키며 살아가는 한 인간의 모습이야말로 영화적 진실이 될 수 있습니다.</span><span class="t" lang="en">In Song Young-sook’s life I saw “the life of the single individual.” This is no mere idealization. In a Korea where even art is all too readily measured in the language of achievement and fashion, the figure of a person who keeps her own thought to the end may itself become a cinematic truth.</span></p>
-            <p><span class="t" lang="ko">이번 영화는 사진과 영화의 만남이 미학적 성취로 이룰 수 있기를 바랍니다.</span><span class="t" lang="en">I hope this film will let the meeting of photography and cinema come to an aesthetic achievement.</span></p>
-            <p><span class="t" lang="ko">누구나 늙어갑니다. 늙어가는 시간 속에서 새로운 예술을 준비하는 모습은 또 다른 ‘사유의 존엄’입니다.</span><span class="t" lang="en">Everyone grows old. To prepare new art within the time of growing old is another “dignity of thought.”</span></p>
-            <p><span class="t" lang="ko">숭고하고도 고독한 예술의 숨결이 한 사람의 삶을 넘어 ‘길 위에서’ 편하게 안착하기를 소망합니다.</span><span class="t" lang="en">I hope the breath of a sublime and solitary art will pass beyond one person’s life and come to rest, comfortably, in On the Road.</span></p>
-            <cite><span class="t" lang="ko">— 민병훈, 〈길 위에서〉 감독의 글</span><span class="t" lang="en">— Min Byung-hun, a note on On the Road</span></cite>
-          </blockquote>
         </div>
       </article>
       <article class="ip-film">
@@ -3460,6 +3454,20 @@ p, blockquote, figcaption{text-wrap:pretty}
           <p class="ip-stillcap"><span class="t" lang="ko">말레이시아 로케이션 — 숲길과 대나무 터널. 감독 제공 · 영상 프레임.</span><span class="t" lang="en">Malaysian location — a forest path and a tunnel of bamboo. Courtesy of the director · video frame.</span></p>
         </div>
       </article>
+    </div>
+
+    <div class="ip-essay">
+      <p class="ip-essay-k"><span class="t" lang="ko">〈길 위에서〉에 부쳐 — 감독의 글</span><span class="t" lang="en">On the Road — A Note by the Director</span></p>
+      <div class="ip-essay-body">
+        <p><span class="t" lang="ko">시대가 급할수록 느린 생각은 더 귀해지고, 세상이 소란스러울수록 조용한 지성은 더 큰 울림을 갖습니다.</span><span class="t" lang="en">The faster the age, the more precious slow thought becomes; the noisier the world, the greater the resonance of a quiet intelligence.</span></p>
+        <p><span class="t" lang="ko">송영숙의 삶 속에서 “단독자의 삶”을 보았습니다. 이는 단순한 미화가 아닙니다. 한국 사회가 너무 예술조차 성과와 유행의 언어로 재단되는 오늘, 끝까지 자기의 사유를 지키며 살아가는 한 인간의 모습이야말로 영화적 진실이 될 수 있습니다.</span><span class="t" lang="en">In Song Young-sook’s life I saw “the life of the single individual.” This is no mere idealization. In a Korea where even art is all too readily measured in the language of achievement and fashion, the figure of a person who keeps her own thought to the end may itself become a cinematic truth.</span></p>
+        <p><span class="t" lang="ko">송영숙의 삶은 말로만 예술을 외치지 않았습니다.</span><span class="t" lang="en">Song Young-sook’s life did not merely proclaim art in words.</span></p>
+        <p><span class="t" lang="ko">그는 오래된 카메라와 늙어가는 몸, 끝내 아쉬운 병든 남편을 돌보는 시간 속에서도 한 인간이 자기 철학과 예술이 얼마나 오래 일치하며 살 수 있는지를 보여주었습니다.</span><span class="t" lang="en">Through her old camera, her aging body, and the time given to caring for her ailing husband — a care she holds to the end — she has shown how long a person can live in accord with her own philosophy and art.</span></p>
+        <p><span class="t" lang="ko">‘길 위에서’ 작품은 철학적 성찰과 독창적 접근 방식이 중요합니다. 한국 다큐영화는 흔히 방송 장르나 상업다큐의 틀로 규정되지만, 이번 영화는 사진과 영화의 만남이 미학적 성취로 이룰 수 있기를 바랍니다.</span><span class="t" lang="en">For On the Road, philosophical reflection and an original approach are what matter. Korean documentary is often defined by the frames of broadcast genre or commercial documentary; I hope this film will let the meeting of photography and cinema come to an aesthetic achievement.</span></p>
+        <p><span class="t" lang="ko">누구나 늙어갑니다. 늙어가는 시간 속에서 새로운 예술을 준비하는 모습은 또 다른 ‘사유의 존엄’입니다.</span><span class="t" lang="en">Everyone grows old. To prepare new art within the time of growing old is another “dignity of thought.”</span></p>
+        <p><span class="t" lang="ko">숭고하고도 고독한 예술의 숨결이 한 사람의 삶을 넘어 ‘길 위에서’ 편하게 안착하기를 소망합니다.</span><span class="t" lang="en">I hope the breath of a sublime and solitary art will pass beyond one person’s life and come to rest, comfortably, in On the Road.</span></p>
+      </div>
+      <cite><span class="t" lang="ko">— 민병훈, 〈길 위에서〉 감독의 글, 2026</span><span class="t" lang="en">— Min Byung-hun, a note on On the Road, 2026</span></cite>
     </div>
 
     <p class="ip-part"><b>B</b> <span class="ip-part-t"><span class="t" lang="ko">〈멸(滅)〉 3부작 미디어아트</span><span class="t" lang="en">The 滅 trilogy of media art</span></span> <span class="ip-part-y">2026—2028</span></p>
