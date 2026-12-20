@@ -119,6 +119,13 @@
    "blogPost": [
     {
      "@type": "BlogPosting",
+     "@id": "https://minbyunghun6912-png.github.io/journal/p12/#article",
+     "url": "https://minbyunghun6912-png.github.io/journal/p12/",
+     "headline": "〈하귀포구 바닷가 카페 2층에서 우연히 만난 시우의 책〉",
+     "datePublished": "2026-12-20"
+    },
+    {
+     "@type": "BlogPosting",
      "@id": "https://minbyunghun6912-png.github.io/journal/p11/#article",
      "url": "https://minbyunghun6912-png.github.io/journal/p11/",
      "headline": "〈열네 살 소년 시인 민시우의 3부작 — 《약속》, 《고마워》, 그리고 《나를 눈뜨게 한 순간》〉",
@@ -2695,6 +2702,16 @@ p, blockquote, figcaption{text-wrap:pretty}
 
     <ul class="posts" id="posts">
       <li data-cat="letter">
+        <a class="post-open" href="./journal/p12/" data-post="p12">
+          <span class="pc-thumb" aria-hidden="true"><img src="./assets/siwoo-book-01-promise.jpg" width="640" height="480" alt="블로그 글 — 〈하귀포구 바닷가 카페 2층에서 우연히 만난 시우의 책〉" loading="lazy" style="object-position:center 15%"></span>
+          <span class="pc-date">2026. 12. 20</span>
+          <span class="pc-cat"><span class="t" lang="ko">편지 · 감상</span><span class="t" lang="en">Letters</span></span>
+          <span class="pc-title"><span class="t" lang="ko">〈하귀포구 바닷가 카페 2층에서 우연히 만난 시우의 책〉</span><span class="t" lang="en">Siwoo’s books, met by chance on the second floor of a seaside café in Hagwi Port</span></span>
+          <span class="pc-dek"><span class="t" lang="ko">거창한 진열도 없이, 수채화 두 점 앞 작은 자리에 놓여 있던 시집 두 권. 동네 바닷가 카페 2층에서 우연히 만났다.</span><span class="t" lang="en">No grand display — just two poetry collections set before two watercolours, found by chance on the second floor of a neighbourhood café by the sea.</span></span>
+          <span class="pm" aria-hidden="true"></span>
+        </a>
+      </li>
+      <li data-cat="letter">
         <a class="post-open" href="./journal/p11/" data-post="p11">
           <span class="pc-thumb" aria-hidden="true"><img src="./assets/blog-th-p11.jpg" width="640" height="480" alt="블로그 글 — 〈열네 살 소년 시인 민시우의 3부작 — 《약속》, 《고마워》, 그리고 《나를 눈뜨게 한 순간》〉" loading="lazy"></span>
           <span class="pc-date">2026. 12. 19</span>
@@ -3406,6 +3423,7 @@ p, blockquote, figcaption{text-wrap:pretty}
       var btn = ev.target.closest('.post-open');
       if (!btn) return;
       if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey || ev.button !== 0) return;
+      if (!readerBody.querySelector('[data-post="' + btn.getAttribute('data-post') + '"]')) return; /* no in-page copy: follow the link to its own page */
       ev.preventDefault();
       openPost(btn);
     });
