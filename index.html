@@ -2251,6 +2251,9 @@ p, blockquote, figcaption{text-wrap:pretty}
 .ip-tr{display:flex; flex-direction:column; border:1px solid var(--rule); border-radius:2px; background:var(--panel); overflow:hidden; min-width:0}
 .ip-tr figure{margin:0; min-width:0}
 .ip-tr figure img{display:block; width:100%; aspect-ratio:16/10; object-fit:cover}
+.ip-tr .ip-tr-shots{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2px; background:var(--rule)}
+.ip-tr .ip-tr-shots figure{margin:0; min-width:0; background:#0b0c0d}
+.ip-tr .ip-tr-shots img{display:block; width:100%; height:100%; aspect-ratio:16/9; object-fit:cover}
 .ip-tr-body{padding:clamp(1.05rem,2.4vw,1.45rem); display:flex; flex-direction:column; flex:1; min-width:0}
 .ip-tr-k{margin:0; display:flex; justify-content:space-between; gap:.8rem; font-family:var(--sans); font-size:.66rem; letter-spacing:.14em; text-transform:uppercase; color:var(--tung-dim)}
 .ip-tr h3{margin:.45rem 0 0; font-family:var(--serif); font-weight:600; font-size:clamp(1.3rem,2.4vw,1.6rem); line-height:1.35}
@@ -3487,7 +3490,10 @@ p, blockquote, figcaption{text-wrap:pretty}
         </div>
       </li>
       <li class="ip-tr">
-        <div class="ip-tr-void"><b>2028</b><span><span class="t" lang="ko">예정</span><span class="t" lang="en">To come</span></span></div>
+        <div class="ip-tr-shots">
+          <figure><img src="./assets/bulmyeol-01.jpg" width="2048" height="1152" alt="《불멸》 스틸 — 짙은 숲 잎사귀 너머로 떠 있는 붉은 해." loading="lazy"></figure>
+          <figure><img src="./assets/bulmyeol-02.jpg" width="2048" height="1152" alt="《불멸》 스틸 — 붉은 해와 나뭇가지, 공기 중의 빛 알갱이." loading="lazy"></figure>
+        </div>
         <div class="ip-tr-body">
           <p class="ip-tr-k"><span class="t" lang="ko">3부</span><span class="t" lang="en">Part III</span><span><span class="t" lang="ko">2028 · 예정</span><span class="t" lang="en">2028 · planned</span></span></p>
           <h3><span class="t" lang="ko">《불멸》</span><span class="t" lang="en">Immortality</span> <em>2028</em></h3>
