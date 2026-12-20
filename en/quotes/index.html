@@ -248,45 +248,63 @@ button{font:inherit; color:inherit}
 .crumbs a:hover{color:var(--tung)}
 .crumbs li+li::before{content:"›"; margin-right:.35rem; opacity:.6}
 
-/* ---------------------------------------------------------------- 첫 화면 */
+/* ---------------------------------------------------------------- 첫 화면 — 노을 표지 */
 .hero{
   position:relative; isolation:isolate; overflow:hidden;
+  background:#0d0e10; color:#ece9e1;
   border-bottom:1px solid var(--rule-soft);
+}
+/* 표지: 제주 노을과 소나무 (홈페이지 대표 이미지) — 책 표지처럼 화면을 꽉 채운다 */
+.cover{
+  position:relative; isolation:isolate; overflow:hidden; display:flex;
+  min-height:clamp(23rem, 60vh, 32rem);
+  min-height:clamp(23rem, 60svh, 32rem);
+  background:#0d0e10;
+}
+@media (min-width:760px){
+  .cover{
+    min-height:clamp(30rem, 74vh, 46rem);
+    min-height:clamp(30rem, 74svh, 46rem);
+  }
+}
+.cover-fig{position:absolute; inset:0; z-index:-2; margin:0}
+.cover-fig img{width:100%; height:100%; object-fit:cover; object-position:50% 62%}
+.cover::before{
+  content:""; position:absolute; inset:0; z-index:-1; pointer-events:none;
   background:
-    radial-gradient(75% 120% at 88% -10%, rgba(200,168,120,.13), rgba(200,168,120,0) 58%),
-    linear-gradient(180deg, var(--ground-2), var(--ground) 78%);
+    radial-gradient(115% 85% at 50% 38%, rgba(13,14,16,0) 36%, rgba(13,14,16,.52) 100%),
+    linear-gradient(to top, #0d0e10 1%, rgba(13,14,16,.80) 22%, rgba(13,14,16,.26) 56%, rgba(13,14,16,.42) 100%);
 }
-@media (prefers-color-scheme: light){
-  .hero{background:
-    radial-gradient(75% 120% at 88% -10%, rgba(138,95,42,.10), rgba(138,95,42,0) 58%),
-    linear-gradient(180deg, var(--ground-2), var(--ground) 78%)}
+.cover-in{
+  position:relative; display:flex; flex-direction:column; justify-content:flex-end; width:100%;
+  padding-top:clamp(3rem, 13vw, 7rem);
+  padding-bottom:clamp(1.6rem, 4vw, 2.6rem);
+  text-shadow:0 2px 30px rgba(0,0,0,.45);
 }
-.hero::before{
-  content:"\201C";
-  position:absolute; right:2.5%; top:-4%; z-index:-1;
-  font-family:var(--display); font-size:clamp(11rem, 28vw, 26rem); line-height:1;
-  color:var(--tung); opacity:.08; pointer-events:none;
-}
-@media (max-width:760px){ .hero::before{display:none} }
-.hero-in{padding-top:clamp(2.6rem, 7.5vw, 5.6rem); padding-bottom:clamp(2.6rem, 7vw, 5rem)}
-.hero-grid{display:grid; gap:2rem}
+.hero-in{padding-top:clamp(1.5rem, 3.6vw, 2.3rem); padding-bottom:clamp(1.7rem, 4vw, 2.6rem)}
+.hero-grid{display:grid; gap:1.4rem}
 @media (min-width:900px){
-  .hero-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.9fr); align-items:end; gap:3rem}
-  .hero-side{padding-bottom:.35rem}
+  .hero-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr); align-items:center; gap:3rem}
+  .hero-side{justify-self:end}
 }
 .kicker{
   font-family:var(--sans); font-size:.7rem; letter-spacing:.24em;
   text-transform:uppercase; color:var(--tung-dim); margin:0 0 .7rem;
 }
+.hero .kicker{color:#e8cfa4}
 .hero h1{
   margin:.2rem 0 0; font-family:var(--serif); font-weight:600;
-  font-size:clamp(2.25rem, 7.2vw, 4.8rem); line-height:1.12; letter-spacing:.005em;
+  font-size:clamp(2.3rem, 7.4vw, 5.1rem); line-height:1.1; letter-spacing:.005em;
   text-wrap:balance;
 }
 html[lang="en"] .hero h1{font-family:var(--display); font-weight:400; letter-spacing:.01em}
 .hero-sub{
   margin:1rem 0 0; font-family:var(--sans); font-size:clamp(.76rem, 1.5vw, .92rem);
-  letter-spacing:.24em; color:var(--tung); text-transform:uppercase;
+  letter-spacing:.24em; color:#e6cfa6; text-transform:uppercase;
+}
+.hero-credit{
+  margin:.9rem 0 0; font-family:var(--sans); font-size:.68rem; letter-spacing:.05em;
+  color:rgba(236,233,225,.72); text-shadow:0 1px 12px rgba(0,0,0,.5);
 }
 .hero-rule{
   width:min(22rem, 70%); height:1px; margin:0 0 1.3rem;
@@ -294,11 +312,13 @@ html[lang="en"] .hero h1{font-family:var(--display); font-weight:400; letter-spa
 }
 .hero-quote{
   margin:0; max-width:26em; font-family:var(--serif);
-  font-size:clamp(1.16rem, 2.8vw, 1.5rem); line-height:1.66; color:var(--ink);
+  font-size:clamp(1.2rem, 2.8vw, 1.6rem); line-height:1.62; color:#f4f0e7;
   text-wrap:pretty;
 }
-.hero-cap{margin:.7rem 0 0; font-family:var(--sans); font-size:.7rem; letter-spacing:.04em; color:var(--ink-3)}
-.hero-dl{margin:1.5rem 0 0}
+.hero-cap{margin:.7rem 0 0; font-family:var(--sans); font-size:.7rem; letter-spacing:.04em; color:#b6ada0}
+.hero-dl{margin:0}
+.hero .dlbtn{color:#e8cfa4; border-color:rgba(200,168,120,.6); background:rgba(200,168,120,.10)}
+.hero .dlbtn:hover,.hero .dlbtn:focus-visible{background:var(--tung); border-color:var(--tung); color:#0d0e10}
 
 /* ---------------------------------------------------------------- 내려받기 버튼 */
 .dlbtn{
@@ -498,17 +518,25 @@ p, blockquote{text-wrap:pretty}
 <main id="main">
 <nav class="crumbs" aria-label="Location"><ol><li><a href="/en/">Home</a></li><li aria-current="page">Collected Sentences</li></ol></nav>
 <section class="hero" aria-labelledby="hero-h">
+  <div class="cover">
+    <figure class="cover-fig">
+      <img src="/assets/hero-dissolution-sunset.jpg" width="1200" height="675" alt="A red sunset over the sea in Jeju at dusk, with a pine silhouette" fetchpriority="high" decoding="async">
+    </figure>
+    <div class="wrap cover-in">
+      <p class="kicker">Collected Sentences · 2026</p>
+      <h1 id="hero-h">Collected Sentences</h1>
+      <p class="hero-sub">Byunghun Min · 229 sentences</p>
+      <p class="hero-credit">Photograph by Byunghun Min.</p>
+    </div>
+  </div>
   <div class="wrap hero-in">
     <div class="hero-grid">
       <div class="hero-lead">
-        <p class="kicker">Collected Sentences · 2026</p>
-        <h1 id="hero-h">Collected Sentences</h1>
-        <p class="hero-sub">Byunghun Min · 229 sentences</p>
-      </div>
-      <div class="hero-side">
         <div class="hero-rule" aria-hidden="true"></div>
         <p class="hero-quote">If vanishing were the end,<br>I would never have picked up a camera.</p>
         <p class="hero-cap">— “Statement,” official website</p>
+      </div>
+      <div class="hero-side">
         <p class="hero-dl"><a class="dlbtn" href="/assets/MinByunghun_Quotes_2026-12-20.pdf" download><span class="dlbtn-t">Download the collection (PDF) <span class="dlbtn-arrow" aria-hidden="true">↓</span></span><span class="dlbtn-s">PDF · 229 sentences · Korean edition</span></a></p>
       </div>
     </div>
