@@ -210,7 +210,7 @@
   --tung:#c8a878;
   --tung-dim:#a68a63;
   --scrim:rgba(13,14,16,.92);
-  --pad:clamp(1.15rem, 5vw, 3.25rem);
+  --pad:clamp(1.45rem, 5vw + .3rem, 3.25rem);
   --measure:33em;
   --sans:"Pretendard", system-ui, -apple-system, "Segoe UI", sans-serif;
   --serif:"Hahmlet", "Bodoni Moda", Georgia, serif;
@@ -905,6 +905,11 @@ html{word-break:keep-all; overflow-wrap:break-word}
 body, :lang(ko), h1, h2, h3, h4, blockquote, figcaption, .lead, .desc, .meta, .hero-quote, .chr-p, .chr-h4, .rec dt, .rec dd, .pe-blurb, .pe-quote, .pn-desc, .pb-sub{word-break:keep-all; overflow-wrap:break-word}
 h1, h2, h3, h4, .lead, .hero-quote{text-wrap:balance}
 p, blockquote, figcaption{text-wrap:pretty}
+
+/* ---------------------------------------------------------------- 모바일 우측 여백 보완 (2026-12-20) */
+@media (max-width:560px){
+  .film-body{grid-template-columns:minmax(0,1fr); padding-right:.3rem}
+}
 </style>
 <style>
 /* ---- 언어별 URL 링크 (2026-12-19) ---- */
