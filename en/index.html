@@ -2193,6 +2193,15 @@ p, blockquote, figcaption{text-wrap:pretty}
 @media (max-width:560px){
   .film-body{grid-template-columns:minmax(0,1fr); padding-right:.3rem}
 }
+/* ---------------------------------------------------------------- 문장집 안내 (2026-12-20) */
+.qcall{display:grid; gap:.9rem; margin:clamp(2rem,4.5vw,3rem) 0 0; padding:clamp(1.15rem,2.8vw,1.7rem); border:1px solid var(--rule); border-radius:2px; background:var(--panel)}
+@media (min-width:760px){ .qcall{grid-template-columns:minmax(0,1fr) auto; align-items:center; gap:.5rem 2rem} }
+.qcall-k{margin:0 0 .45rem; font-family:var(--sans); font-size:.66rem; letter-spacing:.2em; text-transform:uppercase; color:var(--tung-dim)}
+.qcall-t{margin:0; font-family:var(--serif); font-weight:600; font-size:clamp(1.25rem,2.7vw,1.7rem); line-height:1.35; color:var(--ink); text-wrap:balance}
+.qcall-d{margin:.55rem 0 0; max-width:36em; font-size:.9rem; line-height:1.78; color:var(--ink-2); text-wrap:pretty}
+.qcall-a{margin:0}
+.qcall-a a{display:inline-flex; align-items:center; min-height:44px; font-family:var(--sans); font-size:.78rem; letter-spacing:.04em; color:var(--tung); text-decoration:none; white-space:nowrap}
+.qcall-a a:hover,.qcall-a a:focus-visible{text-decoration:underline; text-underline-offset:3px}
 </style>
 </head>
 <body id="top">
@@ -2210,6 +2219,8 @@ p, blockquote, figcaption{text-wrap:pretty}
       <a href="#journal"><span class="t" lang="ko">블로그</span><span class="t" lang="en">Blog</span></a>
       <a href="#poems"><span class="t" lang="ko">시우의 시</span><span class="t" lang="en">Poems</span></a>
       <a href="#chronicle"><span class="t" lang="ko">연대기</span><span class="t" lang="en">Chronicle</span></a>
+      <a class="t" lang="ko" href="/quotes/">문장집</a>
+      <a class="t" lang="en" href="/en/quotes/">Sentences</a>
       <a href="#contact"><span class="t" lang="ko">프레스 · 문의</span><span class="t" lang="en">Press &amp; Contact</span></a>
     </nav>
     <div class="lang" role="group" aria-label="Language"><a href="/" hreflang="ko" lang="ko">KR</a><a href="./" hreflang="en" lang="en" aria-current="page">EN</a></div>
@@ -2350,6 +2361,18 @@ p, blockquote, figcaption{text-wrap:pretty}
       <div><dt><span class="t" lang="ko">개인전</span><span class="t" lang="en">Solo shows</span></dt>
         <dd><span class="t" lang="ko">2021—2026, 여섯 번</span><span class="t" lang="en">Six, 2021—2026</span></dd></div>
     </dl>
+
+    <div class="qcall" id="quotes">
+      <div class="qcall-body">
+        <p class="qcall-k"><span class="t" lang="ko">문장집</span><span class="t" lang="en">Collected Sentences</span></p>
+        <p class="qcall-t"><span class="t" lang="ko">민병훈 감독 문장집 — 229개의 문장</span><span class="t" lang="en">Collected Sentences — Byunghun Min</span></p>
+        <p class="qcall-d"><span class="t" lang="ko">감독이 직접 쓴 글과 말에서 고른 229개의 문장을 여섯 장으로 묶었다. 영화·카메라·빛에서 시·짧은 단상까지, 번호와 출처를 달아 한 페이지에 실었다.</span><span class="t" lang="en">229 sentences chosen from what the director has written and said, in six chapters — from Film, Camera, Light to Poetry, Brief Reflections, numbered and sourced.</span></p>
+      </div>
+      <p class="qcall-a">
+        <a class="t" lang="ko" href="/quotes/">문장집 읽기 →</a>
+        <a class="t" lang="en" href="/en/quotes/">Read the collection →</a>
+      </p>
+    </div>
   </div>
 </section>
 
