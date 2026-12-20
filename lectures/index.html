@@ -72,7 +72,7 @@
      "name": "약속 시네마 토크 & 감독과의 대화 (GV)",
      "position": 3,
      "inLanguage": "ko",
-     "description": "아들의 시를 바탕으로, 아내를 잃은 뒤 아들과 제주에서 보낸 시간을 담은 다큐멘터리 〈약속〉(2023, 83분). 2023년 제28회 부산국제영화제 와이드앵글 다큐멘터리 쇼케이스에서 월드프리미어를 가졌고 그해 11월 1일 개봉했다. OTT와 온라인에는 공개하지 않았으며, 상영을 원하는 곳에 스크리너를 보낸다. 상영 뒤 감독이 직접 무대에 올라 관객과 이야기를 나눈다.",
+     "description": "아들의 시를 바탕으로, 아내를 잃은 뒤 아들과 제주에서 보낸 시간을 담은 다큐멘터리 〈약속〉(2023, 83분). 2023년 제28회 부산국제영화제 와이드앵글 다큐멘터리 쇼케이스에서 월드프리미어를 가졌고 그해 11월 1일 개봉했다. OTT와 온라인에는 공개하지 않았으며, 상영을 원하는 곳에 스크리너를 보낸다. 상영 뒤 감독이 직접 무대에 올라 관객과 이야기를 나눈다. 〈예술이 너희를 자유케 하리라〉 강연과 잇는 ‘영화 상영 + 강연’ 형식으로도 초청할 수 있다 — 2026년 8월 17일 호주 멜버른의 모나쉬대학교에서 이 방식으로 상영회와 강연이 함께 열렸다.",
      "creator": {
       "@id": "https://minbyunghun6912-png.github.io/#person"
      }
@@ -113,6 +113,30 @@
     "name": "Yonsei University Residential College"
    },
    "image": "https://minbyunghun6912-png.github.io/assets/lecture-yonsei-rc-poster.jpg"
+  },
+  {
+   "@type": "Event",
+   "name": "〈예술이 너희를 자유케 하리라〉 강연 · 〈약속〉 상영회 — 모나쉬대학교, 호주 멜버른",
+   "startDate": "2026-08-17",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "location": {
+    "@type": "Place",
+    "name": "Monash University, Melbourne",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Melbourne",
+     "addressCountry": "AU"
+    }
+   },
+   "performer": {
+    "@id": "https://minbyunghun6912-png.github.io/#person"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Monash University"
+   },
+   "sameAs": "https://youtu.be/D6X_RNku05s"
   },
   {
    "@type": "BreadcrumbList",
@@ -663,6 +687,30 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
   .duo img{aspect-ratio:3/2.05}
 }
 
+/* ---- 초청 사례 · 강연 현장 (2026-12-20) — 연세대 RC 특강과 모나쉬대학교 〈약속〉 상영 + 강연 */
+.cases{display:grid; gap:1.1rem; margin:clamp(1.4rem,3vw,2rem) 0 0}
+@media (min-width:820px){ .cases{grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.2rem} }
+.case{border:1px solid var(--rule); border-radius:2px; background:var(--panel); overflow:hidden; display:flex; flex-direction:column; min-width:0}
+.case-thumb{position:relative; display:block; aspect-ratio:16/9; background:#0d0e10; overflow:hidden; text-decoration:none}
+.case-thumb img{width:100%; height:100%; object-fit:cover; display:block}
+.case-play{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none}
+.case-play::before{content:""; width:clamp(46px,6.4vw,60px); height:clamp(46px,6.4vw,60px); border-radius:50%; border:1px solid rgba(236,233,225,.85); background:rgba(13,14,16,.55)}
+.case-play::after{content:""; position:absolute; margin-left:4px; border-style:solid; border-width:9px 0 9px 15px; border-color:transparent transparent transparent #ece9e1}
+.case-dur{position:absolute; right:.6rem; bottom:.55rem; padding:.1rem .45rem; border-radius:2px; background:rgba(13,14,16,.78); font-family:var(--sans); font-size:.68rem; letter-spacing:.04em; color:#ece9e1}
+.case-body{padding:clamp(.95rem,2.2vw,1.35rem) clamp(1rem,2.4vw,1.5rem) clamp(1.05rem,2.4vw,1.45rem); display:flex; flex-direction:column; flex:1; min-width:0}
+.case-k{margin:0; font-family:var(--sans); font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--tung-dim)}
+.case h3{margin:.4rem 0 0; font-family:var(--serif); font-weight:600; font-size:clamp(1.22rem,2.3vw,1.52rem); line-height:1.4; letter-spacing:.005em; text-wrap:balance}
+.case-place{margin:.35rem 0 0; font-family:var(--sans); font-size:.7rem; line-height:1.6; letter-spacing:.03em; color:var(--ink-3)}
+.case-d{margin:.75rem 0 0; font-size:.92rem; line-height:1.82; color:var(--ink-2); flex:1}
+.case-cta{margin:.95rem 0 0}
+.case-cta a{font-family:var(--sans); font-size:.76rem; letter-spacing:.03em; color:var(--tung); text-decoration:none; border-bottom:1px solid var(--tung-dim)}
+.case-cta a:hover,.case-cta a:focus-visible{color:var(--ink); border-color:var(--ink)}
+.rec-list div span a{color:var(--tung); text-decoration:none; border-bottom:1px solid var(--tung-dim)}
+.rec-list div span a:hover{color:var(--ink); border-color:var(--ink)}
+.fmt-case{margin:.8rem 0 0; padding-top:.7rem; border-top:1px solid var(--rule-soft); font-family:var(--sans); font-size:.69rem; line-height:1.65; color:var(--ink-3)}
+.fmt-case a{color:var(--tung); text-decoration:none; border-bottom:1px solid var(--tung-dim)}
+.fmt-case a:hover,.fmt-case a:focus-visible{color:var(--ink); border-color:var(--ink)}
+
 
 /* ---- Hero: 에디토리얼 디프티크 — 유수암 작업실(가로 배경) + 서재 앞 초상(세로 프레임 카드) */
 .lec-cover{min-height:clamp(24rem, 62vh, 34rem); min-height:clamp(24rem, 62svh, 34rem)}
@@ -751,9 +799,9 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
     </div>
     <div class="intro-grid">
       <div class="prose">
-        <p>민병훈 감독은 영화감독이자 미디어아티스트다. 1998년 데뷔작 〈벌이 날다〉 이래 영화와 영상 설치 작업을 이어 왔고, 2002년부터 한서대학교 영화·영상학과 교수로 재직 중이다. 2026년에는 쿠알라룸푸르의 선웨이대학교, 인도의 AAFT 미디어·아츠 대학교, 말레이시아의 테일러스대학교와 헬프대학교, 모나쉬대학교에서 특강과 상영, 대화를 이어 왔다.</p>
-        <p>2026년 9월 30일에는 연세대학교 국제캠퍼스에서 2026-2학기 제1회 RC 특강 〈예술이 너희를 자유케 하리라〉를 열었다. 예술이란 무엇인가, 영화란 무엇인가 — 그리고 〈약속〉 — 에서 출발해 전시와 치유, 추천 영화 100편까지 이어지는 33장의 슬라이드와 세 편의 영상이, 이제 대학과 기관, 기업과 공동체의 강연으로 다시 초청받고 있다.</p>
-        <p>단독 특강, 영화 상영 뒤 감독과의 대화, 전시 연계 아티스트 토크, 소규모 살롱까지. 초청 기관의 자리와 청중에 맞춰 이야기의 결을 달리한다.</p>
+        <p>민병훈 감독은 영화감독이자 미디어아티스트다. 1998년 데뷔작 〈벌이 날다〉 이래 영화와 영상 설치 작업을 이어 왔고, 2002년부터 한서대학교 영화·영상학과 교수로 재직 중이다. 2026년에는 쿠알라룸푸르의 선웨이대학교, 인도의 AAFT 미디어·아츠 대학교, 말레이시아의 테일러스대학교·헬프대학교·모나쉬대학교 말레이시아 캠퍼스, 그리고 호주 멜버른의 모나쉬대학교에서 특강과 상영, 대화를 이어 왔다.</p>
+        <p>2026년 8월 17일에는 호주 멜버른의 모나쉬대학교에서 〈약속〉 상영회와 〈예술이 너희를 자유케 하리라〉 강연을 한 자리에서 열었다. 9월 30일에는 연세대학교 국제캠퍼스에서 2026-2학기 제1회 RC 특강 〈예술이 너희를 자유케 하리라〉를 열었다. 예술이란 무엇인가, 영화란 무엇인가 — 그리고 〈약속〉 — 에서 출발해 전시와 치유, 추천 영화 100편까지 이어지는 33장의 슬라이드와 세 편의 영상이, 이제 대학과 기관, 기업과 공동체의 강연으로 다시 초청받고 있다.</p>
+        <p>단독 특강, 영화 상영 뒤 감독과의 대화, 영화 상영과 잇는 강연, 전시 연계 아티스트 토크, 소규모 살롱까지. 초청 기관의 자리와 청중에 맞춰 이야기의 결을 달리한다.</p>
       </div>
       <aside class="dlcard" aria-label="한눈에 보기">
         <p class="dlcard-k">한눈에 보기</p>
@@ -773,7 +821,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <p class="kicker">시그니처 강연</p>
       <h2 id="sig-h">〈예술이 너희를 자유케 하리라〉</h2>
       <p class="sub-en" lang="en">Art Will Set You Free</p>
-      <p class="lead">예술이란 무엇인가. 영화란 무엇인가. 그리고 우리는 왜 예술을 보는가. 2026년 9월 30일 연세대학교 국제캠퍼스에서 열린 2026-2학기 제1회 RC 특강의 제목이자, 민병훈 감독이 가장 자주 초청받는 강연이다.</p>
+      <p class="lead">예술이란 무엇인가. 영화란 무엇인가. 그리고 우리는 왜 예술을 보는가. 2026년 9월 30일 연세대학교 국제캠퍼스에서 열린 2026-2학기 제1회 RC 특강의 제목이자, 2026년 8월 17일 호주 멜버른의 모나쉬대학교에서 〈약속〉 상영회와 함께 열린 강연이기도 하다. 민병훈 감독이 가장 자주 초청받는 강연이다.</p>
     </div>
     <div class="sig-grid">
       <figure class="sig-poster">
@@ -783,6 +831,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <div class="sig-body">
         <p>요한복음 8:31의 말씀 “진리가 너희를 자유케 하리라”를 “예술이 너희를 자유케 하리라”로 변주하며 시작한다. 스트레스와 AI의 시대에 예술은 내 안에 있는 무언가를 꺼내 보는 일이고, 그걸 꺼내야 내가 누구인지, 이 사회와 어떻게 함께 사는지를 알게 된다.</p>
         <p>강연은 33장의 슬라이드와 세 편의 영상으로 이어진다. 1부에서 예술과 나를 묻고, 2부에서 영화 〈약속〉과 함께 영화란 무엇인가를 묻고, 3부에서 전시·치유와 함께 감독이 직접 고른 100편의 영화로 마무리한다.</p>
+        <p>이 강연은 영화 상영과 짝을 이루기도 한다. 2026년 8월 17일에는 호주 멜버른의 모나쉬대학교에서 〈약속〉 상영회와 함께 열렸다.</p>
         <dl class="rec sig-rec">
           <div><dt>일시</dt><dd>2026. 9. 30.(수) 19:00</dd></div>
           <div><dt>장소</dt><dd>연세대학교 국제캠퍼스 종합관 301호 다목적홀</dd></div>
@@ -926,7 +975,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <p class="lec-desc">AI의 시대, 스트레스와 남의 기대 속에서 “당신은 누구십니까?”라고 묻는다. 예술은 내 안의 무언가를 꺼내 보는 것이고, 그걸 꺼내야 내가 누구인지, 이 사회와 어떻게 함께 사는지를 알게 된다. 영화 〈약속〉, 전시와 치유, 그리고 100편의 영화까지 이어지는 시그니처 특강.</p>
           <dl class="rec">
             <div><dt>대상</dt><dd>대학 · 기관 · 청년 · 일반 시민</dd></div>
-            <div><dt>기반</dt><dd>2026 연세대학교 RC교육원 제1회 RC 특강</dd></div>
+            <div><dt>기반</dt><dd>2026 연세대학교 RC교육원 제1회 RC 특강 · 2026 모나쉬대학교 〈약속〉 상영회 연계 강연</dd></div>
             <div><dt>구성</dt><dd>33장 슬라이드 · 영상 3편 · 질의 응답</dd></div>
             <div><dt>시간</dt><dd>60~90분</dd></div>
           </dl>
@@ -953,11 +1002,12 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <h3>〈약속〉 시네마 토크 &amp; 감독과의 대화 (GV)</h3>
           <p class="lec-en" lang="en">Promise — Cinema Talk &amp; Conversation with the Director (GV)</p>
           <ul class="lec-tags"><li>기업</li><li>공동체</li><li>성당</li><li>학교</li><li>문화기관</li></ul>
-          <p class="lec-desc">아들의 시를 바탕으로, 아내를 잃은 뒤 아들과 제주에서 보낸 시간을 담은 다큐멘터리 〈약속〉(2023, 83분). 2023년 제28회 부산국제영화제 와이드앵글 다큐멘터리 쇼케이스에서 월드프리미어를 가졌고 그해 11월 1일 개봉했다. OTT와 온라인에는 공개하지 않았으며, 상영을 원하는 곳에 스크리너를 보낸다. 상영 뒤 감독이 직접 무대에 올라 관객과 이야기를 나눈다.</p>
+          <p class="lec-desc">아들의 시를 바탕으로, 아내를 잃은 뒤 아들과 제주에서 보낸 시간을 담은 다큐멘터리 〈약속〉(2023, 83분). 2023년 제28회 부산국제영화제 와이드앵글 다큐멘터리 쇼케이스에서 월드프리미어를 가졌고 그해 11월 1일 개봉했다. OTT와 온라인에는 공개하지 않았으며, 상영을 원하는 곳에 스크리너를 보낸다. 상영 뒤 감독이 직접 무대에 올라 관객과 이야기를 나눈다. 〈예술이 너희를 자유케 하리라〉 강연과 잇는 ‘영화 상영 + 강연’ 형식으로도 초청할 수 있다 — 2026년 8월 17일 호주 멜버른의 모나쉬대학교에서 이 방식으로 상영회와 강연이 함께 열렸다.</p>
           <dl class="rec">
             <div><dt>대상</dt><dd>기업 · 공동체 · 성당 · 학교 · 문화기관</dd></div>
-            <div><dt>형식</dt><dd>영화 상영 + 감독과의 대화 (GV)</dd></div>
-            <div><dt>구성</dt><dd>〈약속〉 상영 83분 + 대화 40~60분</dd></div>
+            <div><dt>형식</dt><dd>영화 상영 + 강연 · 감독과의 대화 (GV)</dd></div>
+            <div><dt>구성</dt><dd>〈약속〉 상영 83분 + 강연·대화 40~60분</dd></div>
+            <div><dt>사례</dt><dd>2026. 8. 17 모나쉬대학교 — 상영회 + 〈예술이 너희를 자유케 하리라〉 강연</dd></div>
             <div><dt>비고</dt><dd>OTT·온라인 미공개 — 상영을 원하는 곳에 스크리너 제공</dd></div>
           </dl>
         </div>
@@ -985,7 +1035,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
     <div class="sec-head">
       <p class="kicker">진행 형태</p>
       <h2 id="fmt-h">세 가지 진행 형태</h2>
-      <p class="lead">자리의 성격과 청중에 맞춰 형태를 고를 수 있다.</p>
+      <p class="lead">자리의 성격과 청중에 맞춰 형태를 고를 수 있다. 강연과 영화 상영을 한 자리에 잇는 ‘영화 상영 + 강연’ 형태도 함께 연다.</p>
     </div>
     <ol class="fmt-grid" style="list-style:none; padding:0; margin:0">
         <li class="fmt">
@@ -1002,9 +1052,10 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <figure><img src="/assets/arc-promise-gv-director.jpg" width="1080" height="1081" alt="관객과의 대화에서 마이크를 잡은 민병훈 감독." loading="lazy" decoding="async"></figure>
           <div class="fmt-body">
             <p class="fmt-k">②</p>
-            <h3>영화 상영 + 감독과의 대화 (GV)</h3>
-            <p class="fmt-time">상영 83분 + 대화 40~60분</p>
-            <p class="fmt-d">〈약속〉(83분)을 상영한 뒤, 감독이 무대에 올라 관객과 이야기를 나눈다. 극장·강당·성당·공동체 공간. 상영을 원하는 곳에 스크리너를 보낸다.</p>
+            <h3>영화 상영 + 강연 · 감독과의 대화 (GV)</h3>
+            <p class="fmt-time">상영 83분 + 강연·대화 40~60분</p>
+            <p class="fmt-d">〈약속〉(83분)을 상영한 뒤, 감독이 무대에 올라 〈예술이 너희를 자유케 하리라〉 강연을 잇거나 관객과 이야기를 나눈다. 극장·강당·성당·공동체 공간. 상영을 원하는 곳에 스크리너를 보낸다.</p>
+            <p class="fmt-case">예시 — 2026. 8. 17 호주 모나쉬대학교: 〈약속〉 상영 + 〈예술이 너희를 자유케 하리라〉 강연 · <a href="https://youtu.be/D6X_RNku05s" target="_blank" rel="noopener">영상 보기 →</a></p>
           </div>
           <p class="fmt-cap">관객과의 대화 — 마이크를 잡은 민병훈 감독. 사진 민병훈.</p>
         </li>
@@ -1021,6 +1072,37 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
     </ol>
   </div>
 </section>
+<section class="sec" id="cases" aria-labelledby="cases-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">초청 사례 · 강연 현장</p>
+      <h2 id="cases-h">두 번의 초청, 두 가지 형태</h2>
+      <p class="lead">같은 〈예술이 너희를 자유케 하리라〉 강연도 자리에 따라 다르게 진행한다. 연세대학교에서는 33장의 슬라이드로 이어지는 단독 특강으로, 호주 모나쉬대학교에서는 〈약속〉 상영회와 나란히 놓여 열렸다.</p>
+    </div>
+    <div class="cases">
+      <article class="case">
+        <a class="case-thumb" href="#signature"><img src="/assets/lecture-yonsei-stage.jpg" width="1200" height="901" alt="연세대학교 RC 특강에서 마이크를 들고 강연하는 민병훈 감독." loading="lazy" decoding="async"></a>
+        <div class="case-body">
+          <p class="case-k">단독 특강 · 2026. 9. 30</p>
+          <h3>연세대학교 RC교육원 — 제1회 RC 특강</h3>
+          <p class="case-place">인천 · 국제캠퍼스 종합관 301호 다목적홀 · 584명</p>
+          <p class="case-d">〈예술이 너희를 자유케 하리라〉 — 33장의 슬라이드와 세 편의 영상으로 이어지는 3부.</p>
+          <p class="case-cta"><a href="#signature">강연 구성과 현장 사진 보기 →</a></p>
+        </div>
+      </article>
+      <article class="case">
+        <a class="case-thumb" href="https://youtu.be/D6X_RNku05s" target="_blank" rel="noopener"><img src="/assets/yt-monash.jpg" width="1280" height="720" alt="〈약속〉 모나쉬대학교 상영회 — 캠퍼스로 들어서는 길." loading="lazy" decoding="async"><span class="case-play" aria-hidden="true"></span><span class="case-dur">2:04</span></a>
+        <div class="case-body">
+          <p class="case-k">영화 상영 + 강연 · 2026. 8. 17</p>
+          <h3>모나쉬대학교, 호주 멜버른</h3>
+          <p class="case-place">Monash University, Melbourne, Australia</p>
+          <p class="case-d">〈약속〉 상영회와 〈예술이 너희를 자유케 하리라〉 강연을 한 자리에서. 캠퍼스로 들어서는 길, 자리를 채운 객석, 상영 뒤 마이크 앞에 선 두 소년, 그리고 〈약속〉의 장면들.</p>
+          <p class="case-cta"><a href="https://youtu.be/D6X_RNku05s" target="_blank" rel="noopener">상영회 영상 보기 (2분 4초) →</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 <section class="sec" id="record" aria-labelledby="rec-h2">
   <div class="wrap">
     <div class="sec-head">
@@ -1033,7 +1115,8 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
         <h3 class="rec-h">강연</h3>
         <ol class="rec-list">
           <li><span class="rl-y">2026. 9. 30</span><div><b>연세대학교 RC교육원 — 2026-2학기 제1회 RC 특강</b><span>〈예술이 너희를 자유케 하리라〉 · 국제캠퍼스 종합관 301호 다목적홀</span></div></li>
-          <li><span class="rl-y">2026. 8</span><div><b>모나쉬대학교 말레이시아 · 한인회 K-Lounge</b><span>〈기적〉 · 〈약속〉 상영과 특강</span></div></li>
+          <li><span class="rl-y">2026. 8. 17</span><div><b>모나쉬대학교, 호주 멜버른</b><span>〈약속〉 상영회 · 〈예술이 너희를 자유케 하리라〉 강연 · <a href="https://youtu.be/D6X_RNku05s" target="_blank" rel="noopener">영상 보기</a></span></div></li>
+          <li><span class="rl-y">2026. 8</span><div><b>모나쉬대학교 말레이시아 캠퍼스 · 한인회 K-Lounge</b><span>〈기적〉 · 〈약속〉 상영과 특강</span></div></li>
           <li><span class="rl-y">2026. 7</span><div><b>테일러스대학교 · 헬프대학교, 말레이시아</b><span>특강과 상영</span></div></li>
           <li><span class="rl-y">2026. 5. 11</span><div><b>AAFT 미디어·아츠 대학교, 인도</b><span>특강과 상영</span></div></li>
           <li><span class="rl-y">2026. 2</span><div><b>선웨이대학교, 쿠알라룸푸르</b><span>특강과 상영</span></div></li>

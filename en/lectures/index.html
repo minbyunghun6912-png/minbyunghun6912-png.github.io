@@ -72,7 +72,7 @@
      "name": "Promise — Cinema Talk & Conversation with the Director (GV)",
      "position": 3,
      "inLanguage": "en",
-     "description": "Built on his son’s poems, the documentary Promise (2023, 83 min) holds the time a father and son spent in Jeju after the loss of a wife and mother. It had its world premiere in the Wide Angle Documentary Showcase of the 28th Busan International Film Festival in 2023 and opened in Korean cinemas on 1 November that year. It has never been put on streaming or online; a screener is sent to anyone who asks to screen it. After the screening the director takes the stage for a conversation with the audience.",
+     "description": "Built on his son’s poems, the documentary Promise (2023, 83 min) holds the time a father and son spent in Jeju after the loss of a wife and mother. It had its world premiere in the Wide Angle Documentary Showcase of the 28th Busan International Film Festival in 2023 and opened in Korean cinemas on 1 November that year. It has never been put on streaming or online; a screener is sent to anyone who asks to screen it. After the screening the director takes the stage for a conversation with the audience. It can also be invited as a screening followed by the lecture Art Will Set You Free — the form taken at Monash University, Melbourne, on 17 August 2026.",
      "creator": {
       "@id": "https://minbyunghun6912-png.github.io/#person"
      }
@@ -113,6 +113,30 @@
     "name": "Yonsei University Residential College"
    },
    "image": "https://minbyunghun6912-png.github.io/assets/lecture-yonsei-rc-poster.jpg"
+  },
+  {
+   "@type": "Event",
+   "name": "Art Will Set You Free and a screening of Promise — Monash University, Melbourne",
+   "startDate": "2026-08-17",
+   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+   "eventStatus": "https://schema.org/EventScheduled",
+   "location": {
+    "@type": "Place",
+    "name": "Monash University, Melbourne",
+    "address": {
+     "@type": "PostalAddress",
+     "addressLocality": "Melbourne",
+     "addressCountry": "AU"
+    }
+   },
+   "performer": {
+    "@id": "https://minbyunghun6912-png.github.io/#person"
+   },
+   "organizer": {
+    "@type": "Organization",
+    "name": "Monash University"
+   },
+   "sameAs": "https://youtu.be/D6X_RNku05s"
   },
   {
    "@type": "BreadcrumbList",
@@ -663,6 +687,30 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
   .duo img{aspect-ratio:3/2.05}
 }
 
+/* ---- 초청 사례 · 강연 현장 (2026-12-20) — 연세대 RC 특강과 모나쉬대학교 〈약속〉 상영 + 강연 */
+.cases{display:grid; gap:1.1rem; margin:clamp(1.4rem,3vw,2rem) 0 0}
+@media (min-width:820px){ .cases{grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.2rem} }
+.case{border:1px solid var(--rule); border-radius:2px; background:var(--panel); overflow:hidden; display:flex; flex-direction:column; min-width:0}
+.case-thumb{position:relative; display:block; aspect-ratio:16/9; background:#0d0e10; overflow:hidden; text-decoration:none}
+.case-thumb img{width:100%; height:100%; object-fit:cover; display:block}
+.case-play{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; pointer-events:none}
+.case-play::before{content:""; width:clamp(46px,6.4vw,60px); height:clamp(46px,6.4vw,60px); border-radius:50%; border:1px solid rgba(236,233,225,.85); background:rgba(13,14,16,.55)}
+.case-play::after{content:""; position:absolute; margin-left:4px; border-style:solid; border-width:9px 0 9px 15px; border-color:transparent transparent transparent #ece9e1}
+.case-dur{position:absolute; right:.6rem; bottom:.55rem; padding:.1rem .45rem; border-radius:2px; background:rgba(13,14,16,.78); font-family:var(--sans); font-size:.68rem; letter-spacing:.04em; color:#ece9e1}
+.case-body{padding:clamp(.95rem,2.2vw,1.35rem) clamp(1rem,2.4vw,1.5rem) clamp(1.05rem,2.4vw,1.45rem); display:flex; flex-direction:column; flex:1; min-width:0}
+.case-k{margin:0; font-family:var(--sans); font-size:.64rem; letter-spacing:.14em; text-transform:uppercase; color:var(--tung-dim)}
+.case h3{margin:.4rem 0 0; font-family:var(--serif); font-weight:600; font-size:clamp(1.22rem,2.3vw,1.52rem); line-height:1.4; letter-spacing:.005em; text-wrap:balance}
+.case-place{margin:.35rem 0 0; font-family:var(--sans); font-size:.7rem; line-height:1.6; letter-spacing:.03em; color:var(--ink-3)}
+.case-d{margin:.75rem 0 0; font-size:.92rem; line-height:1.82; color:var(--ink-2); flex:1}
+.case-cta{margin:.95rem 0 0}
+.case-cta a{font-family:var(--sans); font-size:.76rem; letter-spacing:.03em; color:var(--tung); text-decoration:none; border-bottom:1px solid var(--tung-dim)}
+.case-cta a:hover,.case-cta a:focus-visible{color:var(--ink); border-color:var(--ink)}
+.rec-list div span a{color:var(--tung); text-decoration:none; border-bottom:1px solid var(--tung-dim)}
+.rec-list div span a:hover{color:var(--ink); border-color:var(--ink)}
+.fmt-case{margin:.8rem 0 0; padding-top:.7rem; border-top:1px solid var(--rule-soft); font-family:var(--sans); font-size:.69rem; line-height:1.65; color:var(--ink-3)}
+.fmt-case a{color:var(--tung); text-decoration:none; border-bottom:1px solid var(--tung-dim)}
+.fmt-case a:hover,.fmt-case a:focus-visible{color:var(--ink); border-color:var(--ink)}
+
 
 /* ---- Hero: 에디토리얼 디프티크 — 유수암 작업실(가로 배경) + 서재 앞 초상(세로 프레임 카드) */
 .lec-cover{min-height:clamp(24rem, 62vh, 34rem); min-height:clamp(24rem, 62svh, 34rem)}
@@ -751,9 +799,9 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
     </div>
     <div class="intro-grid">
       <div class="prose">
-        <p>Min Byung-hun is a film director and media artist. Since his debut feature The Flight of the Bee in 1998 he has moved between cinema and video installation, and since 2002 he has been Professor in the Department of Film and Video at Hanseo University. In 2026 he gave lectures, screenings and conversations at Sunway University in Kuala Lumpur, AAFT University of Media and Arts in India, Taylor’s University and HELP University in Malaysia, and Monash University.</p>
-        <p>On 30 September 2026 he gave the first Residential College lecture of the second semester at Yonsei University’s International Campus, Art Will Set You Free. Its thirty-three slides and three films move from What is art? and What is cinema? — and the documentary Promise — to exhibition, healing and 100 films. It is now invited again by universities, institutions, companies and communities.</p>
-        <p>A solo lecture, a conversation after a screening, an artist talk linked to an exhibition, a small salon: the shape of the talk changes with the place and the audience.</p>
+        <p>Min Byung-hun is a film director and media artist. Since his debut feature The Flight of the Bee in 1998 he has moved between cinema and video installation, and since 2002 he has been Professor in the Department of Film and Video at Hanseo University. In 2026 he gave lectures, screenings and conversations at Sunway University in Kuala Lumpur, AAFT University of Media and Arts in India, Taylor’s University, HELP University and Monash University Malaysia, and Monash University in Melbourne, Australia.</p>
+        <p>On 17 August 2026, at Monash University in Melbourne, a screening of Promise and the lecture Art Will Set You Free were held in one sitting. On 30 September he gave the first Residential College lecture of the second semester at Yonsei University’s International Campus, Art Will Set You Free. Its thirty-three slides and three films move from What is art? and What is cinema? — and the documentary Promise — to exhibition, healing and 100 films. It is now invited again by universities, institutions, companies and communities.</p>
+        <p>A solo lecture, a conversation after a screening, a lecture beside a screening, an artist talk linked to an exhibition, a small salon: the shape of the talk changes with the place and the audience.</p>
       </div>
       <aside class="dlcard" aria-label="At a glance">
         <p class="dlcard-k">At a glance</p>
@@ -773,7 +821,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <p class="kicker">Signature lecture</p>
       <h2 id="sig-h">Art Will Set You Free</h2>
       <p class="sub-en" lang="ko">〈예술이 너희를 자유케 하리라〉</p>
-      <p class="lead">What is art? What is cinema? And why do we watch? This was the title of the first Residential College lecture of the autumn semester 2026 at Yonsei University’s International Campus — and it is the lecture Byunghun Min is invited to give most often.</p>
+      <p class="lead">What is art? What is cinema? And why do we watch? This was the title of the first Residential College lecture of the autumn semester 2026 at Yonsei University’s International Campus, and of the lecture given beside a screening of Promise at Monash University in Melbourne on 17 August 2026. It is the lecture Byunghun Min is invited to give most often.</p>
     </div>
     <div class="sig-grid">
       <figure class="sig-poster">
@@ -783,6 +831,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
       <div class="sig-body">
         <p>It begins by turning the words of John 8:31, “the truth will set you free,” into “art will set you free.” In an age of stress and AI, art is the act of drawing out something that is already inside you; only by drawing it out do you learn who you are and how to live together with this society.</p>
         <p>The lecture unfolds in thirty-three slides and three films. Part One asks about art and the self; Part Two asks what cinema is, beside the documentary Promise; Part Three closes with exhibition, healing, and the 100 films the director has chosen himself.</p>
+        <p>The lecture can also be given beside a screening of the film: on 17 August 2026 it followed a screening of Promise at Monash University in Melbourne, Australia.</p>
         <dl class="rec sig-rec">
           <div><dt>Date</dt><dd>30 September 2026, 19:00</dd></div>
           <div><dt>Venue</dt><dd>Multipurpose Hall, Room 301, Jonghapgwan, Yonsei University International Campus</dd></div>
@@ -926,7 +975,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <p class="lec-desc">In an age of AI, stress and the expectations of others, it asks: “Who are you?” Art is the act of drawing out something from within; only by drawing it out do you learn who you are and how to live together with this society. The signature lecture, moving through the film Promise, exhibition and healing, to 100 films.</p>
           <dl class="rec">
             <div><dt>Audience</dt><dd>Universities · institutions · young audiences · general public</dd></div>
-            <div><dt>Basis</dt><dd>First RC lecture, Residential College, Yonsei University, 2026</dd></div>
+            <div><dt>Basis</dt><dd>First RC lecture, Residential College, Yonsei University, 2026 · Monash University screening, 2026</dd></div>
             <div><dt>Format</dt><dd>33 slides · 3 films · questions</dd></div>
             <div><dt>Length</dt><dd>60–90 min</dd></div>
           </dl>
@@ -953,11 +1002,12 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <h3>Promise — Cinema Talk &amp; Conversation with the Director (GV)</h3>
           <p class="lec-en" lang="ko">〈약속〉 시네마 토크 &amp; 감독과의 대화</p>
           <ul class="lec-tags"><li>Companies</li><li>Communities</li><li>Parishes</li><li>Schools</li><li>Cultural institutions</li></ul>
-          <p class="lec-desc">Built on his son’s poems, the documentary Promise (2023, 83 min) holds the time a father and son spent in Jeju after the loss of a wife and mother. It had its world premiere in the Wide Angle Documentary Showcase of the 28th Busan International Film Festival in 2023 and opened in Korean cinemas on 1 November that year. It has never been put on streaming or online; a screener is sent to anyone who asks to screen it. After the screening the director takes the stage for a conversation with the audience.</p>
+          <p class="lec-desc">Built on his son’s poems, the documentary Promise (2023, 83 min) holds the time a father and son spent in Jeju after the loss of a wife and mother. It had its world premiere in the Wide Angle Documentary Showcase of the 28th Busan International Film Festival in 2023 and opened in Korean cinemas on 1 November that year. It has never been put on streaming or online; a screener is sent to anyone who asks to screen it. After the screening the director takes the stage for a conversation with the audience. It can also be invited as a screening followed by the lecture Art Will Set You Free — the form taken at Monash University, Melbourne, on 17 August 2026.</p>
           <dl class="rec">
             <div><dt>Audience</dt><dd>Companies · communities · parishes · schools · cultural institutions</dd></div>
-            <div><dt>Format</dt><dd>Screening + conversation with the director (GV)</dd></div>
-            <div><dt>Running order</dt><dd>Promise, 83 min, + conversation 40–60 min</dd></div>
+            <div><dt>Format</dt><dd>Screening + lecture · conversation with the director (GV)</dd></div>
+            <div><dt>Running order</dt><dd>Promise, 83 min, + lecture and conversation 40–60 min</dd></div>
+            <div><dt>Case</dt><dd>17 Aug 2026, Monash University — screening + Art Will Set You Free</dd></div>
             <div><dt>Note</dt><dd>Not available on streaming or online — screener sent on request</dd></div>
           </dl>
         </div>
@@ -985,7 +1035,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
     <div class="sec-head">
       <p class="kicker">Formats</p>
       <h2 id="fmt-h">Three formats</h2>
-      <p class="lead">The form is chosen to fit the place and its audience.</p>
+      <p class="lead">The form is chosen to fit the place and its audience. The lecture can also be given beside a screening of the film, in one sitting.</p>
     </div>
     <ol class="fmt-grid" style="list-style:none; padding:0; margin:0">
         <li class="fmt">
@@ -1002,9 +1052,10 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
           <figure><img src="/assets/arc-promise-gv-director.jpg" width="1080" height="1081" alt="Min Byung-hun with the microphone in a post-screening conversation." loading="lazy" decoding="async"></figure>
           <div class="fmt-body">
             <p class="fmt-k">②</p>
-            <h3>Screening + conversation with the director (GV)</h3>
-            <p class="fmt-time">Screening 83 min + conversation 40–60 min</p>
-            <p class="fmt-d">After a screening of Promise (83 min), the director takes the stage and talks with the audience. A cinema, an auditorium, a parish or a community room; a screener is sent to anyone who asks to screen the film.</p>
+            <h3>Screening + lecture · conversation with the director (GV)</h3>
+            <p class="fmt-time">Screening 83 min + lecture and conversation 40–60 min</p>
+            <p class="fmt-d">After a screening of Promise (83 min), the director takes the stage — to continue with the lecture Art Will Set You Free, or to talk with the audience. A cinema, an auditorium, a parish or a community room; a screener is sent to anyone who asks to screen the film.</p>
+            <p class="fmt-case">Example — Monash University, Melbourne, 17 August 2026: Promise + Art Will Set You Free · <a href="https://youtu.be/D6X_RNku05s" target="_blank" rel="noopener">watch →</a></p>
           </div>
           <p class="fmt-cap">Post-screening conversation — Min Byung-hun with the microphone. Photo Min Byung-hun.</p>
         </li>
@@ -1021,6 +1072,37 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
     </ol>
   </div>
 </section>
+<section class="sec" id="cases" aria-labelledby="cases-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">Invitation cases · lecture scenes</p>
+      <h2 id="cases-h">Two invitations, two formats</h2>
+      <p class="lead">The same lecture, Art Will Set You Free, takes a different form with each place: at Yonsei University as a solo lecture in thirty-three slides, and at Monash University in Australia beside a screening of Promise.</p>
+    </div>
+    <div class="cases">
+      <article class="case">
+        <a class="case-thumb" href="#signature"><img src="/assets/lecture-yonsei-stage.jpg" width="1200" height="901" alt="Min Byung-hun lecturing with a microphone at Yonsei University Residential College." loading="lazy" decoding="async"></a>
+        <div class="case-body">
+          <p class="case-k">Solo lecture · 30 Sep 2026</p>
+          <h3>Residential College, Yonsei University — first RC lecture</h3>
+          <p class="case-place">Incheon · Multipurpose Hall 301, International Campus · 584 students</p>
+          <p class="case-d">Art Will Set You Free — thirty-three slides and three films in three parts.</p>
+          <p class="case-cta"><a href="#signature">Lecture structure and photographs →</a></p>
+        </div>
+      </article>
+      <article class="case">
+        <a class="case-thumb" href="https://youtu.be/D6X_RNku05s" target="_blank" rel="noopener"><img src="/assets/yt-monash.jpg" width="1280" height="720" alt="Promise at Monash University — the walk into campus." loading="lazy" decoding="async"><span class="case-play" aria-hidden="true"></span><span class="case-dur">2:04</span></a>
+        <div class="case-body">
+          <p class="case-k">Screening + lecture · 17 Aug 2026</p>
+          <h3>Monash University, Melbourne</h3>
+          <p class="case-place">Monash University, Melbourne, Australia</p>
+          <p class="case-d">A screening of Promise and the lecture Art Will Set You Free in one sitting. The walk into campus, the filled auditorium, two boys at the microphone after the film, and scenes from Promise.</p>
+          <p class="case-cta"><a href="https://youtu.be/D6X_RNku05s" target="_blank" rel="noopener">Watch the screening film (2 min 4 sec) →</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
 <section class="sec" id="record" aria-labelledby="rec-h2">
   <div class="wrap">
     <div class="sec-head">
@@ -1033,6 +1115,7 @@ html[lang="en"] .lec-en[lang="ko"]{font-family:var(--serif); font-style:normal; 
         <h3 class="rec-h">Lectures</h3>
         <ol class="rec-list">
           <li><span class="rl-y">30 Sep 2026</span><div><b>Residential College, Yonsei University — first RC lecture, autumn 2026</b><span>Art Will Set You Free · Multipurpose Hall 301, International Campus</span></div></li>
+          <li><span class="rl-y">17 Aug 2026</span><div><b>Monash University, Melbourne, Australia</b><span>Screening of Promise · lecture Art Will Set You Free · <a href="https://youtu.be/D6X_RNku05s" target="_blank" rel="noopener">watch the film</a></span></div></li>
           <li><span class="rl-y">Aug 2026</span><div><b>Monash University Malaysia · K-Lounge of the Korean Residents’ Association</b><span>Screenings of Miracle and Promise, lectures</span></div></li>
           <li><span class="rl-y">Jul 2026</span><div><b>Taylor’s University · HELP University, Malaysia</b><span>Lectures and screenings</span></div></li>
           <li><span class="rl-y">11 May 2026</span><div><b>AAFT University of Media and Arts, India</b><span>Lecture and screening</span></div></li>
