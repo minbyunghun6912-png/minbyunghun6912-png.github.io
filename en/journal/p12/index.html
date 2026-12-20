@@ -610,6 +610,10 @@ h2 .en{font-family:var(--display); font-weight:400}
 .reader .r-gallery figure.tall{grid-column:1 / -1; justify-self:center; width:min(100%,19rem)}
 .reader .r-gallery.c3{grid-template-columns:repeat(3,minmax(0,1fr)); gap:.8rem .6rem}
 .reader .r-gallery.c3 figcaption{font-size:.64rem}
+/* 블로그 글 영상 (2026-12-20) */
+.reader .r-video{margin:2.2rem 0 0; min-width:0}
+.reader .r-video video{display:block; width:100%; height:auto; aspect-ratio:1280/592; border-radius:1px; background:#1b2226; box-shadow:0 0 0 1px var(--rule), 0 26px 54px -34px rgba(0,0,0,.95)}
+.reader .r-video figcaption{margin-top:.5rem; font-family:var(--sans); font-size:.69rem; line-height:1.55; color:var(--ink-3)}
 
 /* ---------------------------------------------------------------- 인용 */
 .quotes{list-style:none; margin:0; padding:0; border-top:1px solid var(--rule)}
@@ -898,6 +902,13 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
       <p class="t" lang="en">It was around noon, and this was a neighbourhood café near home where I had stopped in for a moment. And there were my son’s poems, outside our house somewhere, set by someone’s window, waiting for me. A place where someone had opened these books; today, a small spot by a second-floor window where the sea air of Hagwi Port came in.</p>
       <p class="t" lang="en">On the cover of Promise is written: “Someday we can meet!” In December 2022, when my son was nine, his first collection Promise came out; in January 2026, his third, The Moment That Opened My Eyes. These were the two books that sat there. It simply made me glad that it was not someone far away but someone from our own neighbourhood who had kept these books close by.</p>
       <p class="r-sign t" lang="en">— Min Byung-hun</p>
+      <figure class="r-video">
+        <video controls playsinline muted loop preload="metadata" poster="/assets/journal-p12-hagwi.jpg" width="1280" height="592">
+          <source src="/assets/journal-p12-hagwi.mp4" type="video/mp4">
+          <span class="t" lang="ko">브라우저가 영상을 지원하지 않습니다.</span><span class="t" lang="en">Your browser does not support the video tag.</span>
+        </video>
+        <figcaption><span class="t" lang="ko">2026년 12월 20일 정오, 카페를 나서며 바라본 하귀바다.</span><span class="t" lang="en">The sea at Hagwi Port at noon, 20 December 2026.</span></figcaption>
+      </figure>
     </div>
   </article>
 </div>
