@@ -981,6 +981,18 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
   .ee-cover{grid-template-columns:minmax(0,116px) minmax(0,1fr); gap:.8rem}
   .ee-grid{grid-template-columns:repeat(2, minmax(0,1fr))}
 }
+
+/* ---------------------------------------------------------------- 시우의 새 시 (2026-12-21) */
+.newpoems{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(1.6rem,3.4vw,2.6rem); margin-top:clamp(1.8rem,4vw,2.8rem)}
+@media (max-width:900px){ .newpoems{grid-template-columns:minmax(0,1fr)} }
+.newpoem{min-width:0; padding-top:1.05rem; border-top:1px solid var(--rule)}
+.newpoem .np-kicker{margin:0; font-family:var(--sans); font-size:.62rem; letter-spacing:.14em; color:var(--tung-dim); text-transform:uppercase}
+.newpoem h3{margin:.4rem 0 .15rem; font-family:var(--serif); font-weight:600; font-size:clamp(1.35rem,2.6vw,1.7rem); line-height:1.4; letter-spacing:.01em}
+.newpoem h3 em{font-family:var(--display); font-style:italic; font-weight:400}
+.newpoem .np-meta{margin:0 0 1.1rem; padding-bottom:.7rem; border-bottom:1px solid var(--rule-soft); font-family:var(--sans); font-size:.68rem; letter-spacing:.05em; color:var(--ink-3)}
+.newpoem .np-verse{margin:0; max-width:28em; font-family:var(--serif); font-size:clamp(1rem,1.1vw,1.08rem); line-height:1.95; letter-spacing:.005em; color:var(--ink); white-space:pre-wrap; text-wrap:wrap; word-break:keep-all; overflow-wrap:break-word}
+html[lang="en"] .newpoem .np-verse{line-height:1.85; letter-spacing:.003em}
+.np-note{margin:.9rem 0 0; font-family:var(--sans); font-size:.66rem; letter-spacing:.04em; color:var(--ink-3)}
 </style>
 </head>
 <body id="top">
@@ -1003,6 +1015,165 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
 </header>
 <main id="main">
 <nav class="crumbs" aria-label="위치"><ol><li><a href="/en/"><span class="t" lang="ko">홈</span><span class="t" lang="en">Home</span></a></li><li><a href="/en/#poems"><span class="t" lang="ko">시우의 시</span><span class="t" lang="en">Poems</span></a></li><li aria-current="page">Promise Trilogy</li></ol></nav>
+<section class="sec" id="new-poems" aria-labelledby="new-poems-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span class="t" lang="ko">새 시 · 2026년 12월</span><span class="t" lang="en">New Poems · December 2026</span></p>
+      <h2 id="new-poems-h"><span class="t" lang="ko">시우의 새 시 — 세 편</span><span class="t en" lang="en">Three New Poems by Si-woo</span></h2>
+      <p class="lead t" lang="ko">2026년 12월, 시우가 새로 쓴 세 편이다.</p>
+      <p class="lead t" lang="ko">〈외출〉, 〈햇살〉, 〈숨 쉬는 침묵〉 — 시우가 쓴 줄과 띄어쓰기 그대로 옮겼다.</p>
+      <p class="lead t" lang="ko">책으로 묶이기 전의 시를, 홈페이지에 먼저 펼쳐 둔다.</p>
+      <p class="lead t" lang="en">Three poems Si-woo wrote anew in December 2026: <em>Going Out</em>, <em>Sunlight</em> and <em>Breathing Silence</em>.</p>
+      <p class="lead t" lang="en">They are set down with the line breaks and spacing of his own writing.</p>
+      <p class="lead t" lang="en">Opened here first, before they are gathered into a book.</p>
+    </div>
+    <div class="newpoems">
+      <article class="newpoem" id="poem-going-out" aria-labelledby="np-going-out">
+        <p class="np-kicker"><span class="t" lang="ko">새 시 01</span><span class="t" lang="en">New poem 01</span></p>
+        <h3 id="np-going-out"><span class="t" lang="ko">외출</span><span class="t" lang="en"><em>Going Out</em></span></h3>
+        <p class="np-meta"><span class="t" lang="ko">2026. 12. 20. · 민시우</span><span class="t" lang="en">20 December 2026 · Min Si-woo</span></p>
+        <p class="np-verse t" lang="ko">익숙한 문을 열고
+조금은 낯선 바깥으로 걸어간다.
+
+늘 지나던 골목도
+오늘따라 다른 풍경처럼 느껴지고
+스쳐 가는 사람들의 표정 속에서
+저마다의 하루를 발견한다.
+
+목적지 없이 걷는 길에도
+마음이 머물 곳은 생겨나고
+잠시 멈춰 바라본 하늘은
+생각보다 많은 이야기를 품고 있다.
+
+집을 나선다는 건 어쩌면
+익숙한 나에게서 잠시 벗어나
+새로운 나를 만나러 가는 일.
+
+돌아오는 길에는
+떠날 때 미처 알지 못했던
+작은 행복 하나쯤 주머니에 담겨 있기를.</p>
+        <p class="np-verse t" lang="en">I open a familiar door
+and step out into a slightly unfamiliar world.
+
+Even the alley I always pass
+feels like a different scene today,
+and in the faces of people passing by
+I find each one’s own day.
+
+On a road walked with no destination,
+a place for the heart to linger comes to be,
+and the sky I pause to look at
+holds more stories than I thought.
+
+Perhaps leaving home
+is stepping away from the familiar me
+for a while, to go and meet a new me.
+
+On the way back,
+I hope there is at least one small happiness
+I did not know of when I left, tucked in my pocket.</p>
+      </article>
+      <article class="newpoem" id="poem-sunlight" aria-labelledby="np-sunlight">
+        <p class="np-kicker"><span class="t" lang="ko">새 시 02</span><span class="t" lang="en">New poem 02</span></p>
+        <h3 id="np-sunlight"><span class="t" lang="ko">햇살</span><span class="t" lang="en"><em>Sunlight</em></span></h3>
+        <p class="np-meta"><span class="t" lang="ko">2026년 12월 · 민시우</span><span class="t" lang="en">December 2026 · Min Si-woo</span></p>
+        <p class="np-verse t" lang="ko">햇살은
+길을 묻지 않는다.
+
+햇살은
+창문 틈으로 들어와
+어젯 밤의 어둠을
+조용히 밀어낸다.
+
+나의 웃음도
+누군가의 하루에
+가볍게 스며드는
+햇살이었으면 좋겠다.
+
+햇살은
+별것 아닌 순간을
+오래 기억하게 만드는 
+자장가
+
+오늘은
+
+햇살이 
+엄마 품이다</p>
+        <p class="np-verse t" lang="en">Sunlight
+asks for no directions.
+
+Sunlight
+enters through a crack in the window
+and quietly pushes away
+the darkness of last night.
+
+I hope my laughter, too,
+may be sunlight
+that lightly seeps
+into someone’s day.
+
+Sunlight
+is a lullaby
+that makes an ordinary moment
+stay long in memory.
+
+Today,
+
+sunlight
+is my mother’s arms.</p>
+      </article>
+      <article class="newpoem" id="poem-breathing-silence" aria-labelledby="np-breathing-silence">
+        <p class="np-kicker"><span class="t" lang="ko">새 시 03</span><span class="t" lang="en">New poem 03</span></p>
+        <h3 id="np-breathing-silence"><span class="t" lang="ko">숨 쉬는 침묵</span><span class="t" lang="en"><em>Breathing Silence</em></span></h3>
+        <p class="np-meta"><span class="t" lang="ko">2026년 12월 · 민시우</span><span class="t" lang="en">December 2026 · Min Si-woo</span></p>
+        <p class="np-verse t" lang="ko">침묵은
+쉽게 말할 수 없는 것을
+꺼내 놓지 않는 마음.
+
+침묵은
+깨지기 위해서가 아니라
+빛을 들이기 위한 숨 쉬는 공간
+
+하늘은
+정답을 아는 사람보다
+
+끝까지 질문을 품은 사람을
+더 오래 기억한다.
+
+
+세상은 늘
+이기려는 쪽으로 기울지만
+
+한 사람의 다정함은
+그 기울기를
+조용히 되돌려 놓을 것이다.</p>
+        <p class="np-verse t" lang="en">Silence
+is a heart that does not bring out
+what cannot easily be said.
+
+Silence
+is not meant to be broken
+but a breathing space to let the light in.
+
+The sky,
+rather than the one who knows the answer,
+
+remembers longer the one
+who holds a question to the end.
+
+
+The world always
+tilts toward the side that wants to win,
+
+but one person’s tenderness
+will quietly
+set that tilt back again.</p>
+      </article>
+    </div>
+    <p class="np-note t" lang="ko">시 © 민시우.</p>
+    <p class="np-note t" lang="en">Poems © Min Si-woo.</p>
+  </div>
+</section>
 <section class="sec"><div class="wrap"><div class="sec-head"><p class="kicker"><span class="t" lang="ko">민시우 동시집 · 가쎄</span><span class="t" lang="en">Poetry of Min Siwoo · GASSE</span></p><h2><span class="t" lang="ko">〈약속 삼부작〉 — 서점에 나와 있는 세 권</span><span class="t en" lang="en">The Promise Trilogy — three books in print</span></h2><p class="lead t" lang="ko">아들이 공책에 써 내려간 시를, 아버지가 제주에서 찍은 사진과 함께 묶었다.</p><p class="lead t" lang="ko">아홉 살에 낸 첫 동시집 《약속》(2022), 두 번째 《고마워》(2024), 세 번째 《나를 눈뜨게 한 순간》(2026).</p><p class="lead t" lang="ko">세 권 모두 가쎄에서 나왔고 교보문고·예스24·알라딘에서 살 수 있다.</p><p class="lead t" lang="en">Poems written in notebooks by a son, beside photographs taken in Jeju by his father.</p><p class="lead t" lang="en">Three collections, all published by GASSE: Promise (2022), written at nine; Thank You (2024); and The Moment That Opened My Eyes (2026).</p></div><div class="poem-early" aria-label="〈약속 삼부작〉 — 먼저 나온 세 권 / The Promise Trilogy — the three books already published">
       <p class="pe-head"><span class="t" lang="ko">〈약속 삼부작〉 · 먼저 나온 세 권 — 서점에 나와 있음</span><span class="t" lang="en">The <em>Promise Trilogy</em> · the three books already published</span></p>
       <ol class="pe-cards">
