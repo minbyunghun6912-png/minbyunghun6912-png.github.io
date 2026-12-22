@@ -1610,6 +1610,25 @@ h2 .en{font-family:var(--display); font-weight:400}
 }
 @media (min-width:880px){ .portrait{margin-top:.4rem} }
 
+/* ---------------------------------------------------------------- 작가 선언 (2026-12-22) */
+.decl{
+  margin:0 0 clamp(2.2rem, 5vw, 3.2rem);
+  padding:.1rem 0 .15rem clamp(1.1rem, 3vw, 1.8rem);
+  border-left:1px solid var(--tung-dim);
+  scroll-margin-top:104px;
+}
+.decl-q{margin:0}
+.decl-q p{
+  margin:0; font-family:var(--serif); font-weight:500;
+  font-size:clamp(1rem, 5.4vw, 2.35rem); line-height:1.56; letter-spacing:.005em;
+  color:var(--ink);
+}
+.decl-q p[lang="en"]{font-weight:400; font-size:clamp(.95rem, 5.1vw, 2.15rem); line-height:1.46; letter-spacing:.002em}
+.decl-sign{
+  margin:clamp(.95rem, 2.2vw, 1.35rem) 0 0;
+  font-family:var(--sans); font-size:.74rem; letter-spacing:.2em;
+  color:var(--tung);
+}
 /* ---------------------------------------------------------------- 영화 런리스트 */
 .runlist{list-style:none; margin:0; padding:0; border-top:1px solid var(--rule)}
 .runlist > li{border-bottom:1px solid var(--rule-soft)}
@@ -2595,6 +2614,14 @@ p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
         <span class="t en" lang="en">From cinema to the room, and back</span>
       </h2>
     </div>
+
+    <figure class="decl" id="declaration" aria-label="작가 선언 / A Declaration">
+      <blockquote class="decl-q">
+        <p class="t" lang="ko">자연은 언제나 모든 것이 옳다.<br>감정도 색감도 프레임도<br>난 여기서 영화를 만든다</p>
+        <p class="t" lang="en">Nature is always right in everything.<br>The emotion, the colour, the frame—<br>this is where I make my films.</p>
+      </blockquote>
+      <figcaption class="decl-sign"><span class="t" lang="ko">— 민병훈</span><span class="t" lang="en">— Byunghun Min</span></figcaption>
+    </figure>
 
     <div class="statement">
       <div>
