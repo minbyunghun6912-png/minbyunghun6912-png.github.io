@@ -2689,6 +2689,43 @@ p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
 .ip-silence-k{margin:0; font-family:var(--sans); font-size:.62rem; letter-spacing:.14em; text-transform:uppercase; color:var(--tung)}
 .ip-silence-t{margin:.3rem 0 0; font-family:var(--serif); font-weight:600; font-size:1.04rem; line-height:1.45; color:var(--ink); text-wrap:balance}
 .ip-silence-d{margin:.45rem 0 0; font-size:.82rem; line-height:1.75; color:var(--ink-2); word-break:keep-all; text-wrap:pretty}
+
+/* ---------------------------------------------------------------- ⑥ 다음 카페 기록 (2026-12-28) */
+.cafe-arch{margin-top:clamp(2.2rem,4.2vw,3.4rem); padding-top:clamp(1.4rem,2.8vw,2rem); border-top:1px solid var(--rule)}
+.cafe-arch .arc-h{margin-bottom:.5rem}
+.cafe-intro{margin:.2rem 0 .4rem; max-width:var(--measure); font-size:.9rem; line-height:1.7; color:var(--ink-2); word-break:keep-all; overflow-wrap:break-word}
+.cafe-list{list-style:none; margin:1rem 0 0; padding:0}
+.cafe-item{padding:1.5rem 0 1.65rem; border-top:1px solid var(--rule-soft)}
+.cafe-item:first-child{border-top:1px solid var(--rule)}
+.cafe-meta{display:flex; flex-wrap:wrap; align-items:baseline; gap:.15rem .8rem; margin:0 0 .4rem; font-family:var(--sans); font-size:.7rem; line-height:1.6; letter-spacing:.03em; color:var(--ink-3)}
+.cafe-no{color:var(--tung-dim); letter-spacing:.1em}
+.cafe-date{color:var(--tung)}
+.cafe-ti{margin:0 0 .7rem; font-family:var(--serif); font-weight:600; font-size:clamp(1.05rem,1.1rem + .5vw,1.24rem); line-height:1.5; letter-spacing:.005em; word-break:keep-all; overflow-wrap:break-word}
+.cafe-ti a{text-decoration:none; color:var(--ink)}
+.cafe-ti a:hover, .cafe-ti a:focus-visible{color:var(--tung)}
+.cafe-ext{display:inline-block; margin-left:.35rem; font-family:var(--sans); font-size:.78rem; font-weight:400; color:var(--tung-dim); opacity:.7; vertical-align:.12em}
+.cafe-body{display:grid; gap:.95rem 2.6rem}
+@media (min-width:900px){.cafe-body{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); align-items:start}}
+.cafe-body-one{grid-template-columns:minmax(0,1fr)}
+.cafe-text p{margin:0; max-width:var(--measure); font-size:.95rem; line-height:1.75; color:var(--ink-2); word-break:keep-all; overflow-wrap:break-word}
+.cafe-text p + p{margin-top:.5rem}
+.cafe-text p.cafe-link{margin-top:.85rem; font-family:var(--sans); font-size:.72rem; letter-spacing:.03em; color:var(--ink-3)}
+.cafe-link a{color:var(--tung-dim); text-decoration:none; border-bottom:1px solid var(--tung-dim); padding-bottom:1px}
+.cafe-link a:hover, .cafe-link a:focus-visible{color:var(--tung); border-color:var(--tung)}
+.cafe-q{margin:0; padding:.1rem 0 .1rem 1rem; border-left:1px solid var(--tung-dim); font-size:.98rem; line-height:1.75; color:var(--ink)}
+.cafe-q p{margin:0; word-break:keep-all; overflow-wrap:break-word}
+.cafe-q p + p{margin-top:.45rem}
+.cafe-q cite{display:block; margin-top:.55rem; font-style:normal; font-family:var(--sans); font-size:.7rem; letter-spacing:.03em; line-height:1.55; color:var(--ink-3)}
+.cafe-photos{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.9rem .7rem; margin:1.35rem 0 0}
+.cafe-photos figure{margin:0; min-width:0}
+.cafe-photos img{width:100%; height:auto; border-radius:1px; box-shadow:0 0 0 1px var(--rule), 0 22px 44px -30px rgba(0,0,0,.95)}
+.cafe-photos figcaption{margin-top:.4rem; font-family:var(--sans); font-size:.64rem; line-height:1.5; color:var(--ink-3); word-break:keep-all; overflow-wrap:break-word}
+@media (min-width:760px){
+  .cafe-photos{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .cafe-photos figure:nth-child(-n+3){grid-column:span 2}
+  .cafe-photos figure:nth-child(n+4){grid-column:span 3}
+}
+.cafe-credit{margin:.85rem 0 0; font-family:var(--sans); font-size:.64rem; letter-spacing:.02em; line-height:1.55; color:var(--ink-3)}
 </style>
 </head>
 <body id="top">
@@ -3272,9 +3309,9 @@ p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
       <p class="kicker"><span class="t" lang="ko">방송 · 언론 · 특강 아카이브</span><span class="t" lang="en">Broadcast, Press &amp; Lectures — Archive</span></p>
       <h2><span class="t" lang="ko">영화감독 민병훈 — 방송 · 언론 · 특강 아카이브</span><span class="t en" lang="en">Byunghun Min — Broadcast, Press &amp; Lectures Archive</span></h2>
       <p class="lead t" lang="ko">1998년 데뷔 이래 KBS · SBS · JTBC · YTN · 한겨레TV의 보도와 인터뷰, 라디오 대담, 영화제 · 기업 · 대학 특강, 전시와 미디어아트 현장 영상, 그리고 신문 · 언론 보도 87건을 한데 모았습니다.</p>
-      <p class="lead t" lang="ko">유튜브 영상 73편은 제목 · 채널 · 날짜 · 길이를 하나하나 확인해 네 갈래로 나눴고, 신문 · 언론 보도 87건은 매체 · 날짜 · 제목과 원문 링크를 확인해 다섯째 갈래에 모았습니다. 제목을 누르면 유튜브나 기사 원문으로 이어집니다.</p>
+      <p class="lead t" lang="ko">유튜브 영상 73편은 제목 · 채널 · 날짜 · 길이를 하나하나 확인해 네 갈래로 나눴고, 신문 · 언론 보도 87건은 매체 · 날짜 · 제목과 원문 링크를 확인해 다섯째 갈래에 모았습니다. 제목을 누르면 유튜브나 기사 원문으로 이어집니다. 다음 카페에 남아 있던 기사 · 관람기 · 독후감 · 사진 기록 8건은 2013년부터 2024년까지 연대순으로 여섯째 갈래에 실었습니다.</p>
       <p class="lead t" lang="en">73 YouTube videos — reports and interviews from KBS, SBS, JTBC, YTN and Hankyoreh TV, radio conversations, festival, corporate and university talks, and films from exhibitions and media art — together with 87 newspaper and press articles.</p>
-      <p class="lead t" lang="en">Each of the 73 videos has been checked for title, channel, date and running time and grouped in four parts. The 87 press items in the fifth part have been checked for outlet, date, title and original link. Select a title to open the video or the article.</p>
+      <p class="lead t" lang="en">Each of the 73 videos has been checked for title, channel, date and running time and grouped in four parts. The 87 press items in the fifth part have been checked for outlet, date, title and original link. Select a title to open the video or the article. Eight Daum Cafe records — articles, viewing notes, a reading and a photo record — sit in the sixth part, in chronological order from 2013 to 2024.</p>
     </div>
 
     <div class="arc-groups">
@@ -3948,8 +3985,205 @@ p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
         </div>
       </div>
     </div>
+    <div class="cafe-arch" id="cafe">
+      <h3 class="arc-h"><span class="t" lang="ko">⑥ 다음 카페 기록</span><span class="t" lang="en">⑥ Daum Cafe Records</span> <span class="arc-n">8</span></h3>
+      <p class="cafe-intro t" lang="ko">다음 카페에 남아 있던 기사 · 관람기 · 독후감 · 사진 기록 여덟 건을 2013년부터 2024년까지 연대순으로 실었다. 제목과 인용은 원문을 따랐고, 영문 제목은 원제의 뜻을 옮긴 것이다.</p>
+      <p class="cafe-intro t" lang="en">Eight pieces left on Daum Cafe — articles, viewing notes, a reading and a photo record — in chronological order from 2013 to 2024. Titles and quotations follow the originals; English titles translate them.</p>
+      <ol class="cafe-list">
 
-    <p class="arc-note"><span class="t" lang="ko">제목 · 채널 · 날짜 · 길이는 유튜브에 표시된 값 그대로입니다. 연합뉴스 보도 영상 두 편(08 · 09)은 유튜브 채널 이름이 ‘Tim Spargel’로 되어 있으나, 영상 설명에 연합뉴스 보도라고 밝히고 있습니다. ⑤ 신문 · 언론 보도는 매체 · 날짜 · 제목과 원문 링크를 2026년 12월 21일 하나하나 확인해 실었고, 오마이스타 2020년 11월 27일 글은 2026년 12월 25일 원문을 확인해 더했습니다(영문판의 기사 제목은 원제의 뜻을 옮긴 것입니다).</span><span class="t" lang="en">Titles, channels, dates and running times are as YouTube shows them. The two Yonhap News videos sit on the YouTube channel “Tim Spargel”, whose descriptions credit Yonhap News. The press items in part ⑤ were each checked for outlet, date, title and original link on 21 December 2026; the OhmyStar article of 27 November 2020 was added after its original was checked on 25 December 2026. English titles are translations of the originals.</span></p>
+        <li class="cafe-item">
+          <p class="cafe-meta"><span class="cafe-no">01</span><span class="cafe-date"><span class="t" lang="ko">2013. 12. 16.</span><span class="t" lang="en">16 Dec 2013</span></span><span class="cafe-src"><span class="t" lang="ko">ALMA ART 가톨릭문화원 카페 · 도란도란 · 글 .수선화*</span><span class="t" lang="en">ALMA ART Catholic Cultural Center, Daum Cafe · written by .수선화*</span></span></p>
+          <h4 class="cafe-ti"><a href="https://m.cafe.daum.net/kcdance/9AUZ/9814" target="_blank" rel="noopener"><span class="t" lang="ko">영화 〈터치〉… 감독과 함께 문화원을 찾다 그리고 생명의 존엄을 이야기하다</span><span class="t" lang="en">Touch at the cultural center — with the director, on the dignity of life</span><span class="cafe-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="cafe-body">
+            <div class="cafe-text">
+              <p class="t" lang="ko">2013년 12월 16일, ALMA ART 가톨릭문화원에서 영화 〈터치〉를 상영하고 민병훈 감독과 이야기를 나눴다.</p>
+              <p class="t" lang="ko">미사 시간에 맞추느라 감독이 손수 1시간 분량으로 다시 편집한 판본이 걸렸고, 상영이 끝나자 감독이 마이크를 잡았다. 문화원에서 영화를 상영한 뒤 감독이 직접 나와 작품을 이야기한 것은 그때가 처음이었다.</p>
+              <p class="t" lang="ko">글쓴이는 〈터치〉가 ‘생명의 존엄함’을 묻는 영화라며, 사슴이 상징하는 양심과 ‘용서’의 릴레이를 차분히 따라간다.</p>
+              <p class="t" lang="ko">그리고 용서가 사람을 살리고 세상을 살린다는 것이 글쓴이의 결론이다.</p>
+              <p class="t" lang="en">On 16 December 2013, ALMA ART Catholic Cultural Center screened Touch and held a conversation with director Byunghun Min.</p>
+              <p class="t" lang="en">He had re-cut the film to an hour so that it could be shown during Mass; when it ended he took the microphone — the first time a director had spoken there after a screening.</p>
+              <p class="t" lang="en">The writer reads Touch as a film that asks about the dignity of life, following the deer that stands for conscience and the relay of forgiveness.</p>
+              <p class="t" lang="en">Forgiveness, the writer concludes, is what saves a person and the world.</p>
+              <p class="cafe-link"><a href="https://m.cafe.daum.net/kcdance/9AUZ/9814" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <blockquote class="cafe-q">
+              <p class="t" lang="ko">“좋은 영화 백 편만 보십시오. 재미있는 영화도 보시되 좋은 영화, 일주일에 한 편씩 백 편만 보면 우리의 생각이 변할 것입니다.”</p>
+              <p class="t" lang="en">“Watch a hundred good films. Watch fun films too, but one good film a week — a hundred of them — and our thinking will change.”</p>
+              <cite><span class="t" lang="ko">민병훈 감독, 문화원 상영 후 인사, 2013. 12. 16.</span><span class="t" lang="en">Director Byunghun Min, after the screening, 16 Dec 2013</span></cite>
+            </blockquote>
+          </div>
+        </li>
+
+        <li class="cafe-item">
+          <p class="cafe-meta"><span class="cafe-no">02</span><span class="cafe-date"><span class="t" lang="ko">2015. 7. 15.</span><span class="t" lang="en">15 Jul 2015</span></span><span class="cafe-src"><span class="t" lang="ko">ALMA ART 가톨릭문화원 카페 · 영화 · 제작후원 · 글 .수선화*</span><span class="t" lang="en">ALMA ART Catholic Cultural Center, Daum Cafe · written by .수선화*</span></span></p>
+          <h4 class="cafe-ti"><a href="https://m.cafe.daum.net/kcdance/2YWD/237" target="_blank" rel="noopener"><span class="t" lang="ko">영화 〈사랑이 이긴다〉를 우리가 꼭 봐야 하는 이유!!</span><span class="t" lang="en">Why we must see Love Never Fails</span><span class="cafe-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="cafe-body">
+            <div class="cafe-text">
+              <p class="t" lang="ko">〈사랑이 이긴다〉 개봉을 앞두고 ALMA ART 가톨릭문화원 카페에 올라온 응원의 글이다.</p>
+              <p class="t" lang="ko">글쓴이는 돈이 되는 영화에만 스크린이 쏠리는 풍경을 안타까워하며, 몇 편의 영화 가운데 고르게 하는 것은 “우리의 취향과 다양성을 무시한 폭력”이라고 쓴다.</p>
+              <p class="t" lang="ko">그리고 시대의 아픔과 소외된 사람들을 스크린 한복판으로 끌어내고 인간의 존엄성을 선포하는 영화를 묵묵히 만드는 이들 가운데 민병훈 감독이 있다고 말한다.</p>
+              <p class="t" lang="ko">이 영화를 꼭 봐야 하는 까닭은 “그들을 위해서가 아니라 우리 자신을 위해서”라고 적는다.</p>
+              <p class="t" lang="en">Written for the ALMA ART Catholic Cultural Center cafe ahead of the release of Love Never Fails.</p>
+              <p class="t" lang="en">The writer laments that screens go only to films that make money, and calls a choice among a handful of films “a violence against our taste and our variety”.</p>
+              <p class="t" lang="en">Among those who quietly bring the pain of the age and the marginalised to the centre of the screen, and proclaim the dignity of the human being, the writer counts director Byunghun Min.</p>
+              <p class="t" lang="en">We must see this film, the piece ends, “not for their sake but for our own”.</p>
+              <p class="cafe-link"><a href="https://m.cafe.daum.net/kcdance/2YWD/237" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <blockquote class="cafe-q">
+              <p class="t" lang="ko">“다른 영화들과 함께 이런 감독들이 애써 만든 영화도 봐 줘야 한다. 그들을 위해서가 아니라 우리 자신을 위해서. 그들이 외롭고 힘들어 이런 작업을 포기하기 전에 그들을 지지하고 응원하는 사람들이 있다는 것을 보여 줘야 한다.”</p>
+              <p class="t" lang="en">“Alongside the other films, we must also see the films these directors have made with such effort. Not for their sake but for our own. Before they grow lonely and tired and give up this work, we must show them that there are people who stand by them and cheer them on.”</p>
+              <cite><span class="t" lang="ko">.수선화*, ALMA ART 가톨릭문화원 카페, 2015. 7. 15.</span><span class="t" lang="en">.수선화*, ALMA ART Catholic Cultural Center cafe, 15 Jul 2015</span></cite>
+            </blockquote>
+          </div>
+        </li>
+
+        <li class="cafe-item">
+          <p class="cafe-meta"><span class="cafe-no">03</span><span class="cafe-date"><span class="t" lang="ko">2015. 9. 9.</span><span class="t" lang="en">9 Sep 2015</span></span><span class="cafe-src"><span class="t" lang="ko">천주교 진보성당 카페 · 데레사 · 평화방송 이광수 기자</span><span class="t" lang="en">Jinbo Catholic Church, Daum Cafe · reposted by 데레사 · article by Lee Gwang-su, Catholic Peace Broadcasting</span></span></p>
+          <h4 class="cafe-ti"><a href="https://m.cafe.daum.net/wlsqhtjdekd/lL17/143" target="_blank" rel="noopener"><span class="t" lang="ko">영화 〈사랑이 이긴다〉… 가톨릭 사제들이 단독 투자한 이유?</span><span class="t" lang="en">Love Never Fails — why Catholic priests invested on their own</span><span class="cafe-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="cafe-body">
+            <div class="cafe-text">
+              <p class="t" lang="ko">2015년 9월 9일, 평화방송 이광수 기자가 전한 기사를 천주교 진보성당 카페에 옮겨 실은 글이다. 〈사랑이 이긴다〉 개봉을 하루 앞둔 날이었다.</p>
+              <p class="t" lang="ko">한국가톨릭문화원은 사제들이 이 영화에 단독 투자한 이유로 “인간의 생명과 사랑, 용서, 화해, 행복한 가족 자체가 천주교가 추구하는 소중한 가치이기 때문”이라고 밝혔다.</p>
+              <p class="t" lang="ko">춘천교구 김광근 신부를 비롯한 신부 50여 명이 기부펀드를 조성했고, 수익을 나누는 대신 수익과 투자금 전액을 문화예술 분야에 기부하는 형식이었다.</p>
+              <p class="t" lang="ko">1998년 설립된 한국가톨릭문화원은 가톨릭의 보편적 가치를 문화예술로 나누는 공익법인이다. 이 영화는 한국 최초로 가톨릭이 단독 투자한 작품이자 뮤지컬 배우 최정원의 첫 스크린 데뷔작이었다.</p>
+              <p class="t" lang="en">An article by reporter Lee Gwang-su of Catholic Peace Broadcasting (cpbc), posted on the Jinbo Catholic Church cafe on 9 September 2015, the day before Love Never Fails opened.</p>
+              <p class="t" lang="en">The Korean Catholic Cultural Center gave the priests’ reason for investing solely in this film: “human life and love, forgiveness, reconciliation and the happy family in it are themselves the precious values the Catholic Church seeks”.</p>
+              <p class="t" lang="en">Some fifty priests, led by Fr. Kim Gwang-geun of the Chuncheon Diocese, raised a donation fund: rather than dividing profits, all proceeds and the principal were to be given to culture and the arts.</p>
+              <p class="t" lang="en">Founded in 1998 as a public-interest corporation that shares the universal values of Catholicism through culture and the arts, the Center was part of a first in Korea — a film financed solely by Catholics, and the screen debut of musical actor Choi Jung-won.</p>
+              <p class="cafe-link"><a href="https://m.cafe.daum.net/wlsqhtjdekd/lL17/143" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <blockquote class="cafe-q">
+              <p class="t" lang="ko">“명절을 앞두고 가족의 소중함과 사랑의 신뢰가 깊어지는 계기가 됐으면 한다. 종교가 선사하는 명절선물이기를 바란다.”</p>
+              <p class="t" lang="en">“With the holiday ahead, I hope this becomes an occasion for the preciousness of family and the trust of love to deepen. May it be a holiday gift from religion.”</p>
+              <cite><span class="t" lang="ko">박유진 신부, 한국가톨릭문화원 원장, 2015. 9. 9.</span><span class="t" lang="en">Fr. Park Yu-jin, director of the Korean Catholic Cultural Center, 9 Sep 2015</span></cite>
+            </blockquote>
+          </div>
+        </li>
+
+        <li class="cafe-item">
+          <p class="cafe-meta"><span class="cafe-no">04</span><span class="cafe-date"><span class="t" lang="ko">2017. 6. 28.</span><span class="t" lang="en">28 Jun 2017</span></span><span class="cafe-src"><span class="t" lang="ko">서푼짜리 오페라 카페 · 감상목록 · 서푼짜리오페라</span><span class="t" lang="en">Seopunjjari Opera, Daum Cafe · written by Seopunjjari Opera</span></span></p>
+          <h4 class="cafe-ti"><a href="https://m.cafe.daum.net/dreigroschenoper/Clns/943" target="_blank" rel="noopener"><span class="t" lang="ko">화가영화 〈펑정지에는 펑정지에다〉 — 프로덕션 노트, 그리고 이도훈의 글</span><span class="t" lang="en">Painting on film — I’m Feng: production notes and a critique by Lee Do-hoon</span><span class="cafe-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="cafe-body">
+            <div class="cafe-text">
+              <p class="t" lang="ko">중국 화가 펑정지에의 초상화와 내면을 다룬 장편 〈펑정지에는 펑정지에다〉(I’m Feng, 66분)의 프로덕션 노트와 줄거리, 연출의도를 한데 모은 글이다.</p>
+              <p class="t" lang="ko">함께 단편 〈가면과 거울〉(2012)과 〈감각의 경로〉(2015)의 소개가 실렸다.</p>
+              <p class="t" lang="ko">감독은 “서사를 파괴하고 온전히 화가의 내면과 이미지, 그리고 꿈에 집중”하기 위해 화면을 둘로 나눴다가 다시 하나로 합친다고 밝혔다.</p>
+              <p class="t" lang="ko">한국독립영화협회 비평분과 이도훈은 민병훈 감독이 “실재와 비실재의 대립 구도를 넘어서 예술이라는 영역 그 자체에 관심”을 둔다고 평했다.</p>
+              <p class="t" lang="en">Production notes, synopsis and the director’s statement for I’m Feng (66 min), a feature on the Chinese painter Feng Zhengjie, gathered in one post.</p>
+              <p class="t" lang="en">The post also introduces two shorts, Mask and Mirror (2012) and The Pathway to Senses (2015).</p>
+              <p class="t" lang="en">Min explains that he split the screen in two and then joined it again so as to “destroy the narrative and give everything to the painter’s inner world, his images and his dreams”.</p>
+              <p class="t" lang="en">Lee Do-hoon of the criticism division of the Korean Independent Film Association writes that Min looks “beyond the opposition of the real and the unreal to the realm of art itself”.</p>
+              <p class="cafe-link"><a href="https://m.cafe.daum.net/dreigroschenoper/Clns/943" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <blockquote class="cafe-q">
+              <p class="t" lang="ko">“민병훈 감독은 실재와 비실재의 대립 구도를 넘어서 예술이라는 영역 그 자체에 관심을 갖는다. … 예술이 영화로 들어오는 혹은 영화가 예술로 나아가는 과정이 궁금한 관객에게 좋은 관람 경험을 선사할 것이다.”</p>
+              <p class="t" lang="en">“Director Byunghun Min looks beyond the opposition of the real and the unreal to the realm of art itself. … The two films will give a fine viewing experience to anyone curious about how art enters film, or film moves toward art.”</p>
+              <cite><span class="t" lang="ko">이도훈, 한국독립영화협회 비평분과 · 서푼짜리 오페라 카페, 2017. 6. 28.</span><span class="t" lang="en">Lee Do-hoon, Korean Independent Film Association · Seopunjjari Opera cafe, 28 Jun 2017</span></cite>
+            </blockquote>
+          </div>
+        </li>
+
+        <li class="cafe-item">
+          <p class="cafe-meta"><span class="cafe-no">05</span><span class="cafe-date"><span class="t" lang="ko">2017. 8. 30.</span><span class="t" lang="en">30 Aug 2017</span></span><span class="cafe-src"><span class="t" lang="ko">청전동성당 카페 · 행복한 영화 한편 · 007Peter 스크랩</span><span class="t" lang="en">Cheongjeon Catholic Church, Daum Cafe · scrap by 007Peter</span></span></p>
+          <h4 class="cafe-ti"><a href="https://m.cafe.daum.net/cj1990/OtHB/26" target="_blank" rel="noopener"><span class="t" lang="ko">민병훈필름–한국가톨릭문화원 제작, 영화 〈사랑이 이긴다〉를 보고</span><span class="t" lang="en">After seeing Love Never Fails — made by Min Byunghun Film and the Korean Catholic Cultural Center</span><span class="cafe-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="cafe-body">
+            <div class="cafe-text">
+              <p class="t" lang="ko">2017년 8월 30일 청전동성당 카페에 스크랩으로 올라온 〈사랑이 이긴다〉 관람기다.</p>
+              <p class="t" lang="ko">글쓴이는 부산국제영화제가 끝난 뒤 감독이 이 영화를 문화원에서 가장 먼저 상영하고 싶어 했다는 이야기와 함께, 어느 주일 문화원에서 열린 상영을 떠올린다.</p>
+              <p class="t" lang="ko">가족은 “행복과 사랑이 시작되는 곳이자 상처와 아픔이 시작되는 곳”이라며, 학교 성적을 매개로 드러나는 가족의 그늘을 ‘여우와 두루미’ 이야기에 빗대어 읽는다.</p>
+              <p class="t" lang="ko">누구도 거짓이 아니지만 “그 진실이 표출되는 방법이 틀렸을 뿐”이라고 말한 뒤, 잘못된 사랑에 상처받은 가족을 올바른 사랑으로 치유하는 과정이 이 영화라고 적는다.</p>
+              <p class="t" lang="en">A viewer’s piece on Love Never Fails, carried as a scrap on the Cheongjeon Catholic Church cafe on 30 August 2017.</p>
+              <p class="t" lang="en">The writer recalls a Sunday screening at the cultural center, after Busan — the director had wished to show this film there first.</p>
+              <p class="t" lang="en">A family, the writer says, is “where a person’s happiness and love begin, and also where wounds and pain begin”, and reads the family’s shadow over school grades through the fable of the fox and the crane.</p>
+              <p class="t" lang="en">No one is lying, the writer adds; only “the way that truth comes out is wrong”. The film, then, is the healing of a family wounded by wrong love through right love.</p>
+              <p class="cafe-link"><a href="https://m.cafe.daum.net/cj1990/OtHB/26" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <blockquote class="cafe-q">
+              <p class="t" lang="ko">“좋은 영화 한편은 기도의 힘과 맞먹는다. 최소한 나에게 있어선…. 착하고 좋은 영화를 고집스럽게 만들고 있는 민병훈 감독은 우리 시대의 귀한 문화적 자산이라 할 수 있을 것이다.”</p>
+              <p class="t" lang="en">“A good film is a match for the power of prayer — at least for me. … Director Byunghun Min, who stubbornly makes kind and good films, is a precious cultural asset of our time.”</p>
+              <cite><span class="t" lang="ko">007Peter, 청전동성당 카페, 2017. 8. 30.</span><span class="t" lang="en">007Peter, Cheongjeon Catholic Church cafe, 30 Aug 2017</span></cite>
+            </blockquote>
+          </div>
+        </li>
+
+        <li class="cafe-item">
+          <p class="cafe-meta"><span class="cafe-no">06</span><span class="cafe-date"><span class="t" lang="ko">2020. 11. 2.</span><span class="t" lang="en">2 Nov 2020</span></span><span class="cafe-src"><span class="t" lang="ko">바이러시아 카페 · 유학상담실 · 글 이진희</span><span class="t" lang="en">ByRussia, Daum Cafe · written by Lee Jin-hui</span></span></p>
+          <h4 class="cafe-ti"><a href="https://m.cafe.daum.net/buyrussia/RLC4/67" target="_blank" rel="noopener"><span class="t" lang="ko">러시아 VGIK 유학파 민병훈 감독의 신작 〈기적〉, 서울독립영화제 개막작으로</span><span class="t" lang="en">Byunghun Min, trained at VGIK in Russia, opens Seoul Independent Film Festival with Miracle</span><span class="cafe-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="cafe-body">
+            <div class="cafe-text">
+              <p class="t" lang="ko">2020년 11월 2일, 바이러시아 카페 유학상담실에 올라온 글이다. 러시아국립영화대학(VGIK)에서 수학한 민병훈 감독의 신작 〈기적〉이 제46회 서울독립영화제 개막작으로 선정된 소식을 전한다.</p>
+              <p class="t" lang="ko">제주에서 만든 〈기적〉은 ‘세상의 모든 것은 결국 사라진다’는 것에 대한 슬픔과, 그래도 절대 잊혀지지 않는 사랑의 메시지를 담은 작품이라고 소개한다. 서장원이 장원 역을 맡았고 신인 박지연이 함께했다.</p>
+              <p class="t" lang="ko">첫 공개는 11월 26일 서울독립영화제 개막식이 열리는 CGV압구정 아트하우스에서였다.</p>
+              <p class="t" lang="ko">감독은 페이스북에 “제주에서 조용히 세 편의 영화를 만들었습니다”라고 쓰고, 일반 극장 상영 대신 사람들이 불러 주는 곳에서만 상영하는 ‘찾아가는 영화’로 관객을 만나겠다고 밝혔다고 전한다.</p>
+              <p class="t" lang="en">Posted on the study-abroad board of the ByRussia cafe on 2 November 2020, this note reports that Miracle — the new film of director Byunghun Min, who studied at the Russian State Institute of Cinematography (VGIK) — was chosen as the opening film of the 46th Seoul Independent Film Festival.</p>
+              <p class="t" lang="en">Miracle, made in Jeju, carries sorrow at the thought that everything in the world eventually disappears and, with it, a love that is never forgotten. Seo Jang-won plays Jang-won, with newcomer Park Ji-yeon opposite him.</p>
+              <p class="t" lang="en">It was first shown on 26 November at CGV Apgujeong Art House, where the festival opened.</p>
+              <p class="t" lang="en">The director wrote on Facebook that he had “quietly made three films in Jeju”, and said he would meet audiences through a ‘film that travels’ — screenings only where people call for it, not in general theatres.</p>
+              <p class="cafe-link"><a href="https://m.cafe.daum.net/buyrussia/RLC4/67" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <blockquote class="cafe-q">
+              <p class="t" lang="ko">“대한민국 최고의 독립영화제이자 한국 영화의 산소 탱크인 서울독립영화제에서 개막작으로 선정되었다는 소식은 마치 ‘기적’처럼 폭풍우가 지나가고 무지개가 활짝 펼쳐준 희망과 위로의 소식이었다.”</p>
+              <p class="t" lang="en">“News that we were chosen to open the Seoul Independent Film Festival — Korea’s finest independent film festival and the oxygen tank of Korean cinema — was, like a ‘miracle’, news of hope and comfort after the storm had passed and the rainbow opened wide.”</p>
+              <cite><span class="t" lang="ko">민병훈 감독, 2020. 11. 2. 기사에서.</span><span class="t" lang="en">Director Byunghun Min, quoted in the article, 2 Nov 2020</span></cite>
+            </blockquote>
+          </div>
+        </li>
+
+        <li class="cafe-item">
+          <p class="cafe-meta"><span class="cafe-no">07</span><span class="cafe-date"><span class="t" lang="ko">2021. 12. 23.</span><span class="t" lang="en">23 Dec 2021</span></span><span class="cafe-src"><span class="t" lang="ko">B급 윤리 카페 · 책을 읽고(고전-교양) · 글 흐르는 등불</span><span class="t" lang="en">B-grade Ethics, Daum Cafe · written by 흐르는 등불</span></span></p>
+          <h4 class="cafe-ti"><a href="https://m.cafe.daum.net/ethica-b/ceLd/116" target="_blank" rel="noopener"><span class="t" lang="ko">〈2021 고전-교양 33〉: 예술 영화의 세계 — 민병훈의 『영화가 이긴다』</span><span class="t" lang="en">2021 Classics &amp; Liberal Arts 33 — The world of art cinema: Byunghun Min’s Film Wins</span><span class="cafe-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="cafe-body">
+            <div class="cafe-text">
+              <p class="t" lang="ko">2021년 12월 23일, B급 윤리 카페의 ‘책을 읽고(고전-교양)’ 게시판에 올라온 『영화가 이긴다』 서평이다.</p>
+              <p class="t" lang="ko">글쓴이는 잉마르 베리만의 〈제7의 봉인〉, 타르코프스키의 〈희생〉, 테오 앙겔로풀로스의 〈율리시스의 시선〉을 예로 들며 예술 영화의 세계를 소개하고, 모스크바 영화학교를 졸업하고 작가적인 영화를 만들어 온 민병훈 감독이 2014년 이 책을 펴냈다고 전한다.</p>
+              <p class="t" lang="ko">책은 영화가 “대중들에게 흥미만을 주는 오락 도구가 아니라, 영화를 만드는 작가들의 메시지를 담은 예술적 수단”이라는 점을 밝히고, 영화를 “이미지가 그 자신의 고유한 힘을 발휘할 수 있도록 해주는 얼마 남지 않은 소중한 매체”라고 부른다.</p>
+              <p class="t" lang="ko">글쓴이는 예술 영화의 표현이 “결코 감독들의 잘난 체가 아니”라며 “그들은 공감할 수 있는 사람들을 기다리는 것”이라는 저자의 말을 따라, 작가의 의도와 사고 구조 속으로 들어가 “그 바다, 그 의식 속”에 잠수할 때 직관이 더 생생해진다고 전한다.</p>
+              <p class="t" lang="ko">영화의 다양성에 대한 가치가 아직도 존재한다는 점에서, 예술 영화의 의미를 다시 생각하는 것은 중요한 일이라고 글쓴이는 맺는다.</p>
+              <p class="t" lang="en">A review of Film Wins (2014) posted on 23 December 2021 on the ‘Reading books’ board of the B-grade Ethics cafe.</p>
+              <p class="t" lang="en">The writer opens the world of art cinema with Ingmar Bergman’s The Seventh Seal, Tarkovsky’s The Sacrifice and Theo Angelopoulos’s Ulysses’ Gaze, and notes that Byunghun Min — a graduate of the Moscow film school who makes authorial films — published this book in 2014.</p>
+              <p class="t" lang="en">The book shows that film is “not merely an entertainment tool that gives the public interest, but an artistic means carrying the messages of the filmmakers”, and calls film “a precious medium, one of the few left, that lets the image put forth its own proper power”.</p>
+              <p class="t" lang="en">Following the author’s words that the expression of art cinema “is never the directors showing off — they are waiting for people who can feel it”, the writer says intuition grows more vivid when one dives “into that sea, into that consciousness”.</p>
+              <p class="t" lang="en">The writer closes by saying that, since the value of variety in film still exists, it is important to think again about what art cinema means.</p>
+              <p class="cafe-link"><a href="https://m.cafe.daum.net/ethica-b/ceLd/116" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <blockquote class="cafe-q">
+              <p class="t" lang="ko">“영화라는 것은 이미지가 그 자신의 고유한 힘을 발휘할 수 있도록 해주는 얼마 남지 않은 소중한 매체입니다. 그것은 결코 감독들의 잘난 체가 아닙니다. 그들은 공감할 수 있는 사람들을 기다리는 것입니다.”</p>
+              <p class="t" lang="en">“Film is a precious medium, one of the few left, that lets the image put forth its own proper power. That expression is never the directors showing off. They are waiting for people who can feel it.”</p>
+              <cite><span class="t" lang="ko">민병훈, 『영화가 이긴다』(가쎄, 2014) — 흐르는 등불의 서평에서 인용, 2021. 12. 23.</span><span class="t" lang="en">Byunghun Min, Film Wins (Gasse, 2014), quoted in the review, 23 Dec 2021</span></cite>
+            </blockquote>
+          </div>
+        </li>
+
+        <li class="cafe-item">
+          <p class="cafe-meta"><span class="cafe-no">08</span><span class="cafe-date"><span class="t" lang="ko">2024. 5. 1.</span><span class="t" lang="en">1 May 2024</span></span><span class="cafe-src"><span class="t" lang="ko">천주교 서울대교구 월계동성당 카페 · 홍보분과</span><span class="t" lang="en">Wolgye-dong Catholic Church, Archdiocese of Seoul, Daum Cafe · PR committee</span></span></p>
+          <h4 class="cafe-ti"><a href="https://m.cafe.daum.net/catholicwolgye/RXRi/209" target="_blank" rel="noopener"><span class="t" lang="ko">영화 〈약속〉 상영, 그리고 민병훈 감독과의 대화</span><span class="t" lang="en">Screening of Promise and a conversation with director Byunghun Min</span><span class="cafe-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="cafe-body cafe-body-one">
+            <div class="cafe-text">
+              <p class="t" lang="ko">2024년 5월 1일, 천주교 서울대교구 월계동성당 카페에 홍보분과가 올린 사진 기록이다. 본문 글 없이 제목과 사진 다섯 장만 올라와 있다.</p>
+              <p class="t" lang="ko">성당에서 다큐멘터리 〈약속〉을 상영하고 민병훈 감독과의 대화를 가졌다.</p>
+              <p class="t" lang="ko">스크린에는 〈약속〉 포스터와 함께 ‘민병훈 감독님과의 대화’라는 화면이 떴고, 감독이 단상에 올라 마이크를 들었다.</p>
+              <p class="t" lang="ko">성당 좌석을 채운 참석자들, 입구에 놓인 책들, 상영 뒤 책에 사인을 하는 감독의 모습이 사진에 담겼다.</p>
+              <p class="t" lang="en">A photographic record posted by the PR committee of Wolgye-dong Catholic Church (Archdiocese of Seoul) on 1 May 2024 — a title and five photographs, with no body text.</p>
+              <p class="t" lang="en">The parish screened the documentary Promise and held a conversation with director Byunghun Min.</p>
+              <p class="t" lang="en">On the screen were the poster of Promise and the words ‘a conversation with director Byunghun Min’; the director stood at the lectern with a microphone.</p>
+              <p class="t" lang="en">The photographs show the hall filled with people, the books laid out at the entrance, and the director signing copies after the screening.</p>
+              <p class="cafe-link"><a href="https://m.cafe.daum.net/catholicwolgye/RXRi/209" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+          </div>
+          <div class="cafe-photos">
+            <figure><img src="./assets/arc-wolgye-20240501-01.jpg" width="1400" height="1050" alt="〈약속〉 상영 뒤 단상에서 마이크를 든 민병훈 감독. 뒤 스크린에 ‘민병훈 감독님과의 대화’." loading="lazy"><figcaption><span class="t" lang="ko">〈약속〉 상영 뒤 단상에서 마이크를 든 민병훈 감독.</span><span class="t" lang="en">Byunghun Min at the lectern after the screening.</span></figcaption></figure>
+            <figure><img src="./assets/arc-wolgye-20240501-02.jpg" width="1400" height="1050" alt="스크린 앞에서 이야기를 이어가는 민병훈 감독." loading="lazy"><figcaption><span class="t" lang="ko">스크린 앞에서 이야기를 이어가는 감독.</span><span class="t" lang="en">The director continues, in front of the screen.</span></figcaption></figure>
+            <figure><img src="./assets/arc-wolgye-20240501-03.jpg" width="1400" height="1050" alt="성당 좌석을 가득 채운 참석자들." loading="lazy"><figcaption><span class="t" lang="ko">성당 좌석을 채운 참석자들.</span><span class="t" lang="en">The congregation filling the pews.</span></figcaption></figure>
+            <figure><img src="./assets/arc-wolgye-20240501-04.jpg" width="1200" height="1600" alt="성당 입구에 마련된 책 판매대." loading="lazy"><figcaption><span class="t" lang="ko">입구에 마련된 책 판매대.</span><span class="t" lang="en">The book table at the entrance.</span></figcaption></figure>
+            <figure><img src="./assets/arc-wolgye-20240501-05.jpg" width="1200" height="1600" alt="상영 뒤 책에 사인을 하는 민병훈 감독." loading="lazy"><figcaption><span class="t" lang="ko">상영 뒤 책에 사인을 하는 감독.</span><span class="t" lang="en">The director signs books after the screening.</span></figcaption></figure>
+          </div>
+          <p class="cafe-credit"><span class="t" lang="ko">사진 — 천주교 서울대교구 월계동성당 홍보분과 · 다음 카페, 2024. 5. 1.</span><span class="t" lang="en">Photographs — PR committee, Wolgye-dong Catholic Church (Archdiocese of Seoul) · Daum Cafe, 1 May 2024</span></p>
+        </li>
+
+      </ol>
+    </div>
+
+    <p class="arc-note"><span class="t" lang="ko">제목 · 채널 · 날짜 · 길이는 유튜브에 표시된 값 그대로입니다. 연합뉴스 보도 영상 두 편(08 · 09)은 유튜브 채널 이름이 ‘Tim Spargel’로 되어 있으나, 영상 설명에 연합뉴스 보도라고 밝히고 있습니다. ⑤ 신문 · 언론 보도는 매체 · 날짜 · 제목과 원문 링크를 2026년 12월 21일 하나하나 확인해 실었고, 오마이스타 2020년 11월 27일 글은 2026년 12월 25일 원문을 확인해 더했습니다(영문판의 기사 제목은 원제의 뜻을 옮긴 것입니다). ⑥ 다음 카페 기록 8건은 2026년 12월 28일 원문을 확인해 2013년부터 2024년까지 연대순으로 실었고, 카페 접근 제한으로 열리지 않은 링크 네 건은 싣지 못했습니다.</span><span class="t" lang="en">Titles, channels, dates and running times are as YouTube shows them. The two Yonhap News videos sit on the YouTube channel “Tim Spargel”, whose descriptions credit Yonhap News. The press items in part ⑤ were each checked for outlet, date, title and original link on 21 December 2026; the OhmyStar article of 27 November 2020 was added after its original was checked on 25 December 2026. English titles are translations of the originals. The eight records of part ⑥ were checked against the originals on 28 December 2026 and are given in chronological order from 2013 to 2024; four links that could not be opened because of the cafe’s access restriction are not included.</span></p>
     <p class="arc-cta"><a class="yt-sub yt-sub-lg" href="https://www.youtube.com/@minbyunghuntv?sub_confirmation=1" target="_blank" rel="noopener"><span class="t" lang="ko">민병훈 TV 구독하기 <span class="yt-ar" aria-hidden="true">↗</span></span><span class="t" lang="en">Subscribe on YouTube <span class="yt-ar" aria-hidden="true">↗</span></span></a></p>
   </div>
 </section>
