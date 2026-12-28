@@ -2728,6 +2728,39 @@ p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
   .cafe-photos figure:nth-child(n+4){grid-column:span 3}
 }
 .cafe-credit{margin:.85rem 0 0; font-family:var(--sans); font-size:.64rem; letter-spacing:.02em; line-height:1.55; color:var(--ink-3)}
+/* ---------------------------------------------------------------- ⑦ 초기 보도 기록 · 다음 뉴스 (2026-12-28) */
+.news-arch{margin-top:clamp(2.2rem,4.2vw,3.4rem); padding-top:clamp(1.4rem,2.8vw,2rem); border-top:1px solid var(--rule); scroll-margin-top:104px}
+.news-arch .arc-h{margin-bottom:.5rem}
+.news-intro{margin:.2rem 0 .4rem; max-width:var(--measure); font-size:.9rem; line-height:1.7; color:var(--ink-2); word-break:keep-all; overflow-wrap:break-word}
+.news-intro + .news-intro{margin-top:.3rem}
+.news-list{list-style:none; margin:1rem 0 0; padding:0}
+.news-item{padding:1.5rem 0 1.65rem; border-top:1px solid var(--rule-soft)}
+.news-item:first-child{border-top:1px solid var(--rule)}
+.news-meta{display:flex; flex-wrap:wrap; align-items:baseline; gap:.15rem .8rem; margin:0 0 .4rem; font-family:var(--sans); font-size:.7rem; line-height:1.6; letter-spacing:.03em; color:var(--ink-3)}
+.news-no{color:var(--tung-dim); letter-spacing:.1em}
+.news-date{color:var(--tung)}
+.news-src{color:var(--ink-3)}
+.news-ti{margin:0 0 .7rem; font-family:var(--serif); font-weight:600; font-size:clamp(1.05rem,1.1rem + .5vw,1.24rem); line-height:1.5; letter-spacing:.005em; word-break:keep-all; overflow-wrap:break-word}
+.news-ti a{text-decoration:none; color:var(--ink)}
+.news-ti a:hover, .news-ti a:focus-visible{color:var(--tung)}
+.news-ext{display:inline-block; margin-left:.35rem; font-family:var(--sans); font-size:.78rem; font-weight:400; color:var(--tung-dim); opacity:.7; vertical-align:.12em}
+.news-body{display:grid; gap:.95rem 2.6rem}
+@media (min-width:900px){.news-body{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); align-items:start}}
+.news-text p{margin:0; max-width:var(--measure); font-size:.95rem; line-height:1.75; color:var(--ink-2); word-break:keep-all; overflow-wrap:break-word}
+.news-text p + p{margin-top:.5rem}
+.news-text p.news-link{margin-top:.85rem; font-family:var(--sans); font-size:.72rem; letter-spacing:.03em; color:var(--ink-3)}
+.news-link a{color:var(--tung-dim); text-decoration:none; border-bottom:1px solid var(--tung-dim); padding-bottom:1px}
+.news-link a:hover, .news-link a:focus-visible{color:var(--tung); border-color:var(--tung)}
+.news-q{margin:0; padding:.1rem 0 .1rem 1rem; border-left:1px solid var(--tung-dim); font-size:.98rem; line-height:1.75; color:var(--ink)}
+.news-q p{margin:0; word-break:keep-all; overflow-wrap:break-word}
+.news-q p + p{margin-top:.45rem}
+.news-q cite{display:block; margin-top:.55rem; font-style:normal; font-family:var(--sans); font-size:.7rem; letter-spacing:.03em; line-height:1.55; color:var(--ink-3)}
+.news-side{display:grid; gap:1.1rem; min-width:0; align-content:start}
+.news-photo{margin:1.1rem 0 0; min-width:0}
+.news-side .news-photo{margin:0}
+.news-photo img{display:block; width:auto; max-width:100%; height:auto; border-radius:1px; box-shadow:0 0 0 1px var(--rule), 0 22px 44px -30px rgba(0,0,0,.95)}
+.news-photo figcaption{margin-top:.45rem; font-family:var(--sans); font-size:.68rem; line-height:1.55; color:var(--ink-2); word-break:keep-all; overflow-wrap:break-word}
+.news-cr{display:block; margin-top:.12rem; font-size:.64rem; color:var(--ink-3)}
 </style>
 </head>
 <body id="top">
@@ -3310,10 +3343,10 @@ p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
     <div class="sec-head">
       <p class="kicker"><span class="t" lang="ko">방송 · 언론 · 특강 아카이브</span><span class="t" lang="en">Broadcast, Press &amp; Lectures — Archive</span></p>
       <h2><span class="t" lang="ko">영화감독 민병훈 — 방송 · 언론 · 특강 아카이브</span><span class="t en" lang="en">Byunghun Min — Broadcast, Press &amp; Lectures Archive</span></h2>
-      <p class="lead t" lang="ko">1998년 데뷔 이래 KBS · SBS · JTBC · YTN · 한겨레TV의 보도와 인터뷰, 라디오 대담, 영화제 · 기업 · 대학 특강, 전시와 미디어아트 현장 영상, 그리고 신문 · 언론 보도 87건을 한데 모았습니다.</p>
-      <p class="lead t" lang="ko">유튜브 영상 73편은 제목 · 채널 · 날짜 · 길이를 하나하나 확인해 네 갈래로 나눴고, 신문 · 언론 보도 87건은 매체 · 날짜 · 제목과 원문 링크를 확인해 다섯째 갈래에 모았습니다. 제목을 누르면 유튜브나 기사 원문으로 이어집니다. 다음 카페에 남아 있던 기사 · 관람기 · 독후감 · 사진 기록 8건은 2013년부터 2024년까지 연대순으로 여섯째 갈래에 실었습니다.</p>
-      <p class="lead t" lang="en">73 YouTube videos — reports and interviews from KBS, SBS, JTBC, YTN and Hankyoreh TV, radio conversations, festival, corporate and university talks, and films from exhibitions and media art — together with 87 newspaper and press articles.</p>
-      <p class="lead t" lang="en">Each of the 73 videos has been checked for title, channel, date and running time and grouped in four parts. The 87 press items in the fifth part have been checked for outlet, date, title and original link. Select a title to open the video or the article. Eight Daum Cafe records — articles, viewing notes, a reading and a photo record — sit in the sixth part, in chronological order from 2013 to 2024.</p>
+      <p class="lead t" lang="ko">1998년 데뷔 이래 KBS · SBS · JTBC · YTN · 한겨레TV의 보도와 인터뷰, 라디오 대담, 영화제 · 기업 · 대학 특강, 전시와 미디어아트 현장 영상, 그리고 신문 · 언론 보도 87건과 다음 뉴스 초기 보도 10건을 한데 모았습니다.</p>
+      <p class="lead t" lang="ko">유튜브 영상 73편은 제목 · 채널 · 날짜 · 길이를 하나하나 확인해 네 갈래로 나눴고, 신문 · 언론 보도 87건은 매체 · 날짜 · 제목과 원문 링크를 확인해 다섯째 갈래에 모았습니다. 제목을 누르면 유튜브나 기사 원문으로 이어집니다. 다음 카페에 남아 있던 기사 · 관람기 · 독후감 · 사진 기록 8건은 2013년부터 2024년까지 연대순으로 여섯째 갈래에 실었습니다. 다음 뉴스에 남아 있던 1999년부터 2007년까지의 초기 보도 10건은 매체 · 날짜 · 제목과 원문 링크, 보도 사진 네 장과 함께 연대순으로 일곱째 갈래에 실었습니다.</p>
+      <p class="lead t" lang="en">73 YouTube videos — reports and interviews from KBS, SBS, JTBC, YTN and Hankyoreh TV, radio conversations, festival, corporate and university talks, and films from exhibitions and media art — together with 87 newspaper and press articles and ten early articles from Daum News, 1999 to 2007.</p>
+      <p class="lead t" lang="en">Each of the 73 videos has been checked for title, channel, date and running time and grouped in four parts. The 87 press items in the fifth part have been checked for outlet, date, title and original link. Select a title to open the video or the article. Eight Daum Cafe records — articles, viewing notes, a reading and a photo record — sit in the sixth part, in chronological order from 2013 to 2024. Ten early articles from Daum News, with their outlet, date, title, original link and four press photographs, sit in the seventh part, in chronological order from 1999 to 2007.</p>
     </div>
 
     <div class="arc-groups">
@@ -4185,7 +4218,263 @@ p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
       </ol>
     </div>
 
-    <p class="arc-note"><span class="t" lang="ko">제목 · 채널 · 날짜 · 길이는 유튜브에 표시된 값 그대로입니다. 연합뉴스 보도 영상 두 편(08 · 09)은 유튜브 채널 이름이 ‘Tim Spargel’로 되어 있으나, 영상 설명에 연합뉴스 보도라고 밝히고 있습니다. ⑤ 신문 · 언론 보도는 매체 · 날짜 · 제목과 원문 링크를 2026년 12월 21일 하나하나 확인해 실었고, 오마이스타 2020년 11월 27일 글은 2026년 12월 25일 원문을 확인해 더했습니다(영문판의 기사 제목은 원제의 뜻을 옮긴 것입니다). ⑥ 다음 카페 기록 8건은 2026년 12월 28일 원문을 확인해 2013년부터 2024년까지 연대순으로 실었고, 카페 접근 제한으로 열리지 않은 링크 네 건은 싣지 못했습니다.</span><span class="t" lang="en">Titles, channels, dates and running times are as YouTube shows them. The two Yonhap News videos sit on the YouTube channel “Tim Spargel”, whose descriptions credit Yonhap News. The press items in part ⑤ were each checked for outlet, date, title and original link on 21 December 2026; the OhmyStar article of 27 November 2020 was added after its original was checked on 25 December 2026. English titles are translations of the originals. The eight records of part ⑥ were checked against the originals on 28 December 2026 and are given in chronological order from 2013 to 2024; four links that could not be opened because of the cafe’s access restriction are not included.</span></p>
+    <div class="news-arch" id="news-early">
+      <h3 class="arc-h"><span class="t" lang="ko">⑦ 초기 보도 기록 · 다음 뉴스 (1999–2007)</span><span class="t" lang="en">⑦ Early Press · Daum News (1999–2007)</span> <span class="arc-n">10</span></h3>
+      <p class="news-intro t" lang="ko">다음 뉴스에 남아 있던 1999년부터 2007년까지의 초기 보도 열 건을 연대순으로 실었다.</p>
+      <p class="news-intro t" lang="ko">매체 · 날짜 · 제목과 원문 링크는 원문에서 확인했고, 영문 제목은 원제의 뜻을 옮긴 것이다.</p>
+      <p class="news-intro t" lang="ko">기사에 실렸던 보도 사진 네 장도 함께 실었다.</p>
+      <p class="news-intro t" lang="en">Ten early articles about the director from Daum News, 1999 to 2007, in chronological order.</p>
+      <p class="news-intro t" lang="en">Outlet, date, title and original link have been checked against the originals, and the English titles translate them.</p>
+      <p class="news-intro t" lang="en">Four press photographs that ran with the articles are included.</p>
+      <ol class="news-list">
+
+        <li class="news-item">
+          <p class="news-meta"><span class="news-no">01</span><span class="news-date"><span class="t" lang="ko">1999. 1. 6.</span><span class="t" lang="en">6 Jan 1999</span></span><span class="news-src"><span class="t" lang="ko">연합뉴스 · 김형근 기자</span><span class="t" lang="en">Yonhap News · Kim Hyung-geun</span></span></p>
+          <h4 class="news-ti"><a href="https://v.daum.net/v/19990106112300249" target="_blank" rel="noopener"><span class="t" lang="ko">「하우등」, 로테르담영화제 경쟁부문에 진출</span><span class="t" lang="en">Haudeung enters the Rotterdam festival competition</span><span class="news-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="news-body">
+            <div class="news-text">
+              <p class="t" lang="ko">1999년 1월 6일, 제28회 로테르담국제영화제 타이거상 경쟁부문에 김시언 감독의 「하우등」(夏雨燈)이 진출했다는 연합뉴스 보도가 나왔다.</p>
+              <p class="t" lang="ko">기사는 같은 영화제 공식 프로그램에 초청된 다른 한국영화로 장선우 감독의 〈나쁜 영화〉, 홍상수 감독의 〈강원도의 힘〉, 민병훈 감독의 〈벌이 날다〉 세 편을 함께 전했다.</p>
+              <p class="t" lang="ko">영화제는 그해 1월 27일부터 2월 7일까지 열렸다.</p>
+              <p class="t" lang="en">On 6 January 1999 Yonhap News reported that Haudeung (夏雨燈), directed by Kim Si-eon, had entered the Tiger Award competition of the 28th Rotterdam International Film Festival.</p>
+              <p class="t" lang="en">The same report named the other Korean films invited to the festival’s official programme: Jang Sun-woo’s Bad Movie, Hong Sang-soo’s The Power of Kangwon Province and Byunghun Min’s The Flight of the Bee.</p>
+              <p class="t" lang="en">The festival ran from 27 January to 7 February that year.</p>
+              <p class="news-link"><a href="https://v.daum.net/v/19990106112300249" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <blockquote class="news-q">
+              <p class="t" lang="ko">“한편 올 로테르담국제영화제 공식 프로그램에 초청받은 다른 한국영화로는 「나쁜 영화」(장선우 감독), 「강원도의 힘」(홍상수 감독), 「벌이 날다」(민병훈 감독) 3편이 있다.”</p>
+              <p class="t" lang="en">“The other Korean films invited to this year’s Rotterdam International Film Festival official programme were three: Jang Sun-woo’s Bad Movie, Hong Sang-soo’s The Power of Kangwon Province and Byunghun Min’s The Flight of the Bee.”</p>
+              <cite><span class="t" lang="ko">연합뉴스, 1999. 1. 6.</span><span class="t" lang="en">Yonhap News, 6 January 1999</span></cite>
+            </blockquote>
+          </div>
+        </li>
+
+        <li class="news-item">
+          <p class="news-meta"><span class="news-no">02</span><span class="news-date"><span class="t" lang="ko">1999. 4. 8.</span><span class="t" lang="en">8 Apr 1999</span></span><span class="news-src"><span class="t" lang="ko">연합뉴스 · 김형근 기자</span><span class="t" lang="en">Yonhap News · Kim Hyung-geun</span></span></p>
+          <h4 class="news-ti"><a href="https://v.daum.net/v/19990408214500483" target="_blank" rel="noopener"><span class="t" lang="ko">&lt;대종상 이모저모&gt; 이희호 여사, 영화 중요성 역설 외</span><span class="t" lang="en">Grand Bell Awards miscellany — the First Lady on the importance of film, and more</span><span class="news-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="news-body">
+            <div class="news-text">
+              <p class="t" lang="ko">1999년 4월 8일, 제36회 대종상영화제 시상식을 둘러싼 여러 소식을 모은 연합뉴스 기사에 민병훈 감독의 수상 소식이 담겼다.</p>
+              <p class="t" lang="ko">대종상 집행위원회는 사상 처음으로 단편영화 공로상을 신설하고, 장편영화 〈벌이 날다〉의 민병훈 감독을 그 수상자로 정했다.</p>
+              <p class="t" lang="ko">기사에 따르면 이 상은 영상산업의 기초가 되는 단편영화를 활성화하기 위해 문화부가 신설을 요청한 데 따른 것이었다.</p>
+              <p class="t" lang="ko">이듬해에는 정식 시상 부문에도 포함될 계획이었다.</p>
+              <p class="t" lang="en">A Yonhap News round-up of the 36th Grand Bell Awards on 8 April 1999 carried news of an award for director Byunghun Min.</p>
+              <p class="t" lang="en">The awards committee had created a short-film merit award for the first time and named Byunghun Min, director of the feature The Flight of the Bee, as its recipient.</p>
+              <p class="t" lang="en">According to the report, the Ministry of Culture had asked for the award to encourage short films, the foundation of the film industry.</p>
+              <p class="t" lang="en">It was to become a regular category the following year.</p>
+              <p class="news-link"><a href="https://v.daum.net/v/19990408214500483" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <blockquote class="news-q">
+              <p class="t" lang="ko">“이번 단편영화 공로상은 영상산업의 기초가 되는 단편영화를 활성화시키기 위해 문화부가 신설을 요청한 데 따른 것으로 내년에는 정식 시상 부문에도 포함될 계획이다.”</p>
+              <p class="t" lang="en">“The short-film merit award was created at the request of the Ministry of Culture to encourage short films, the foundation of the film industry, and next year it is to be included among the regular award categories.”</p>
+              <cite><span class="t" lang="ko">연합뉴스, 1999. 4. 8.</span><span class="t" lang="en">Yonhap News, 8 April 1999</span></cite>
+            </blockquote>
+          </div>
+        </li>
+
+        <li class="news-item">
+          <p class="news-meta"><span class="news-no">03</span><span class="news-date"><span class="t" lang="ko">2003. 9. 1.</span><span class="t" lang="en">1 Sep 2003</span></span><span class="news-src"><span class="t" lang="ko">연합뉴스 · 이희용 기자</span><span class="t" lang="en">Yonhap News · Lee Hee-yong</span></span></p>
+          <h4 class="news-ti"><a href="https://v.daum.net/v/20030901092631266" target="_blank" rel="noopener"><span class="t" lang="ko">후쿠오카영화제, 한국영화 5편 초청</span><span class="t" lang="en">Fukuoka film festival invites five Korean films</span><span class="news-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="news-body">
+            <div class="news-text">
+              <p class="t" lang="ko">2003년 9월 1일, 오는 9월 12일 일본에서 막을 올리는 포커스 온 아시아 2003 후쿠오카 국제영화제(Focus on Asia 2003 Fukuoka International Film Festival)에 한국영화 다섯 편이 초청됐다고 연합뉴스가 전했다.</p>
+              <p class="t" lang="ko">초청작은 이창동 감독의 〈오아시스〉, 이민용 감독의 〈보리울의 여름〉, 이한 감독의 〈연애소설〉, 민병훈 감독의 〈괜찮아, 울지마〉, 박광수 감독 등 여섯 감독이 만든 옴니버스영화 〈여섯 개의 시선〉이다.</p>
+              <p class="t" lang="ko">영화제에는 〈보리울의 여름〉의 이민용 감독과 배우 장미희, 〈괜찮아, 울지마〉의 민병훈 감독이 게스트로 참가한다.</p>
+              <p class="t" lang="en">On 1 September 2003 Yonhap News reported that five Korean films had been invited to Focus on Asia 2003 Fukuoka International Film Festival, which opened in Japan on 12 September.</p>
+              <p class="t" lang="en">They were Lee Chang-dong’s Oasis, Lee Min-yong’s Season in the Sun, Lee Han’s Lovers’ Concerto, Byunghun Min’s It’s All Right, Don’t Cry, and If You Were Me, an omnibus by six directors including Park Kwang-su.</p>
+              <p class="t" lang="en">Lee Min-yong, the actress Jang Mi-hee and Byunghun Min of It’s All Right, Don’t Cry attended as guests.</p>
+              <p class="news-link"><a href="https://v.daum.net/v/20030901092631266" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <blockquote class="news-q">
+              <p class="t" lang="ko">“이번 영화제에는 ‘보리울의 여름’의 이민용 감독과 배우 장미희 씨, ‘괜찮아, 울지마’의 민병훈 감독이 게스트로 참가한다.”</p>
+              <p class="t" lang="en">“Lee Min-yong of Season in the Sun, the actress Jang Mi-hee and Byunghun Min of It’s All Right, Don’t Cry take part in this year’s festival as guests.”</p>
+              <cite><span class="t" lang="ko">연합뉴스, 2003. 9. 1.</span><span class="t" lang="en">Yonhap News, 1 September 2003</span></cite>
+            </blockquote>
+          </div>
+        </li>
+
+        <li class="news-item">
+          <p class="news-meta"><span class="news-no">04</span><span class="news-date"><span class="t" lang="ko">2004. 10. 9.</span><span class="t" lang="en">9 Oct 2004</span></span><span class="news-src"><span class="t" lang="ko">연합뉴스 · 김병규 기자</span><span class="t" lang="en">Yonhap News · Kim Byung-kyu</span></span></p>
+          <h4 class="news-ti"><a href="https://v.daum.net/v/20041009092127524" target="_blank" rel="noopener"><span class="t" lang="ko">PPP 부산상 그레이스 리・리캉생 공동 수상</span><span class="t" lang="en">Grace Lee and Li Kangsheng share the Busan Award at PPP</span><span class="news-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="news-body">
+            <div class="news-text">
+              <p class="t" lang="ko">2004년 10월 9일 밤, 부산프로모션플랜(PPP) 폐막식에서 민병훈 감독의 〈포도나무를 베어라〉가 코닥상을 받았다.</p>
+              <p class="t" lang="ko">코닥상에는 2천만 원 상당의 네거티브 필름이 함께 주어졌다.</p>
+              <p class="t" lang="ko">같은 폐막식에서 부산상은 재미동포 그레이스 리의 〈버터냄새〉와 대만 리캉생의 〈도와줘〉가 공동 수상했고, MBC 무비스상은 봉준호 감독의 〈괴물〉, BFC(부산영상위원회)상은 중국교포 장률 감독의 〈망종〉이 받았다.</p>
+              <p class="t" lang="ko">제6회 PPP는 10월 7일부터 사흘 동안 열렸다.</p>
+              <p class="t" lang="en">At the closing ceremony of the Busan Promotion Plan (PPP) on the night of 9 October 2004, Byunghun Min’s Pruning the Grapevine took the Kodak Award.</p>
+              <p class="t" lang="en">The Kodak Award came with negative film worth 20 million won.</p>
+              <p class="t" lang="en">At the same ceremony the Busan Award was shared by Grace Lee, a Korean American, for Butter-naemsae and by Li Kangsheng of Taiwan for Dowajwo, while the MBC Movie Award went to Bong Joon-ho’s The Host and the BFC (Busan Film Commission) Award to the Korean-Chinese director Zhang Lu’s Grain in Ear.</p>
+              <p class="t" lang="en">The sixth PPP ran for three days from 7 October.</p>
+              <p class="news-link"><a href="https://v.daum.net/v/20041009092127524" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <blockquote class="news-q">
+              <p class="t" lang="ko">“이 밖에 2천만 원 상당의 네거티브 필름이 수여되는 코닥상은 민병훈 감독의 ‘포도나무를 베어라’에 돌아갔으며, MBC 무비스상(상금 1천만 원)은 봉준호 감독의 ‘괴물’이 차지했다.”</p>
+              <p class="t" lang="en">“Besides these, the Kodak Award, for which negative film worth 20 million won is given, went to Byunghun Min’s Pruning the Grapevine, and the MBC Movie Award (10 million won) went to Bong Joon-ho’s The Host.”</p>
+              <cite><span class="t" lang="ko">연합뉴스, 2004. 10. 9.</span><span class="t" lang="en">Yonhap News, 9 October 2004</span></cite>
+            </blockquote>
+          </div>
+        </li>
+
+        <li class="news-item">
+          <p class="news-meta"><span class="news-no">05</span><span class="news-date"><span class="t" lang="ko">2005. 6. 8.</span><span class="t" lang="en">8 Jun 2005</span></span><span class="news-src"><span class="t" lang="ko">한겨레 · 김은형 기자</span><span class="t" lang="en">Hankyoreh · Kim Eun-hyung</span></span></p>
+          <h4 class="news-ti"><a href="https://v.daum.net/v/20050608082812473" target="_blank" rel="noopener"><span class="t" lang="ko">3기 영상물등급위 이경순 위원장</span><span class="t" lang="en">Third-term Korea Media Rating Board under chair Lee Kyung-soon</span><span class="news-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="news-body">
+            <div class="news-text">
+              <p class="t" lang="ko">2005년 6월 8일 한겨레가 전한 기사로, 제3기 영상물등급위원회(영등위) 위원 15명 가운데 영화감독 민병훈이 이름을 올렸다.</p>
+              <p class="t" lang="ko">기사는 위원 명단을 가나다순으로 적으며 ‘민병훈(영화감독)’을 함께 올렸다.</p>
+              <p class="t" lang="ko">제3기 위원들은 2005년 6월 7일 업무를 시작해 앞으로 3년 동안 게임과 영화 등 영상물의 등급을 심의하게 된다.</p>
+              <p class="t" lang="ko">기사에 따르면 위원은 예술원, 한국문화예술진흥원, 방송위원회, 청소년보호위원회 등 법에 정한 단체와 예술원이 지정하는 사회단체 등 15개 단체에서 추천받은 인물 가운데 예술원이 15명을 선정하고 대통령이 위촉하는 방식으로 정해졌다.</p>
+              <p class="t" lang="en">An article in the Hankyoreh on 8 June 2005 reported the fifteen members of the third-term Korea Media Rating Board, among them the film director Byunghun Min.</p>
+              <p class="t" lang="en">The article listed the members in Korean alphabetical order, marking him “Byunghun Min (film director)”.</p>
+              <p class="t" lang="en">The third-term members began work on 7 June 2005 and were to review the ratings of films, games and other visual media for the next three years.</p>
+              <p class="t" lang="en">According to the article, the members were selected from people recommended by fifteen bodies set by law — among them the National Academy of Arts, the Arts Council Korea, the Broadcasting Commission and the Commission on Youth Protection — with the Academy choosing fifteen and the President appointing them.</p>
+              <p class="news-link"><a href="https://v.daum.net/v/20050608082812473" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <blockquote class="news-q">
+              <p class="t" lang="ko">“6월 7일 업무를 시작한 제3기 영등위 위원들은 앞으로 3년 동안 게임과 영화 등 영상물 심의 활동을 하게 된다.”</p>
+              <p class="t" lang="en">“The third-term members, who began work on 7 June, will spend the next three years reviewing films, games and other visual media.”</p>
+              <cite><span class="t" lang="ko">한겨레, 2005. 6. 8.</span><span class="t" lang="en">Hankyoreh, 8 June 2005</span></cite>
+            </blockquote>
+          </div>
+        </li>
+
+        <li class="news-item">
+          <p class="news-meta"><span class="news-no">06</span><span class="news-date"><span class="t" lang="ko">2006. 3. 27.</span><span class="t" lang="en">27 Mar 2006</span></span><span class="news-src"><span class="t" lang="ko">뉴스엔 · 설희석 기자</span><span class="t" lang="en">Newsen · Seol Hee-seok</span></span></p>
+          <h4 class="news-ti"><a href="https://v.daum.net/v/20060327164014431" target="_blank" rel="noopener"><span class="t" lang="ko">[포토엔]민병훈, (이)민정아! 고개는 이쪽으로</span><span class="t" lang="en">[Photo] Byunghun Min — “(Lee) Min-jung, your head this way”</span><span class="news-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="news-body">
+            <div class="news-text">
+              <p class="t" lang="ko">2006년 3월 27일 오후 2시, 경기도 과천시 현대미술관에서 영화 〈포도나무를 베어라〉의 촬영현장 공개가 열렸다.</p>
+              <p class="t" lang="ko">서장원과 이민정이 주연을 맡고 민병훈 감독이 연출했으며, 제작은 엔터파워다.</p>
+              <p class="t" lang="ko">뉴스엔은 이날 현장에서 민병훈 감독이 이민정의 머리에 손을 얹고 고개를 돌려 주는 순간을 포토엔으로 담았다.</p>
+              <p class="t" lang="en">On 27 March 2006 at 2 p.m. the set of Pruning the Grapevine was opened to the press at the Museum of Contemporary Art in Gwacheon, Gyeonggi Province.</p>
+              <p class="t" lang="en">The film stars Seo Jang-won and Lee Min-jung, is directed by Byunghun Min and produced by EnterPower.</p>
+              <p class="t" lang="en">Newsen caught the moment on the set when Byunghun Min laid a hand on Lee Min-jung’s head and turned it for her.</p>
+              <p class="news-link"><a href="https://v.daum.net/v/20060327164014431" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <div class="news-side">
+              <figure class="news-photo">
+                <img src="/assets/arc-news-20060327-01.jpg" width="400" height="572" alt="촬영 현장에서 이민정의 머리에 손을 얹고 고개를 돌려 주는 민병훈 감독." loading="lazy">
+                <figcaption><span class="t" lang="ko">촬영 현장에서 이민정의 고개를 돌려 주는 민병훈 감독.</span><span class="t" lang="en">Byunghun Min turns Lee Min-jung’s head on the set.</span><span class="news-cr"><span class="t" lang="ko">사진 — 뉴스엔, 2006. 3. 27.</span><span class="t" lang="en">Photo — Newsen, 27 March 2006</span></span></figcaption>
+              </figure>
+            </div>
+          </div>
+        </li>
+
+        <li class="news-item">
+          <p class="news-meta"><span class="news-no">07</span><span class="news-date"><span class="t" lang="ko">2006. 3. 27.</span><span class="t" lang="en">27 Mar 2006</span></span><span class="news-src"><span class="t" lang="ko">뉴스엔 · 설희석 기자</span><span class="t" lang="en">Newsen · Seol Hee-seok</span></span></p>
+          <h4 class="news-ti"><a href="https://v.daum.net/v/20060327164015433" target="_blank" rel="noopener"><span class="t" lang="ko">[포토엔]이정민, 표정 연기 이렇게 하면 되나요?</span><span class="t" lang="en">[Photo] Lee Min-jung — “Is this how I do the expression?”</span><span class="news-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="news-body">
+            <div class="news-text">
+              <p class="t" lang="ko">같은 날 같은 현장에서 뉴스엔이 함께 올린 포토엔이다.</p>
+              <p class="t" lang="ko">〈포도나무를 베어라〉 촬영현장 공개는 2006년 3월 27일 오후 2시 경기도 과천시 현대미술관에서 열렸다.</p>
+              <p class="t" lang="ko">사진에는 민병훈 감독이 손짓으로 표정 연기를 설명하고, 이민정이 그 앞에 앉아 듣는 모습이 담겼다.</p>
+              <p class="t" lang="ko">원문 제목에는 배우 이름이 ‘이정민’으로 적혀 있으나, 기사 본문에 적힌 주연 배우는 이민정이다.</p>
+              <p class="t" lang="en">A second photo piece that Newsen ran the same day from the same set.</p>
+              <p class="t" lang="en">The set of Pruning the Grapevine was opened to the press at 2 p.m. on 27 March 2006 at the Museum of Contemporary Art in Gwacheon, Gyeonggi Province.</p>
+              <p class="t" lang="en">In the photograph Byunghun Min explains an expression with a gesture while Lee Min-jung sits before him, listening.</p>
+              <p class="t" lang="en">The original headline prints the actress’s name as “Lee Jeong-min”; the text of the article names the lead actress Lee Min-jung.</p>
+              <p class="news-link"><a href="https://v.daum.net/v/20060327164015433" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <div class="news-side">
+              <figure class="news-photo">
+                <img src="/assets/arc-news-20060327-02.jpg" width="500" height="411" alt="표정 연기를 손짓으로 설명하는 민병훈 감독과 그 앞에 앉은 이민정." loading="lazy">
+                <figcaption><span class="t" lang="ko">표정 연기를 설명하는 민병훈 감독과 이민정.</span><span class="t" lang="en">Byunghun Min explains an expression to Lee Min-jung.</span><span class="news-cr"><span class="t" lang="ko">사진 — 뉴스엔, 2006. 3. 27.</span><span class="t" lang="en">Photo — Newsen, 27 March 2006</span></span></figcaption>
+              </figure>
+            </div>
+          </div>
+        </li>
+
+        <li class="news-item">
+          <p class="news-meta"><span class="news-no">08</span><span class="news-date"><span class="t" lang="ko">2006. 4. 13.</span><span class="t" lang="en">13 Apr 2006</span></span><span class="news-src"><span class="t" lang="ko">뉴시스 · 이승영 기자</span><span class="t" lang="en">Newsis · Lee Seung-young</span></span></p>
+          <h4 class="news-ti"><a href="https://v.daum.net/v/20060413100709545" target="_blank" rel="noopener"><span class="t" lang="ko">한국시네마테크협의회, 민병훈 감독 작품 상영 및 대화시간 마련</span><span class="t" lang="en">Korean Cinematheque Council to screen Byunghun Min’s films with a conversation</span><span class="news-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="news-body">
+            <div class="news-text">
+              <p class="t" lang="ko">2006년 4월 13일 뉴시스가 전한 소식으로, 한국시네마테크협의회가 4월 21일과 22일 이틀 동안 서울 종로 서울아트시네마에서 민병훈 감독의 작품 상영과 관객과의 대화를 마련한다고 밝혔다.</p>
+              <p class="t" lang="ko">협의회는 미래의 작가로 발돋움하고 있거나 비상업적인 방식으로 독특한 영화세계를 구축해 가는 감독을 한 달에 한 번 소개하는 자리를 열고 있었고, 민병훈 감독은 그 두 번째 자리에 초대됐다.</p>
+              <p class="t" lang="ko">이 자리에서 최근 새 장편이자 첫 한국어 영화인 〈포도나무를 베어라〉를 작업하고 있던 감독의 전작 〈벌이 날다〉(1998)와 〈괜찮아, 울지마〉(2001)를 보고 그의 이야기를 들을 수 있는 기회가 마련됐다.</p>
+              <p class="t" lang="ko">기사에 따르면 민병훈 감독은 러시아 국립영화대학 유학을 마치며 단 1억 원의 예산으로 타지키스탄 출신 잠셋 우스만노프와 〈벌이 날다〉를 공동 연출해 이탈리아 토리노 영화제와 그리스 테살로니키 영화제에서 수상하며 데뷔했다.</p>
+              <p class="t" lang="ko">기사는 첫 작품의 특징으로 저예산 제작, 압바스 키아로스타미를 연상시키는 다큐멘터리적 성실함, 아마추어 연기자들의 풋풋한 아름다움, 중앙아시아 소수 문화에의 천착을 꼽았다.</p>
+              <p class="t" lang="en">On 13 April 2006 Newsis reported that the Korean Cinematheque Council would hold screenings of Byunghun Min’s films and a conversation with the audience on 21 and 22 April at Seoul Art Cinema in Jongno, Seoul.</p>
+              <p class="t" lang="en">The council ran a monthly programme for directors emerging as future authors or building a singular cinematic world outside commerce, and Byunghun Min was invited as its second guest.</p>
+              <p class="t" lang="en">There audiences could see The Flight of the Bee (1998) and It’s All Right, Don’t Cry (2001), earlier films of the director then at work on Pruning the Grapevine, his new feature and first Korean-language film, and hear him speak.</p>
+              <p class="t" lang="en">According to the article, Byunghun Min completed his studies at the Russian State Institute of Cinematography (VGIK) and made his debut co-directing The Flight of the Bee with Jamshed Usmonov of Tajikistan on a budget of just 100 million won, winning awards at the Torino Film Festival in Italy and the Thessaloniki Film Festival in Greece.</p>
+              <p class="t" lang="en">The article named the marks of his first film: low-budget production, a documentary honesty that recalls Abbas Kiarostami, the fresh beauty of amateur actors and a close attention to the minority cultures of Central Asia.</p>
+              <p class="news-link"><a href="https://v.daum.net/v/20060413100709545" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <blockquote class="news-q">
+              <p class="t" lang="ko">“저예산 제작, 압바스 키아로스타미를 연상시키는 다큐멘터리적 성실함과 아마추어 연기자들의 풋풋한 아름다움, 중앙아시아 소수 문화에의 천착이라는 첫 작품의 특징은 두 번째 장편 ‘괜찮아, 울지마’(2001)에 이어지며 ‘부산국제영화제’ 등을 통해 깊은 인상을 남긴 바 있다.”</p>
+              <p class="t" lang="en">“Low-budget production, a documentary honesty that recalls Abbas Kiarostami, the fresh beauty of amateur actors and a close attention to the minority cultures of Central Asia — the marks of his first film — carried on into his second feature, It’s All Right, Don’t Cry (2001), which left a deep impression at the Busan International Film Festival and elsewhere.”</p>
+              <cite><span class="t" lang="ko">뉴시스, 2006. 4. 13.</span><span class="t" lang="en">Newsis, 13 April 2006</span></cite>
+            </blockquote>
+          </div>
+        </li>
+
+        <li class="news-item">
+          <p class="news-meta"><span class="news-no">09</span><span class="news-date"><span class="t" lang="ko">2006. 10. 17.</span><span class="t" lang="en">17 Oct 2006</span></span><span class="news-src"><span class="t" lang="ko">국민일보 · 황세원 기자</span><span class="t" lang="en">Kookmin Ilbo · Hwang Se-won</span></span></p>
+          <h4 class="news-ti"><a href="https://v.daum.net/v/20061017215009050" target="_blank" rel="noopener"><span class="t" lang="ko">부산국제영화제 초청작 '포도나무를 베어라' 민병훈 감독</span><span class="t" lang="en">Byunghun Min on Pruning the Grapevine, invited to Busan</span><span class="news-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="news-body">
+            <div class="news-text">
+              <p class="t" lang="ko">2006년 10월 17일 국민일보가 전한 인터뷰로, 제11회 부산국제영화제 ‘한국 영화의 오늘’ 비전 부문에 초청된 〈포도나무를 베어라〉의 민병훈 감독 이야기를 담았다.</p>
+              <p class="t" lang="ko">신학교와 수도원을 배경으로 한 이 영화는 1998년 타지키스탄에서 찍은 〈벌이 날다〉, 2001년 우즈베키스탄에서 찍은 〈괜찮아, 울지마〉에 이어 인간의 두려움을 그렸다는 점에서 ‘두려움 3부작’으로 불린다.</p>
+              <p class="t" lang="ko">민 감독은 “사실은 구원의 문제를 은유적으로 다뤘다는 점에서 ‘구원 3부작’이 더 적합하다”고 말했다.</p>
+              <p class="t" lang="ko">그는 가톨릭 신자로, 신학교에 지원했다가 두 번이나 떨어졌던 경험을 주인공 수현(서장원)에게 투영했다고 밝혔다.</p>
+              <p class="t" lang="ko">또 “아름답게 그린 꽃은 당장은 잘 팔리지만 곧 질린다”며 “의도적으로 친절하기보다는 진정성 있는 영화를 해나갈 것”이라고 했다.</p>
+              <p class="t" lang="ko">그는 “사람들은 죄책감을 외면하면서 신에게 다가가려고 한다”면서, 더 큰 두려움에 직면해 영혼의 자유를 얻는 것이 신의 뜻이라는 점을 말하고 싶었다고 전했다.</p>
+              <p class="t" lang="en">The Kookmin Ilbo published an interview on 17 October 2006 with Byunghun Min, whose Pruning the Grapevine had been invited to the Vision section of Korean Cinema Today at the 11th Busan International Film Festival.</p>
+              <p class="t" lang="en">Set in a seminary and a monastery, the film follows The Flight of the Bee (shot in Tajikistan in 1998) and It’s All Right, Don’t Cry (shot in Uzbekistan in 2001) in portraying human fear, and is therefore called the “Fear Trilogy”.</p>
+              <p class="t" lang="en">The director said: “It is more fitting to call it a ‘Salvation Trilogy’, since it treats the question of salvation in metaphor.”</p>
+              <p class="t" lang="en">A Catholic, he said he had projected onto the protagonist Su-hyeon (Seo Jang-won) his own experience of applying to seminary and being turned down twice.</p>
+              <p class="t" lang="en">He added: “Flowers painted prettily sell well at first but soon tire the eye,” and “I will make sincere films rather than deliberately friendly ones.”</p>
+              <p class="t" lang="en">He also said: “People try to approach God while turning away from their guilt,” and that he wanted to say that gaining the freedom of the soul by facing a greater fear is God’s will.</p>
+              <p class="news-link"><a href="https://v.daum.net/v/20061017215009050" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <div class="news-side">
+              <blockquote class="news-q">
+                <p class="t" lang="ko">“사실은 구원의 문제를 은유적으로 다뤘다는 점에서 ‘구원 3부작’이 더 적합하다.”</p>
+                <p class="t" lang="ko">“아름답게 그린 꽃은 당장은 잘 팔리지만 곧 질린다.”</p>
+                <p class="t" lang="ko">“의도적으로 친절하기보다는 진정성 있는 영화를 해나갈 것이다.”</p>
+                <p class="t" lang="en">“It is more fitting to call it a ‘Salvation Trilogy’, since it treats the question of salvation in metaphor.”</p>
+                <p class="t" lang="en">“Flowers painted prettily sell well at first but soon tire the eye.”</p>
+                <p class="t" lang="en">“I will make sincere films rather than deliberately friendly ones.”</p>
+                <cite><span class="t" lang="ko">민병훈 감독, 국민일보 인터뷰, 2006. 10. 17.</span><span class="t" lang="en">Byunghun Min, interview in the Kookmin Ilbo, 17 October 2006</span></cite>
+              </blockquote>
+              <figure class="news-photo">
+                <img src="/assets/arc-news-20061017-01.jpg" width="250" height="337" alt="검은 셔츠를 입고 두 팔을 포갠 민병훈 감독의 초상." loading="lazy">
+                <figcaption><span class="t" lang="ko">국민일보 인터뷰와 함께 실린 민병훈 감독.</span><span class="t" lang="en">Byunghun Min, photographed with the interview.</span><span class="news-cr"><span class="t" lang="ko">사진 — 국민일보, 2006. 10. 17.</span><span class="t" lang="en">Photo — Kookmin Ilbo, 17 October 2006</span></span></figcaption>
+              </figure>
+            </div>
+          </div>
+        </li>
+
+        <li class="news-item">
+          <p class="news-meta"><span class="news-no">10</span><span class="news-date"><span class="t" lang="ko">2007. 2. 6.</span><span class="t" lang="en">6 Feb 2007</span></span><span class="news-src"><span class="t" lang="ko">뉴스엔 · 유용석 기자</span><span class="t" lang="en">Newsen · Yoo Yong-seok</span></span></p>
+          <h4 class="news-ti"><a href="https://v.daum.net/v/20070206164912583" target="_blank" rel="noopener"><span class="t" lang="ko">[포토엔]이민정, 감독님의 말씀에 집중!</span><span class="t" lang="en">[Photo] Lee Min-jung, listening closely to the director</span><span class="news-ext" aria-hidden="true">↗</span></a></h4>
+          <div class="news-body">
+            <div class="news-text">
+              <p class="t" lang="ko">2007년 2월 6일 오후 2시, 서울 용산 CGV에서 〈포도나무를 베어라〉 언론시사회와 기자간담회가 열렸다.</p>
+              <p class="t" lang="ko">서장원·이민정·기주봉이 출연하고 민병훈 감독이 연출했으며, 제작은 ㈜엔터파워다.</p>
+              <p class="t" lang="ko">뉴스엔은 기자간담회에서 이민정이 감독의 말에 집중하는 표정을 포토엔으로 담았다.</p>
+              <p class="t" lang="ko">사진 앞쪽에는 마이크를 잡은 민병훈 감독이 담겼다.</p>
+              <p class="t" lang="en">On 6 February 2007 at 2 p.m. a press screening and press conference for Pruning the Grapevine were held at CGV Yongsan in Seoul.</p>
+              <p class="t" lang="en">The film stars Seo Jang-won, Lee Min-jung and Ki Joo-bong, is directed by Byunghun Min and produced by EnterPower.</p>
+              <p class="t" lang="en">Newsen photographed Lee Min-jung at the press conference as she listened closely to the director.</p>
+              <p class="t" lang="en">Byunghun Min, holding the microphone, is in the foreground.</p>
+              <p class="news-link"><a href="https://v.daum.net/v/20070206164912583" target="_blank" rel="noopener"><span class="t" lang="ko">원문 보기</span><span class="t" lang="en">Read the original</span> ↗</a></p>
+            </div>
+            <div class="news-side">
+              <figure class="news-photo">
+                <img src="/assets/arc-news-20070206-01.jpg" width="450" height="572" alt="기자간담회에서 감독의 말에 집중하는 이민정 — 앞쪽에 마이크를 든 민병훈 감독." loading="lazy">
+                <figcaption><span class="t" lang="ko">기자간담회에서 감독의 말을 듣는 이민정.</span><span class="t" lang="en">Lee Min-jung listens to the director at the press conference.</span><span class="news-cr"><span class="t" lang="ko">사진 — 뉴스엔, 2007. 2. 6.</span><span class="t" lang="en">Photo — Newsen, 6 February 2007</span></span></figcaption>
+              </figure>
+            </div>
+          </div>
+        </li>
+
+      </ol>
+    </div>
+
+    <p class="arc-note"><span class="t" lang="ko">제목 · 채널 · 날짜 · 길이는 유튜브에 표시된 값 그대로입니다. 연합뉴스 보도 영상 두 편(08 · 09)은 유튜브 채널 이름이 ‘Tim Spargel’로 되어 있으나, 영상 설명에 연합뉴스 보도라고 밝히고 있습니다. ⑤ 신문 · 언론 보도는 매체 · 날짜 · 제목과 원문 링크를 2026년 12월 21일 하나하나 확인해 실었고, 오마이스타 2020년 11월 27일 글은 2026년 12월 25일 원문을 확인해 더했습니다(영문판의 기사 제목은 원제의 뜻을 옮긴 것입니다). ⑥ 다음 카페 기록 8건은 2026년 12월 28일 원문을 확인해 2013년부터 2024년까지 연대순으로 실었고, 카페 접근 제한으로 열리지 않은 링크 네 건은 싣지 못했습니다. ⑦ 다음 뉴스 초기 보도 10건은 2026년 12월 28일 원문을 확인해 1999년부터 2007년까지 연대순으로 실었고, 기사에 실렸던 보도 사진 네 장(뉴스엔 세 장 · 국민일보 한 장)을 함께 실었습니다. ⑦의 영문 제목은 원제의 뜻을 옮긴 것입니다.</span><span class="t" lang="en">Titles, channels, dates and running times are as YouTube shows them. The two Yonhap News videos sit on the YouTube channel “Tim Spargel”, whose descriptions credit Yonhap News. The press items in part ⑤ were each checked for outlet, date, title and original link on 21 December 2026; the OhmyStar article of 27 November 2020 was added after its original was checked on 25 December 2026. English titles are translations of the originals. The eight records of part ⑥ were checked against the originals on 28 December 2026 and are given in chronological order from 2013 to 2024; four links that could not be opened because of the cafe’s access restriction are not included. The ten early Daum News articles of part ⑦ were checked against the originals on 28 December 2026 and are given in chronological order from 1999 to 2007, together with the four press photographs that ran with them — three from Newsen and one from the Kookmin Ilbo. Their English titles translate the originals.</span></p>
     <p class="arc-cta"><a class="yt-sub yt-sub-lg" href="https://www.youtube.com/@minbyunghuntv?sub_confirmation=1" target="_blank" rel="noopener"><span class="t" lang="ko">민병훈 TV 구독하기 <span class="yt-ar" aria-hidden="true">↗</span></span><span class="t" lang="en">Subscribe on YouTube <span class="yt-ar" aria-hidden="true">↗</span></span></a></p>
   </div>
 </section>
