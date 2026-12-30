@@ -980,6 +980,7 @@ a.reader-close{display:inline-flex; align-items:center; text-decoration:none; co
 .newpoem .np-verse{margin:0; max-width:28em; font-family:var(--serif); font-size:clamp(1rem,1.1vw,1.08rem); line-height:1.95; letter-spacing:.005em; color:var(--ink); white-space:pre-wrap; text-wrap:wrap; word-break:keep-all; overflow-wrap:break-word}
 html[lang="en"] .newpoem .np-verse{line-height:1.85; letter-spacing:.003em}
 .np-note{margin:.9rem 0 0; font-family:var(--sans); font-size:.66rem; letter-spacing:.04em; color:var(--ink-3)}
+.newpoem .np-note a{color:var(--tung); text-decoration:underline; text-underline-offset:.2em}
 
 /* ---------------------------------------------------------------- 《생활성서》 2027년 1월호 — 〈회전목마〉 (2026-12-24) */
 .sg-split{display:grid; grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr); gap:clamp(1.8rem,4.5vw,3.8rem); align-items:start}
@@ -999,6 +1000,12 @@ html[lang="en"] .sg-poem .np-verse{line-height:1.9; letter-spacing:.003em}
 .sg-letter cite{display:block; margin-top:.1rem; font-style:normal; font-family:var(--sans); font-size:.68rem; letter-spacing:.03em; color:var(--ink-3)}
 .sg-photos{margin-top:clamp(2.4rem,5vw,3.6rem)}
 .gal figure.slim{grid-column:1 / -1; justify-self:center; width:min(100%,18rem)}
+/* ---------------------------------------------------------------- 새 시 전용 페이지 문 (2026-12-30) */
+.np-door{display:grid; gap:.28rem; margin:0 0 clamp(1.8rem,4vw,2.6rem); padding:clamp(1.25rem,3vw,1.9rem) clamp(1.3rem,3.2vw,2.1rem); border:1px solid var(--tung); border-radius:10px; background:linear-gradient(135deg, rgba(200,168,120,.11), rgba(200,168,120,.03)); text-decoration:none; color:var(--ink); transition:background .2s ease}
+.np-door:hover,.np-door:focus-visible{background:linear-gradient(135deg, rgba(200,168,120,.22), rgba(200,168,120,.07))}
+.np-door .np-door-k{font-family:var(--sans); font-size:.68rem; letter-spacing:.16em; color:var(--tung); text-transform:uppercase}
+.np-door .np-door-t{font-family:var(--serif); font-weight:600; font-size:clamp(1.25rem,2.8vw,1.7rem); line-height:1.4; letter-spacing:.005em}
+.np-door .np-door-d{font-family:var(--sans); font-size:.76rem; letter-spacing:.02em; line-height:1.7; color:var(--ink-2)}
 </style>
 </head>
 <body id="top">
@@ -1013,6 +1020,8 @@ html[lang="en"] .sg-poem .np-verse{line-height:1.9; letter-spacing:.003em}
       <a href="/#exhibitions"><span class="t" lang="ko">전시</span><span class="t" lang="en">Exhibitions</span></a>
       <a href="/#journal"><span class="t" lang="ko">블로그</span><span class="t" lang="en">Blog</span></a>
       <a href="/#poems"><span class="t" lang="ko">시우의 시</span><span class="t" lang="en">Poems</span></a>
+      <a class="t" lang="ko" href="/new-poems/">새 시</a>
+      <a class="t" lang="en" href="/en/new-poems/">New Poems</a>
       <a href="/#chronicle"><span class="t" lang="ko">연대기</span><span class="t" lang="en">Chronicle</span></a>
       <a href="/#in-production"><span class="t" lang="ko">제작 중인 신작</span><span class="t" lang="en">In Production</span></a>
       <a href="/#contact"><span class="t" lang="ko">프레스 · 문의</span><span class="t" lang="en">Press & Contact</span></a>
@@ -1103,13 +1112,18 @@ one small meaning it holds.</p>
 </section>
 <section class="sec" id="new-poems" aria-labelledby="new-poems-h">
   <div class="wrap">
+    <a class="np-door" href="/new-poems/">
+      <span class="np-door-k"><span class="t" lang="ko">시우의 새 시 · 전용 페이지</span><span class="t" lang="en">Si-woo’s New Poems · dedicated page</span></span>
+      <span class="np-door-t"><span class="t" lang="ko">시우의 새 시 전용 페이지에서 크게 보기 →</span><span class="t" lang="en">See Si-woo’s New Poems on their own page →</span></span>
+      <span class="np-door-d"><span class="t" lang="ko">새 시 01 〈외출〉부터 06 〈괜찮아〉까지 — 여섯 편의 전문을 넉넉한 활자로 한곳에 펼쳐 두었다.</span><span class="t" lang="en">From New poem 01 <em>Going Out</em> to 06 <em>It’s Okay</em> — all six poems in generous type, gathered on a page of their own.</span></span>
+    </a>
     <div class="sec-head">
       <p class="kicker"><span class="t" lang="ko">새 시 · 2026년 12월</span><span class="t" lang="en">New Poems · December 2026</span></p>
-      <h2 id="new-poems-h"><span class="t" lang="ko">시우의 새 시 — 다섯 편</span><span class="t en" lang="en">Five New Poems by Si-woo</span></h2>
-      <p class="lead t" lang="ko">2026년 12월, 시우가 새로 쓴 다섯 편이다.</p>
-      <p class="lead t" lang="ko">〈외출〉, 〈햇살〉, 〈숨 쉬는 침묵〉, 〈한라산〉, 〈고민중독〉 — 시우가 쓴 줄과 띄어쓰기 그대로 옮겼다.</p>
+      <h2 id="new-poems-h"><span class="t" lang="ko">시우의 새 시 — 여섯 편</span><span class="t en" lang="en">Six New Poems by Si-woo</span></h2>
+      <p class="lead t" lang="ko">2026년 12월, 시우가 새로 쓴 여섯 편이다.</p>
+      <p class="lead t" lang="ko">〈외출〉, 〈햇살〉, 〈숨 쉬는 침묵〉, 〈한라산〉, 〈고민중독〉, 〈괜찮아〉 — 시우가 쓴 줄과 띄어쓰기 그대로 옮겼다.</p>
       <p class="lead t" lang="ko">책으로 묶이기 전의 시를, 홈페이지에 먼저 펼쳐 둔다.</p>
-      <p class="lead t" lang="en">Five poems Si-woo wrote anew in December 2026: <em>Going Out</em>, <em>Sunlight</em>, <em>Breathing Silence</em>, <em>Hallasan</em> and <em>Addicted to Worry</em>.</p>
+      <p class="lead t" lang="en">Six poems Si-woo wrote anew in December 2026: <em>Going Out</em>, <em>Sunlight</em>, <em>Breathing Silence</em>, <em>Hallasan</em>, <em>Addicted to Worry</em> and <em>It’s Okay</em>.</p>
       <p class="lead t" lang="en">They are set down with the line breaks and spacing of his own writing.</p>
       <p class="lead t" lang="en">Opened here first, before they are gathered into a book.</p>
     </div>
@@ -1367,6 +1381,55 @@ so the chance called now exists.
 
 So, fooled by familiarity,
 may we not forget what is precious.</p>
+      </article>
+      <article class="newpoem" id="poem-its-okay" aria-labelledby="np-its-okay">
+        <p class="np-kicker"><span class="t" lang="ko">새 시 06</span><span class="t" lang="en">New poem 06</span></p>
+        <h3 id="np-its-okay"><span class="t" lang="ko">괜찮아</span><span class="t" lang="en"><em>It’s Okay</em></span></h3>
+        <p class="np-meta"><span class="t" lang="ko">2026. 12. 27. · 시우가 직접 낭독한 시 · 민시우</span><span class="t" lang="en">27 December 2026 · read aloud by Si-woo himself · Min Si-woo</span></p>
+        <p class="np-verse t" lang="ko">모든 날이 빛날 수는 없기에
+흐린 하늘도 하늘이라 부른다.
+
+조금 늦게 도착해도
+길을 잃은 것은 아니며
+잠시 멈춰 서 있다고 해서
+뒤처진 것도 아니니까.
+
+누군가의 기대에 닿지 못한 날
+스스로에게 실망한 순간에도
+세상은 여전히 제자리에서 흐르고
+내일은 아무런 질문 없이 찾아온다.
+
+괜찮다는 말이
+모든 것을 견뎌야 한다는 뜻은 아닐 것
+
+때로는 내려놓아도 괜찮고
+아무런 이유 없이 쉬어도 괜찮은 것
+
+오늘의 나를 미워하지 않는 일부터
+천천히 배워 가면 될 테니.</p>
+        <p class="np-verse t" lang="en">Because not every day can be bright,
+a cloudy sky is still called a sky.
+
+Even if you arrive a little late,
+you have not lost your way;
+and pausing for a moment
+does not mean you have fallen behind.
+
+On a day you could not reach someone’s expectations,
+in a moment you were disappointed in yourself,
+the world still flows on, just where it was,
+and tomorrow arrives without a single question.
+
+To say “it’s okay”
+does not have to mean enduring everything.
+
+Sometimes it is okay to let go,
+and okay to rest for no reason.
+
+Starting with not disliking the me of today —
+we can learn that slowly, as we go.</p>
+        <p class="np-note t" lang="ko"><a href="/journal/p23/">〈괜찮아〉 낭독 협업 영상 · 시 전문 보기 →</a></p>
+        <p class="np-note t" lang="en"><a href="/journal/p23/"><em>It’s Okay</em> — the poem-reading film →</a></p>
       </article>
     </div>
     <p class="np-note t" lang="ko">시 © 민시우.</p>
