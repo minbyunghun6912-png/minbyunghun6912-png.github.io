@@ -2403,6 +2403,42 @@ html[lang="en"] .poem-feel p[lang="en"]{font-family:var(--serif); font-size:clam
 .hl-desc{display:block; margin-top:.45rem; font-size:.9rem; line-height:1.75; color:var(--ink-2)}
 .hl-cta{display:block; margin-top:.8rem; font-family:var(--sans); font-size:.74rem; letter-spacing:.04em; color:var(--tung)}
 
+/* ---------------------------------------------------------------- 침묵 시리즈 쇼케이스 · 감독의 셀렉 (2027-01-02) */
+.hl-grid.sil-grid{grid-template-columns:minmax(0,1fr); gap:clamp(1.1rem,2.4vw,1.5rem)}
+.hl-grid.sil-grid > li{min-width:0}
+@media (min-width:640px){
+  .hl-grid.sil-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .hl-grid.sil-grid > li{grid-column:span 2}
+  .hl-grid.sil-grid > li:nth-child(5){grid-column:2 / span 2}
+}
+@media (min-width:1080px){
+  .hl-grid.sil-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .hl-grid.sil-grid > li:nth-child(4){grid-column:2 / span 2}
+  .hl-grid.sil-grid > li:nth-child(5){grid-column:4 / span 2}
+}
+.sil-meta{display:block; margin-top:.5rem; font-family:var(--sans); font-size:.68rem; letter-spacing:.06em; color:var(--tung-dim)}
+.sil-foot{margin:1.35rem 0 0; font-family:var(--sans); font-size:.76rem; line-height:1.7; letter-spacing:.03em; color:var(--ink-3)}
+.sil-foot a{color:var(--tung); text-decoration:none; border-bottom:1px solid var(--tung-dim)}
+.sil-foot a:hover,.sil-foot a:focus-visible{color:var(--ink); border-color:var(--ink)}
+.hl-grid.hl-grid-3{grid-template-columns:minmax(0,1fr); gap:clamp(1.1rem,2.2vw,1.5rem)}
+.hl-grid.hl-grid-3 > li{min-width:0}
+@media (min-width:700px){
+  .hl-grid.hl-grid-3{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .hl-grid.hl-grid-3 > li{grid-column:span 2}
+  .hl-grid.hl-grid-3 > li:nth-child(3){grid-column:2 / span 2}
+}
+@media (min-width:1000px){
+  .hl-grid.hl-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .hl-grid.hl-grid-3 > li,.hl-grid.hl-grid-3 > li:nth-child(3){grid-column:auto}
+}
+.pick-grid{list-style:none; margin:clamp(1.4rem,3vw,2rem) 0 0; padding:0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:clamp(.65rem,1.6vw,1rem)}
+@media (min-width:760px){ .pick-grid{grid-template-columns:repeat(3,minmax(0,1fr))} }
+@media (min-width:1080px){ .pick-grid{grid-template-columns:repeat(4,minmax(0,1fr))} }
+.pick-grid > li{margin:0; min-width:0}
+.pick-grid figure{margin:0; min-width:0}
+.pick-grid img{display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:cover; border-radius:2px; background:#0d0e10}
+.pick-grid figcaption{margin-top:.5rem; font-family:var(--sans); font-size:.74rem; line-height:1.65; letter-spacing:.01em; color:var(--ink-3)}
+
 /* ---------------------------------------------------------------- 작가론 — 여운 문단 · PDF 내려받기 */
 .reader .r-coda{margin-top:1.9rem !important; padding-left:.95rem; border-left:1px solid var(--tung-dim); color:var(--ink-2) !important}
 .reader .r-dl{margin:1.6rem 0 0 !important; padding-top:1rem; border-top:1px solid var(--rule-soft); font-family:var(--sans); font-size:.78rem; line-height:1.8; letter-spacing:.02em; color:var(--ink-3)}
@@ -2967,53 +3003,119 @@ html[lang="en"] .exh-arc-t{font-family:var(--display); font-weight:400; font-siz
   </div>
 </section>
 
-<section class="sec" id="highlights">
+<section class="sec" id="silence-series">
   <div class="wrap">
     <div class="sec-head">
-      <p class="kicker"><span class="t" lang="ko">하이라이트</span><span class="t" lang="en">Highlights</span></p>
-      <h2><span class="t" lang="ko">영화에서 미술관까지 — 한눈에 보는 작품 세계</span><span class="t en" lang="en">From Cinema to the Gallery — Selected Highlights</span></h2>
-      <p class="lead t" lang="ko">1998년 〈벌이 날다〉부터 〈약속〉에 이르는 영화의 여정과, 제주 자연의 시간을 공간으로 옮긴 미디어아트 전시의 정수를 두 편의 짧은 영상에 담았습니다.</p>
-      <p class="lead t" lang="en">The journey of cinema from The Flight of the Bee (1998) to Promise, alongside the essence of his Jeju media-art installations, distilled into two short films.</p>
+      <p class="kicker"><span class="t" lang="ko">침묵 시리즈</span><span class="t" lang="en">The Silence Series</span></p>
+      <h2><span class="t" lang="ko">침묵 시리즈 · 2026. 12 — 2027. 01</span><span class="t en" lang="en">The Silence Series · Dec 2026 – Jan 2027</span></h2>
+      <p class="lead t" lang="ko">제주 유수암의 첫눈에서 12월의 마지막 날 아침까지, 같은 침묵에서 이어진 다섯 편.</p><p class="lead t" lang="ko">소리로 들려준 침묵, 눈으로 보여준 침묵, 흩날리며 춤춘 침묵, 떠난 자리와 녹아 가는 것에 남은 숨의 침묵, 그리고 재가 되어 하늘로 흩어지는 침묵.</p><p class="lead t" lang="ko">CG도 AI도 연출도 없이, 자연이 스스로 드러내기를 기다린 화면입니다.</p>
+      <p class="lead t" lang="en">From the first snow in Yusuam, Jeju, to the last morning of December — five works that continue from one silence.</p><p class="lead t" lang="en">A silence heard in sound, seen in snow, dancing as it falls, breathing in what remains and what melts, and scattering into the sky as ash.</p><p class="lead t" lang="en">No CG, no AI, no staging — a camera waiting for nature to reveal itself.</p>
     </div>
 
-    <ul class="hl-grid">
+    <ul class="hl-grid sil-grid">
       <li>
-        <a class="hl-card" href="https://www.youtube.com/watch?v=Ht72kc80504" target="_blank" rel="noopener">
+        <a class="hl-card" href="./journal/p19/">
           <span class="hl-thumb">
-            <img src="./assets/highlight-film.jpg" width="1920" height="1080" alt="영화감독 민병훈 하이라이트 — 〈벌이 날다〉부터 〈약속〉까지, 1998—2023" loading="lazy">
+            <img src="./assets/journal-p19-01.jpg" width="1920" height="1080" alt="회백색 하늘 아래 안개 속에 소나무 실루엣이 걸린 〈침묵의 소리〉의 오프닝." loading="lazy">
             <span class="hl-play" aria-hidden="true"></span>
-            <span class="hl-dur">3:06</span>
+            <span class="hl-dur">2:26</span>
           </span>
           <span class="hl-body">
-            <span class="hl-kick"><span class="t" lang="ko">영화 · 1998—2023</span><span class="t" lang="en">Film · 1998—2023</span></span>
-            <span class="hl-title t" lang="ko">영화감독 민병훈 하이라이트</span>
-            <span class="hl-title t" lang="en">Byunghun Min — Film Director Highlight</span>
-            <span class="hl-desc t" lang="ko">〈벌이 날다〉(1998)에서 〈약속〉(2023)까지, 그리고 메이킹 필름과 〈소멸〉 15초. 영화감독 민병훈의 25년.</span>
-            <span class="hl-desc t" lang="en">From The Flight of the Bee (1998) to Promise (2023), with a making-of reel and fifteen seconds of Dissolution.</span>
-            <span class="hl-cta t" lang="ko">유튜브에서 보기 →</span>
-            <span class="hl-cta t" lang="en">Watch on YouTube →</span>
+            <span class="hl-kick"><span class="t" lang="ko">침묵 시리즈 · 01</span><span class="t" lang="en">Silence Series · 01</span></span>
+            <span class="hl-title t" lang="ko">〈침묵의 소리〉</span>
+            <span class="hl-title t" lang="en">The Sound of Silence</span>
+            <span class="hl-desc t" lang="ko">2026년 12월 26일, 제주 유수암의 첫눈. 회백색 하늘과 소나무 실루엣으로 열려, 디졸브 없는 일곱 번의 하드 컷과 낮은 현장음으로 눈의 무게를 들려준다.</span>
+            <span class="hl-desc t" lang="en">First snow in Yusuam, Jeju, 26 December 2026. A pale grey opening of pine silhouettes, seven hard cuts without a dissolve, and low location sound that tells the weight of the snow.</span>
+            <span class="sil-meta t" lang="ko">2026. 12. 26 · 2분 26초</span>
+            <span class="sil-meta t" lang="en">26 December 2026 · 2 min 26 sec</span>
+            <span class="hl-cta t" lang="ko">하이라이트와 작품 노트 보기 →</span>
+            <span class="hl-cta t" lang="en">Watch the highlight and read the note →</span>
           </span>
         </a>
       </li>
       <li>
-        <a class="hl-card" href="https://www.youtube.com/watch?v=qbOLthsJ73s" target="_blank" rel="noopener">
+        <a class="hl-card" href="./journal/p20/">
           <span class="hl-thumb">
-            <img src="./assets/highlight-exhibition.jpg" width="1280" height="720" alt="전시·미디어아트 하이라이트 — 〈소멸〉과 열세 편의 영상, 전시 《소멸》 현장" loading="lazy">
+            <img src="./assets/journal-p20-04.jpg" width="1920" height="1080" alt="눈발 사이로 안개 속에 작은 나무 한 그루가 잠겨 있다." loading="lazy">
             <span class="hl-play" aria-hidden="true"></span>
-            <span class="hl-dur">1:54</span>
+            <span class="hl-dur">1:00</span>
           </span>
           <span class="hl-body">
-            <span class="hl-kick"><span class="t" lang="ko">전시 · 미디어아트</span><span class="t" lang="en">Exhibition · Media art</span></span>
-            <span class="hl-title t" lang="ko">전시 · 미디어아트 하이라이트</span>
-            <span class="hl-title t" lang="en">Exhibition &amp; Media Art Highlights</span>
-            <span class="hl-desc t" lang="ko">〈소멸〉의 파도에서 《파멸》 연작까지, 13편의 영상과 아라리오뮤지엄 《소멸》 전시장 현장.</span>
-            <span class="hl-desc t" lang="en">From Dissolution to the Ruin cycle — thirteen videos and the rooms of the Dissolution exhibition.</span>
-            <span class="hl-cta t" lang="ko">유튜브에서 보기 →</span>
-            <span class="hl-cta t" lang="en">Watch on YouTube →</span>
+            <span class="hl-kick"><span class="t" lang="ko">침묵 시리즈 · 02</span><span class="t" lang="en">Silence Series · 02</span></span>
+            <span class="hl-title t" lang="ko">〈침묵의 눈〉</span>
+            <span class="hl-title t" lang="en">The Snow of Silence</span>
+            <span class="hl-desc t" lang="ko">다음 날의 눈. 빈 회녹색 안개 속 눈송이 한두 알에서 빽빽한 눈발과 숲, 안개 속 작은 나무까지 — 다섯 번의 하드 컷.</span>
+            <span class="hl-desc t" lang="en">The next day&rsquo;s snow. From one or two flakes in an empty grey-green mist to dense snowfall, forest and a small tree in the mist — five hard cuts.</span>
+            <span class="sil-meta t" lang="ko">2026. 12. 27 · 1분 00초</span>
+            <span class="sil-meta t" lang="en">27 December 2026 · 1 min 00 sec</span>
+            <span class="hl-cta t" lang="ko">하이라이트와 작품 노트 보기 →</span>
+            <span class="hl-cta t" lang="en">Watch the highlight and read the note →</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="hl-card" href="./journal/p21/">
+          <span class="hl-thumb">
+            <img src="./assets/journal-p21-01.jpg" width="1920" height="1080" alt="어두운 갈색 숲 앞에 작고 흰 나무 한 그루가 서 있다." loading="lazy">
+            <span class="hl-play" aria-hidden="true"></span>
+            <span class="hl-dur">2:52</span>
+          </span>
+          <span class="hl-body">
+            <span class="hl-kick"><span class="t" lang="ko">침묵 시리즈 · 03</span><span class="t" lang="en">Silence Series · 03</span></span>
+            <span class="hl-title t" lang="ko">〈침묵의 춤〉</span>
+            <span class="hl-title t" lang="en">The Dance of Silence</span>
+            <span class="hl-desc t" lang="ko">어두운 숲 앞 작고 흰 나무 한 그루. 눈이 흩날리고 몰아치고 잦아드는 사이, 침묵이 멈춤이 아니라 계속되는 움직임임을 보여준다.</span>
+            <span class="hl-desc t" lang="en">One small white tree before a dark forest. As snow drifts, drives and subsides, silence shows itself not as a halt but as movement that goes on.</span>
+            <span class="sil-meta t" lang="ko">2026. 12. 27 · 2분 52초</span>
+            <span class="sil-meta t" lang="en">27 December 2026 · 2 min 52 sec</span>
+            <span class="hl-cta t" lang="ko">하이라이트와 작품 노트 보기 →</span>
+            <span class="hl-cta t" lang="en">Watch the highlight and read the note →</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="hl-card" href="./journal/p22/">
+          <span class="hl-thumb">
+            <img src="./assets/journal-p22-04.jpg" width="1920" height="1080" alt="흐린 하늘 아래 운동장에서 녹아 가는 눈사람." loading="lazy">
+            <span class="hl-play" aria-hidden="true"></span>
+            <span class="hl-dur">1:01</span>
+          </span>
+          <span class="hl-body">
+            <span class="hl-kick"><span class="t" lang="ko">침묵 시리즈 · 04</span><span class="t" lang="en">Silence Series · 04</span></span>
+            <span class="hl-title t" lang="ko">〈침묵의 숨〉</span>
+            <span class="hl-title t" lang="en">The Breath of Silence</span>
+            <span class="hl-desc t" lang="ko">돌담 폐가의 외관과 부서진 유리창, 텅 빈 천장 서까래를 지나, 운동장의 녹아 가는 눈사람에서 멈춘다.</span>
+            <span class="hl-desc t" lang="en">Past a stone-walled abandoned house, a broken window and bare rafters, it comes to rest on melting snowmen in a schoolyard.</span>
+            <span class="sil-meta t" lang="ko">2026. 12. 27 · 1분 01초</span>
+            <span class="sil-meta t" lang="en">27 December 2026 · 1 min 01 sec</span>
+            <span class="hl-cta t" lang="ko">하이라이트와 작품 노트 보기 →</span>
+            <span class="hl-cta t" lang="en">Watch the highlight and read the note →</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="hl-card" href="./journal/p24/">
+          <span class="hl-thumb">
+            <img src="./assets/journal-p24-04.jpg" width="1920" height="1080" alt="하늘 한가운데서 사방으로 뻗어 나가는 방사형 깃털 구름." loading="lazy">
+            <span class="hl-play" aria-hidden="true"></span>
+            <span class="hl-dur">4:55</span>
+          </span>
+          <span class="hl-body">
+            <span class="hl-kick"><span class="t" lang="ko">침묵 시리즈 · 05</span><span class="t" lang="en">Silence Series · 05</span></span>
+            <span class="hl-title t" lang="ko">〈침묵의 재〉</span>
+            <span class="hl-title t" lang="en">The Ash of Silence</span>
+            <span class="hl-desc t" lang="ko">12월 30일 아침, 황량한 설원의 노루 한 마리에서 시작해 까마귀가 날아가는 하늘, 재처럼 흩어지는 깃털 구름으로.</span>
+            <span class="hl-desc t" lang="en">The morning of 30 December: from a lone roe deer in a barren snowfield to a sky of crows and a feathered cloud that scatters like ash.</span>
+            <span class="sil-meta t" lang="ko">2026. 12. 30 · 4분 55초</span>
+            <span class="sil-meta t" lang="en">30 December 2026 · 4 min 55 sec</span>
+            <span class="hl-cta t" lang="ko">하이라이트와 작품 노트 보기 →</span>
+            <span class="hl-cta t" lang="en">Watch the highlight and read the note →</span>
           </span>
         </a>
       </li>
     </ul>
+
+    <p class="sil-foot"><span class="t" lang="ko">이어서 — 2026년 12월의 신작 세 편 <a href="#new-media">바로 보기 ↓</a></span><span class="t" lang="en">Next — the three new works of December 2026 <a href="#new-media">below ↓</a></span></p>
   </div>
 </section>
 
@@ -3026,7 +3128,7 @@ html[lang="en"] .exh-arc-t{font-family:var(--display); font-weight:400; font-siz
       <p class="lead t" lang="en">Three new single-channel works filmed in Jeju.</p><p class="lead t" lang="en">Closer to the Universe rises from a fog-laden hillside to rime-covered ridges, the snow-capped summit of Hallasan and a sky crossed by a contrail; Arise wakes from layered volcanic stone and still water into breaking waves; Painkiller passes from storm cloud through dusk and a long night back to a blue morning sky.</p><p class="lead t" lang="en">No CG, no AI, no staging — only a camera waiting for nature to reveal itself.</p><p class="lead t" lang="en">Only preview excerpts are published online; the full works are shown in exhibitions and screenings.</p>
     </div>
 
-    <ul class="hl-grid">
+    <ul class="hl-grid hl-grid-3">
       <li>
         <a class="hl-card" href="https://youtu.be/P0DFFvLEsQs" target="_blank" rel="noopener">
           <span class="hl-thumb">
@@ -3085,6 +3187,116 @@ html[lang="en"] .exh-arc-t{font-family:var(--display); font-weight:400; font-siz
   </div>
 </section>
 
+<section class="sec" id="highlights">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span class="t" lang="ko">하이라이트</span><span class="t" lang="en">Highlights</span></p>
+      <h2><span class="t" lang="ko">영화에서 미술관까지 — 한눈에 보는 작품 세계</span><span class="t en" lang="en">From Cinema to the Gallery — Selected Highlights</span></h2>
+      <p class="lead t" lang="ko">1998년 〈벌이 날다〉부터 〈약속〉에 이르는 영화의 여정과, 제주 자연의 시간을 공간으로 옮긴 미디어아트 전시의 정수를 두 편의 짧은 영상에 담았습니다.</p>
+      <p class="lead t" lang="en">The journey of cinema from The Flight of the Bee (1998) to Promise, alongside the essence of his Jeju media-art installations, distilled into two short films.</p>
+    </div>
+
+    <ul class="hl-grid">
+      <li>
+        <a class="hl-card" href="https://www.youtube.com/watch?v=Ht72kc80504" target="_blank" rel="noopener">
+          <span class="hl-thumb">
+            <img src="./assets/highlight-film.jpg" width="1920" height="1080" alt="영화감독 민병훈 하이라이트 — 〈벌이 날다〉부터 〈약속〉까지, 1998—2023" loading="lazy">
+            <span class="hl-play" aria-hidden="true"></span>
+            <span class="hl-dur">3:06</span>
+          </span>
+          <span class="hl-body">
+            <span class="hl-kick"><span class="t" lang="ko">영화 · 1998—2023</span><span class="t" lang="en">Film · 1998—2023</span></span>
+            <span class="hl-title t" lang="ko">영화감독 민병훈 하이라이트</span>
+            <span class="hl-title t" lang="en">Byunghun Min — Film Director Highlight</span>
+            <span class="hl-desc t" lang="ko">〈벌이 날다〉(1998)에서 〈약속〉(2023)까지, 그리고 메이킹 필름과 〈소멸〉 15초. 영화감독 민병훈의 25년.</span>
+            <span class="hl-desc t" lang="en">From The Flight of the Bee (1998) to Promise (2023), with a making-of reel and fifteen seconds of Dissolution.</span>
+            <span class="hl-cta t" lang="ko">유튜브에서 보기 →</span>
+            <span class="hl-cta t" lang="en">Watch on YouTube →</span>
+          </span>
+        </a>
+      </li>
+      <li>
+        <a class="hl-card" href="https://www.youtube.com/watch?v=qbOLthsJ73s" target="_blank" rel="noopener">
+          <span class="hl-thumb">
+            <img src="./assets/highlight-exhibition.jpg" width="1280" height="720" alt="전시·미디어아트 하이라이트 — 〈소멸〉과 열세 편의 영상, 전시 《소멸》 현장" loading="lazy">
+            <span class="hl-play" aria-hidden="true"></span>
+            <span class="hl-dur">1:54</span>
+          </span>
+          <span class="hl-body">
+            <span class="hl-kick"><span class="t" lang="ko">전시 · 미디어아트</span><span class="t" lang="en">Exhibition · Media art</span></span>
+            <span class="hl-title t" lang="ko">전시 · 미디어아트 하이라이트</span>
+            <span class="hl-title t" lang="en">Exhibition &amp; Media Art Highlights</span>
+            <span class="hl-desc t" lang="ko">〈소멸〉의 파도에서 《파멸》 연작까지, 13편의 영상과 아라리오뮤지엄 《소멸》 전시장 현장.</span>
+            <span class="hl-desc t" lang="en">From Dissolution to the Ruin cycle — thirteen videos and the rooms of the Dissolution exhibition.</span>
+            <span class="hl-cta t" lang="ko">유튜브에서 보기 →</span>
+            <span class="hl-cta t" lang="en">Watch on YouTube →</span>
+          </span>
+        </a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec" id="director-picks">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker"><span class="t" lang="ko">감독의 셀렉</span><span class="t" lang="en">Director&rsquo;s Picks</span></p>
+      <h2><span class="t" lang="ko">빛과 계절의 순간들</span><span class="t en" lang="en">Moments of Light and Season</span></h2>
+      <p class="lead t" lang="ko">감독이 직접 고른 열두 장면.</p><p class="lead t" lang="ko">해가 소나무에 걸리고, 구름이 산을 덮고, 눈이 바위와 숲에 내려앉은 순간들 — 제주에서 카메라가 멈춰 선 빛입니다.</p>
+      <p class="lead t" lang="en">Twelve frames chosen by the director.</p><p class="lead t" lang="en">The moment the sun rests on a pine, cloud covers a mountain, snow settles on rock and forest — light on which the camera came to rest in Jeju.</p>
+    </div>
+    <ul class="pick-grid">
+      <li><figure>
+        <img src="./assets/pick-sun-tree.jpg" width="1600" height="900" alt="소나무 꼭대기 너머로 빛나는 해." loading="lazy">
+        <figcaption><span class="t" lang="ko">소나무 꼭대기에 해가 걸렸다.</span><span class="t" lang="en">The sun rests on the crown of a pine.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="./assets/pick-sunset-sky.jpg" width="1600" height="900" alt="주홍빛으로 물든 하늘 아래 소나무 실루엣." loading="lazy">
+        <figcaption><span class="t" lang="ko">하늘이 주홍으로 물들었다.</span><span class="t" lang="en">The sky turns crimson.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="./assets/pick-sun-cloud.jpg" width="1600" height="900" alt="검은 구름 아래로 내려앉은 해와 소나무 꼭대기." loading="lazy">
+        <figcaption><span class="t" lang="ko">검은 구름 아래로 해가 내려앉았다.</span><span class="t" lang="en">The sun sinks beneath a dark cloud.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="./assets/pick-sunset-sea.jpg" width="1600" height="900" alt="붉은 노을 아래 검은 바위들이 흩어진 바다." loading="lazy">
+        <figcaption><span class="t" lang="ko">노을 진 바다에 검은 바위들이 흩어져 있다.</span><span class="t" lang="en">Dark rocks scatter across a sea at sunset.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="./assets/pick-light-pillars.jpg" width="1600" height="900" alt="푸른 하늘과 수평선 위로 솟은 빛기둥." loading="lazy">
+        <figcaption><span class="t" lang="ko">하늘에서 빛기둥이 내려왔다.</span><span class="t" lang="en">Columns of light descend from the sky.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="./assets/pick-cloud-mountain.jpg" width="1600" height="900" alt="구름이 산등성이를 덮은 풍경." loading="lazy">
+        <figcaption><span class="t" lang="ko">구름이 산등성이를 덮었다.</span><span class="t" lang="en">Cloud covers the ridge of a mountain.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="./assets/pick-snow-mountain.jpg" width="1600" height="900" alt="눈을 이고 앉은 산과 그 앞의 숲." loading="lazy">
+        <figcaption><span class="t" lang="ko">눈을 이고 앉은 산.</span><span class="t" lang="en">A mountain wearing its snow.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="./assets/pick-sea-island.jpg" width="1600" height="900" alt="어스름한 수평선 위로 흐릿한 섬 하나." loading="lazy">
+        <figcaption><span class="t" lang="ko">수평선 위로 먼 섬 하나.</span><span class="t" lang="en">A far island on the horizon.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="./assets/pick-surf.jpg" width="1600" height="900" alt="눈 덮인 바위에 하얗게 부서지는 파도." loading="lazy">
+        <figcaption><span class="t" lang="ko">파도가 하얗게 부서졌다.</span><span class="t" lang="en">The wave breaks white.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="./assets/pick-cloud-window.jpg" width="1600" height="900" alt="짙은 구름 사이로 열린 푸른 하늘과 소나무 실루엣." loading="lazy">
+        <figcaption><span class="t" lang="ko">구름이 열린 자리로 푸른 하늘이 보인다.</span><span class="t" lang="en">Where the cloud opens, blue sky shows through.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="./assets/pick-mist-forest.jpg" width="1600" height="900" alt="안개가 스며든 소나무 숲." loading="lazy">
+        <figcaption><span class="t" lang="ko">안개가 스며든 소나무 숲.</span><span class="t" lang="en">A pine forest steeped in mist.</span></figcaption>
+      </figure></li>
+      <li><figure>
+        <img src="./assets/pick-spiderweb.jpg" width="1600" height="900" alt="숲의 나무 사이에 걸린 거미줄과 햇빛." loading="lazy">
+        <figcaption><span class="t" lang="ko">숲의 거미줄에 빛이 걸렸다.</span><span class="t" lang="en">Light caught in a spider&rsquo;s web.</span></figcaption>
+      </figure></li>
+    </ul>
+  </div>
+</section>
 
 <section class="sec" id="about">
   <div class="wrap">
@@ -6817,7 +7029,7 @@ html[lang="en"] .exh-arc-t{font-family:var(--display); font-weight:400; font-siz
             </div>
             <p class="ip-tr-pv-twin"><span class="t" lang="ko">같은 《불멸》 프리뷰 — <a href="#immortal-silence-preview">〈침묵의 소리〉 보기 ↓</a></span><span class="t" lang="en">Another Immortality preview — <a href="#immortal-silence-preview">The Sound of Silence ↓</a></span></p>
           </div>
-          <div class="ip-silence-head" id="silence-series">
+          <div class="ip-silence-head" id="ip-silence-series">
             <p class="ip-silence-k"><span class="t" lang="ko">침묵 시리즈 · 2026</span><span class="t" lang="en">Silence Series · 2026</span></p>
             <p class="ip-silence-t"><span class="t" lang="ko">01 〈침묵의 소리〉 · 02 〈침묵의 눈〉 · 03 〈침묵의 춤〉 · 04 〈침묵의 숨〉 · 05 〈침묵의 재〉</span><span class="t" lang="en">01 The Sound of Silence · 02 The Snow of Silence · 03 The Dance of Silence · 04 The Breath of Silence · 05 The Ash of Silence</span></p>
             <p class="ip-silence-d t" lang="ko">같은 침묵에서 이어진 다섯 편. 소리로 들려준 침묵, 눈으로 보여준 침묵, 흩날리며 춤춘 침묵, 떠난 자리와 녹아 가는 것에 남은 숨의 침묵, 그리고 재가 되어 하늘로 흩어지는 침묵이 《불멸》의 곁에 나란히 선다.</p>
