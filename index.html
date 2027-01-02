@@ -2831,6 +2831,18 @@ p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
 .sb-range::-moz-range-thumb{width:1px; height:100%; border:0; background:transparent}
 .sb-cap{margin:.7rem 0 0; font-family:var(--sans); font-size:.68rem; line-height:1.6; letter-spacing:.02em; color:var(--ink-3)}
 @media (max-width:560px){ .sb-tag{padding:.24rem .5rem; font-size:.62rem; letter-spacing:.06em} }
+
+/* 연대별 전시 아카이브 카드 (2027-01-02) */
+.exh-arc{display:flex; align-items:center; justify-content:space-between; gap:1rem 1.4rem; margin:0 0 clamp(1.5rem,3vw,2.1rem); padding:clamp(1rem,2vw,1.35rem) clamp(1.05rem,2vw,1.5rem); border:1px solid var(--tung-dim); border-radius:2px; background:linear-gradient(135deg, var(--panel) 0%, var(--ground-2) 100%); color:var(--ink); text-decoration:none; transition:border-color .22s ease, box-shadow .22s ease, transform .22s ease}
+.exh-arc:hover,.exh-arc:focus-visible{border-color:var(--tung); box-shadow:0 18px 40px -30px rgba(0,0,0,.7); transform:translateY(-1px)}
+.exh-arc>span:first-child{display:block; min-width:0}
+.exh-arc-k,.exh-arc-t,.exh-arc-s{display:block}
+.exh-arc-k{margin:0 0 .3rem; font-family:var(--sans); font-size:.66rem; letter-spacing:.22em; text-transform:uppercase; color:var(--tung)}
+.exh-arc-t{margin:0; font-family:var(--serif); font-weight:600; font-size:clamp(1.06rem,1.9vw,1.34rem); line-height:1.4; letter-spacing:.005em}
+html[lang="en"] .exh-arc-t{font-family:var(--display); font-weight:400; font-size:clamp(1.12rem,2vw,1.42rem)}
+.exh-arc-s{margin:.35rem 0 0; font-family:var(--sans); font-size:.74rem; line-height:1.65; letter-spacing:.02em; color:var(--ink-3)}
+.exh-arc-go{flex:0 0 auto; display:inline-flex; align-items:center; justify-content:center; width:2.6rem; height:2.6rem; border:1px solid var(--rule); border-radius:50%; font-size:1.05rem; color:var(--tung)}
+@media (max-width:560px){ .exh-arc{padding:.95rem 1rem} .exh-arc-go{width:2.2rem; height:2.2rem} }
 </style>
 </head>
 <body id="top">
@@ -3153,6 +3165,15 @@ p.t[lang="en"] + p.t[lang="en"]{margin-top:.62em}
       <p class="lead t" lang="ko">개인전 여섯 번, 2인전 두 번, 특별전·기획전 네 번, 상설 소장품전 한 번, 비엔날레 한 번.</p><p class="lead t" lang="ko">매번 방을 악기처럼 다뤘다.</p><p class="lead t" lang="ko">마주 선 네 개의 화면, 세 벽면의 투사, 어두운 방의 모니터 한 대.</p><p class="lead t" lang="ko">이름을 누르면 전시 전경과 포스터, 기록, 한 문장들이 함께 펼쳐진다.</p>
       <p class="lead t" lang="en">Six solo exhibitions, two two-person shows, four special and curated exhibitions, one permanent collection show, one biennale.</p><p class="lead t" lang="en">In each of them the room was treated as an instrument: four screens facing each other, a projection on three walls, a single monitor in a dark space.</p><p class="lead t" lang="en">Tap a title to open its views, posters, record and the sentences written about it.</p>
     </div>
+
+    <a class="exh-arc" href="https://minbyunghun6912-png.github.io/exhibitions-archive/">
+      <span>
+        <span class="exh-arc-k t" lang="ko">연대별 전시 아카이브 · 2021 — 2026</span><span class="exh-arc-k t" lang="en">Exhibitions archive · 2021 — 2026</span>
+        <span class="exh-arc-t t" lang="ko">하이라이트 영상과 사진으로 보는 연대별 전시 아카이브</span><span class="exh-arc-t t" lang="en">Exhibitions in Chronology — highlight films and photographs</span>
+        <span class="exh-arc-s t" lang="ko">《볼수록》부터 《소멸》까지 여덟 전시 · 하이라이트 영상 17편 (25초, 하드 컷) · 사진 81점 · 미술관 소장 24점</span><span class="exh-arc-s t" lang="en">Eight exhibitions, from The More You Look to Dissolution · 17 highlight films (25 sec, hard cut) · 81 photographs · 24 works in museum collections</span>
+      </span>
+      <span class="exh-arc-go" aria-hidden="true">→</span>
+    </a>
 
     <nav class="trilogy-doors" aria-label="《멸》 3부작 · 침묵 시리즈">
       <p class="td-head"><span class="t" lang="ko">네 개의 문 — 〈멸(滅)〉 3부작 · 침묵 시리즈</span><span class="t" lang="en">Four doors — the 滅 trilogy · the Silence Series</span></p>
